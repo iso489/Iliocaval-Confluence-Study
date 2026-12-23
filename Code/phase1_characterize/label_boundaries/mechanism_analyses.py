@@ -2,7 +2,8 @@
 """Tables on the origin of the gaps. Every input is optional; each writes its own table.
 
     python mechanism_analyses.py --out OUTDIR [--examinations EX --structures DIR --annotation-classes JSONL]
-        [--released DIR --meta meta.csv] [--released-narrowing JSONL] [--lumen DIR] [--flare JSONL]
+        [--released DIR --meta meta.csv] [--released-narrowing JSONL] [--lumen DIR] [--flare JSONL] [--experiment DIR --cases JSON --cuts JSONL --epochs N [--experiment-repeat DIR]]
+        [--experiment-diameters JSONL] [--experiment-diameters-repeat JSONL]
         [--gap-origin JSONL --meta meta.csv] [--boundary-profile JSONL] [--contact-area JSONL] [--variant-narrowing A,B]
 
 structures.csv     21 junctions between labels that divide one structure: how often they are open in the released annotations
@@ -17,6 +18,10 @@ profile.csv        the width of the mask and of the vessel on the CT along the v
 label_ends.csv     the width of the mask where two labels meet, in annotation and prediction (boundary_profile.py)
 contact_area.csv   the area of contact between neighboring labels, in annotation and prediction (contact_area.py)
 flare.csv          the diameter with the vena cava label of the FLARE22 challenge (second_reference.py)
+experiment.csv     the networks trained on joined labels and on labels that were cut (label_experiment.py), and experiment_design.csv; experiment_repeat.csv is
+                   the same for a second training of the four networks from other starting weights
+experiment_diameters.csv  the diameter measurement on the labels of these networks and of TotalSegmentator in the same examinations;
+                   experiment_diameters_repeat.csv is the same for the second training
 """
 from __future__ import annotations
 
@@ -548,10 +553,102 @@ def flare(records):
     return pd.DataFrame(rows)
 
 
+# --- the experiment -------------------------------------------------------------------------
+
+def experiment(records, m=None):
+    """Open junctions per arm, and the paired change from the network that learned from the joined labels. With the
+    table of examinations, also the rate of TotalSegmentator at the left iliac vein in the same examinations."""
+    arms = [a for a in ("intact", "vein", "others", "half") if a in records[0]]
+    names = [n for n in records[0]["intact"] if n not in ("class26", "dice")]
+    rows = []
+    for group in ("held-out CTs", "examinations of the cohorts"):
+        part = [r for r in records if (r["cohort"] == "released") == (group == "held-out CTs")]
+        if not part:
+            continue
+        base = pd.DataFrame([{k: r[k] for k in ("cohort", "participant")} for r in part])
+        for name in names:
+            values = {}
+            for arm in arms:
+                q = [r[arm][name] for r in part]
+                present = np.array([min(x["n"]) >= MIN_VOXELS for x in q])
+                state = np.array([not x.get("linked", True) for x in q])
+                if name == LEFT:
+                    state = np.array([r[arm]["class26"] == "disconnected" for r in part])
+                values[arm] = present, state
+                ok = base[present].reset_index(drop=True)
+                rows.append({"group": group, "junction": name, "arm": arm, "quantity": "open", **RS.rate(ok, state[present])})
+                gaps = pd.Series([x.get("gap_mm", np.nan) for x, s, p in zip(q, state, present) if s and p], dtype=float)
+                if gaps.notna().sum() >= 10:      # fewer gaps are shown as a dash
+                    rows.append({"group": group, "junction": name, "arm": arm, "quantity": "gap when open", "n": int(gaps.notna().sum()), "median": gaps.median(),
+                                 "q1": gaps.quantile(0.25), "q3": gaps.quantile(0.75)})
+            for arm in arms[1:]:
+                both = values["intact"][0] & values[arm][0]
+                rows.append({"group": group, "junction": name, "arm": arm, "quantity": "open, minus intact",
+                             **RS.change(base[both].reset_index(drop=True), values["intact"][1][both], values[arm][1][both])})
+        if m is not None and group != "held-out CTs":
+            known = m.set_index(KEY).inference_class26.reindex([(r["cohort"], r["case"]) for r in part])
+            ok = known.notna().to_numpy()
+            rows.append({"group": group, "junction": LEFT, "arm": "TotalSegmentator", "quantity": "open",
+                         **RS.rate(base[ok].reset_index(drop=True), known[ok].eq("disconnected").to_numpy())})
+        if group == "held-out CTs":
+            for arm in arms:
+                for label in part[0][arm]["dice"]:
+                    d = base.assign(value=[r[arm]["dice"][label] for r in part])
+                    rows.append({"group": group, "junction": label, "arm": arm, "quantity": "Dice", **RS.median(d, "value")})
+    return pd.DataFrame(rows)
+
+
+def experiment_diameters(records, m=None):
+    """What the diameter measurement returns on the labels of each network: no path, a narrowing above 50%, or neither.
+
+    `records` holds one line per examination and network (label_experiment.py diameters); the network "total" is TotalSegmentator."""
+    bad = [(r["case"], r["arm"]) for r in records if r["status"] != "ok"]
+    if bad:
+        raise ValueError(f"diameters: {len(bad)} failed, first {bad[:5]}")
+    person = dict(zip(zip(m.cohort, m.case), m.participant)) if m is not None else {}
+    at = {(r["cohort"], r["case"], r["arm"]): r for r in records}
+    if len(at) != len(records):
+        raise ValueError("an examination occurs twice for the same network")
+    arms, rows = [a for a in ("intact", "vein", "others", "half", "total") if any(k[2] == a for k in at)], []
+    for group in ("held-out CTs", "examinations of the cohorts"):
+        cases = sorted({k[:2] for k in at if (k[0] == "released") == (group == "held-out CTs")})
+        for vessel in ("left_vein", "left_artery") if cases else ():
+            part = {arm: pd.DataFrame([{"cohort": c[0], "case": c[1], "participant": person.get(c, c[1]), **at.get((*c, arm), {}).get(vessel, {"state": "absent"})} for c in cases]) for arm in arms}
+            part = {arm: d.assign(narrowing_pct=d["narrowing_pct"] if "narrowing_pct" in d else np.nan) for arm, d in part.items() if not d.state.eq("absent").all()}
+            state = {}
+            for arm, d in part.items():
+                if d.state.eq("absent").any() and arm != "total":
+                    raise ValueError(f"{group}: the network {arm} did not see every examination")
+                usable = ~d.state.isin(["absent", "nonmeasurable"])
+                none, severe = d.state.eq("no path"), d.narrowing_pct.gt(50)
+                state[arm] = usable.to_numpy(), (none | severe).to_numpy(), d.narrowing_pct.to_numpy(float), (d.minimum_d_mm if "minimum_d_mm" in d else d.narrowing_pct * np.nan).where(d.narrowing_pct.notna()).to_numpy(float)
+                here = lambda q, frame, x: rows.append({"group": group, "vessel": vessel, "arm": arm, "quantity": q, **RS.rate(frame.reset_index(drop=True), x)})  # noqa: E731, B023
+                here("both labels present", d, usable.to_numpy())
+                here("no path", d[usable], none[usable].to_numpy())
+                here("no path or narrowing above 50%", d[usable], (none | severe)[usable].to_numpy())
+                known = d[d.narrowing_pct.notna()]
+                if len(known) >= 10:      # fewer results are shown as a dash
+                    here("narrowing above 50%, where measured", known, known.narrowing_pct.gt(50).to_numpy())
+                    rows.append({"group": group, "vessel": vessel, "arm": arm, "quantity": "narrowing, %", **RS.median(known.reset_index(drop=True), "narrowing_pct")})
+                    here("narrowest point within 3 mm of a change of label", known, known.minimum_to_label_change_mm.le(3).to_numpy())
+                    for column, name in (("minimum_d_mm", "smallest diameter, mm"), ("reference_d_mm", "distal diameter, mm")):
+                        rows.append({"group": group, "vessel": vessel, "arm": arm, "quantity": name, **RS.median(known.reset_index(drop=True), column)})
+            for arm in [a for a in part if a != "intact" and "intact" in part]:
+                both = state["intact"][0] & state[arm][0]
+                rows.append({"group": group, "vessel": vessel, "arm": arm, "quantity": "no path or narrowing above 50%, minus intact",
+                             **RS.change(part["intact"][both].reset_index(drop=True), state["intact"][1][both], state[arm][1][both])})
+                for k, name in ((2, "narrowing, minus intact"), (3, "smallest diameter, minus intact")):
+                    pair = part["intact"][["cohort", "participant"]].assign(value=state[arm][k] - state["intact"][k]).dropna()
+                    if len(pair) >= 10:
+                        rows.append({"group": group, "vessel": vessel, "arm": arm, "quantity": name, **RS.paired_median(pair.reset_index(drop=True), "value")})
+    return pd.DataFrame(rows)
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    for name in ("examinations", "structures", "annotation-classes", "released", "gap-origin", "meta", "released-narrowing", "boundary-profile", "contact-area", "variant-narrowing", "lumen", "flare"):
+    for name in ("examinations", "structures", "annotation-classes", "released", "gap-origin", "meta", "released-narrowing", "boundary-profile", "contact-area", "variant-narrowing", "lumen", "flare", "experiment", "experiment-repeat", "experiment-diameters", "experiment-diameters-repeat", "cases", "cuts"):
         parser.add_argument(f"--{name}")
+    parser.add_argument("--epochs", type=int)
     parser.add_argument("--out", required=True)
     args = parser.parse_args(argv)
     tables = {}
@@ -587,6 +684,25 @@ def main(argv=None):
     if args.flare:
         records = checked(rows_of(args.flare), "FLARE22")
         tables["flare"] = flare(records)
+    for name in ("experiment_diameters", "experiment_diameters_repeat"):
+        if getattr(args, name):
+            tables[name] = experiment_diameters(rows_of(getattr(args, name)), m)
+    if args.experiment:
+        records, cases = checked(rows_of(args.experiment), "experiment"), json.load(open(args.cases))
+        tables["experiment"] = experiment(records, m)
+        held = [r["case"] for r in records if r["cohort"] == "released"]
+        if sorted(held) != cases["held_out"] or set(held) & set(cases["train"]):
+            raise ValueError("the held-out CTs are not those of the design")
+        if args.experiment_repeat:
+            again = checked(rows_of(args.experiment_repeat), "repeat of the experiment")
+            if {(r["cohort"], r["case"]) for r in again} != {(r["cohort"], r["case"]) for r in records} or len(again) != len(records):
+                raise ValueError("the repeat of the experiment was evaluated in other CTs")
+            tables["experiment_repeat"] = experiment(again)
+        before = [r["released"]["esophagus to stomach"] for r in rows_of(args.cuts) if r["role"] == "training"]
+        both = [q for q in before if q.get("linked") is not None]
+        design = {"training cases": len(cases["train"]), "held-out cases": len(held), "epochs": args.epochs, "cohort examinations": len(records) - len(held),
+                  "cases with cut veins in the fourth arm": len(cases["half_vein"]), "esophagus and stomach apart before the cut": len(both)}
+        tables["experiment_design"] = pd.DataFrame({"item": list(design), "n": list(design.values()), "events": [""] * 5 + [sum(not q["linked"] for q in both)]})
     for name, table in tables.items():
         table.to_csv(pathlib.Path(args.out) / f"{name}.csv", index=False, float_format="%.10g")
         print("wrote", name, len(table))

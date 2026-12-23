@@ -51,6 +51,8 @@ sex, scanner, and series descriptions of single participants are left out. The s
 | `lumen.csv`, `profile.csv`, `lumen_simulation.csv`, `lumen_simulation_added.csv` | the width of the vessel on the CT against the mask, and a test in simulated vessels, with further stenoses, thicker slices, a neighboring artery, and a displaced centerline in the last file | `mechanism_analyses.py`, `lumen_simulation.py` |
 | `review.csv` | further checks, named in the column `topic`: whether the mask shows which veins are narrowed on the CT, the position expected by chance, topology scores, the arterial crossing, VISTA3D without AMOS, the gaps of both versions of TotalSegmentator against the annotations (`released_v3`), the class scores where the annotation has vein at the boundary and the prediction has none (`pinch`), and collections or groups as units | `review_analyses.py` |
 | `label_frequency.csv` | the region around the boundary that at least half of the annotations label, for veins and arteries | `label_frequency.py` |
+| `experiment.csv`, `experiment_repeat.csv`, `experiment_design.csv` | networks trained on joined labels (`intact`) and on labels cut at the veins (`vein`), at the arteries and the esophagus (`others`), or at either in one half of the training cases each (`half`): junctions that are not joined, gaps, and Dice scores, for a first and a second training, and the size of the experiment | `mechanism_analyses.py` |
+| `experiment_diameters.csv`, `experiment_diameters_repeat.csv` | the diameter measurement on the labels that these networks predicted. The first file also has TotalSegmentator (`total`) in the same examinations | `mechanism_analyses.py` |
 | `reference_measurement.csv`, `flare.csv` | the diameter with the vena cava labels of AMOS and FLARE22 | `network_analyses.py`, `mechanism_analyses.py` |
 | `variants.csv`, `variant_overlap.csv`, `repeat_voxels.csv`, `released_pairs.csv`, `unprocessed.csv` | the repeated run, TotalSegmentator 3.0.1 (`v3`), the network of version 2.17.0 with the CT interpolation of version 3.0.1 (`cubic`), resampled CTs, the fast mode, VISTA3D, the released CTs, examinations without an export | `variants.py` |
 | `overlap.csv`, `overlap_candidates.csv` | the search for examinations shared with the released dataset. The second file has no rows because none was found | `overlap_compare.py` |
@@ -74,11 +76,16 @@ python $C/mechanism_analyses.py --examinations $D/cases/examinations.csv.gz --st
     --annotation-classes $R/annotation_classes.jsonl --released $R/released.jsonl --meta meta.csv \
     --released-narrowing $R/released_narrowing.jsonl --gap-origin $R/gap_origin.jsonl \
     --boundary-profile $R/boundary_profile.jsonl --contact-area $R/contact_area.jsonl --lumen $R/ct_lumen.jsonl \
-    --flare $R/flare.jsonl --out out \
+    --flare $R/flare.jsonl --out out --epochs 250 --cases $D/cases/experiment_cases.json --cuts $R/experiment/cuts.jsonl \
+    --experiment $R/experiment/first_training.jsonl --experiment-repeat $R/experiment/second_training.jsonl \
+    --experiment-diameters $R/experiment/diameters_first_training.jsonl --experiment-diameters-repeat $R/experiment/diameters_second_training.jsonl \
     --variant-narrowing $R/variant_diameters_control.jsonl,$R/variant_diameters_ct15.jsonl,$R/variant_diameters_vista3d.jsonl,$R/variant_diameters_v3.jsonl,$R/variant_diameters_cubic.jsonl
 python $C/confluence_tables.py --examinations $D/cases/examinations.csv.gz --cohorts $R/other_confluences --released $R/other_confluences/released.jsonl --labels $R/other_confluences/version3.jsonl --out out
 python $C/review_analyses.py --examinations $D/cases/examinations.csv.gz --lumen $R/ct_lumen.jsonl --structures $D/tables/structures.csv --vista $R/vista3d.jsonl --topology $R/topology.jsonl --crossing $R/crossing.jsonl --pinch $R/boundary_scores.jsonl --released $R/released.jsonl --split meta.csv --released-v3 $R/released_version3.jsonl --out out/review.csv
 ```
+
+`cases/experiment_cases.json` lists the training and the held-out CTs of the experiment, and `records/experiment/cuts.jsonl` the junctions
+of each CT before and after the cuts. The trained networks and their predicted label maps are not included.
 
 The last command gives all topics of `review.csv` except `chance`, which needs the centerlines of step 1, and `collections`, which needs the
 table of `acquisition_table.py`. The records behind `label_frequency.csv` are parts of label maps and are not included.

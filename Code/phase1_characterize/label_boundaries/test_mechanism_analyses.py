@@ -1,5 +1,6 @@
 """Tests of the tables on the origin of the gaps, with synthetic records only."""
 import importlib.util
+import json
 import pathlib
 
 import numpy as np
@@ -129,6 +130,26 @@ def test_a_label_that_reaches_the_edge_is_not_judged():
     assert MA.is_open({"class26": "nonmeasurable"}, "ivc_lciv") is None
 
 
+def test_the_experiment_counts_each_arm_against_the_intact_one():
+    def arm(open_vein, open_artery):
+        out = {MA.LEFT: joint(not open_vein), "aorta to iliac_artery_left": joint(not open_artery), "class26": "disconnected" if open_vein else "direct",
+               "dice": {"aorta": 0.9}}
+        return out
+    records = [{"cohort": "released", "case": f"s{i}", "participant": f"s{i}", "status": "ok", "intact": arm(i < 4, i < 2), "vein": arm(i < 38, i < 2),
+                "others": arm(i < 4, i < 30), "half": arm(i < 20, i < 15)} for i in range(40)]
+    table = MA.experiment(records)
+    vein = pick(table, junction=MA.LEFT, arm="vein", quantity="open, minus intact")
+    assert (vein.gained, vein.lost, vein.pct) == (34, 0, 85) and vein.p < 1e-6
+    assert pick(table, junction=MA.LEFT, arm="others", quantity="open, minus intact").pct == 0
+    assert pick(table, junction="aorta to iliac_artery_left", arm="others", quantity="open").pct == 75
+    assert pick(table, junction="aorta", arm="half", quantity="Dice")["median"] == pytest.approx(0.9)
+    assert "TotalSegmentator" not in set(table.arm)
+    cohort = [{**r, "cohort": "AMOS"} for r in records]
+    known = pd.DataFrame({"cohort": "AMOS", "case": [f"s{i}" for i in range(39)], "inference_class26": ["disconnected"] * 26 + ["direct"] * 13})
+    own = pick(MA.experiment(cohort, known), arm="TotalSegmentator", quantity="open")
+    assert (own.events, own.n) == (26, 39)          # the case that is missing from the table of examinations is left out
+
+
 def test_flare_reports_only_what_its_short_scans_allow():
     def side(cls, size=None, narrowing=None):
         return {"class26": cls, "path": size is not None, "minimum_d_mm": size, "narrowing_pct": narrowing}
@@ -144,6 +165,28 @@ def test_flare_reports_only_what_its_short_scans_allow():
     assert (change.gained, change.lost) == (2, 1)
     assert pick(table, quantity="smallest diameter at the junction, mm", source="reference")["median"] == 7.0
     assert pick(table, quantity="change of the smallest diameter, mm")["median"] == 3.0
+
+
+def test_the_repeat_of_the_experiment_must_cover_the_same_examinations(tmp_path):
+    def arm(open_vein):
+        return {MA.LEFT: joint(not open_vein), "class26": "disconnected" if open_vein else "direct", "dice": {"aorta": 0.9}}
+    def run(folder, cut, cases):  # noqa: E306
+        (tmp_path / folder).mkdir()
+        with open(tmp_path / folder / "a.jsonl", "w") as f:
+            for k in cases:
+                f.write(json.dumps({"cohort": "released" if k < 5 else "AMOS", "case": f"s{k}", "participant": f"s{k}", "status": "ok", "intact": arm(k % 7 == 0),
+                                    "vein": arm(k < cut), "others": arm(k % 7 == 0), "half": arm(k % 2 == 0)}) + "\n")
+        return str(tmp_path / folder)
+    first, second, other = run("first", 40, range(45)), run("second", 30, range(45)), run("other", 30, range(1, 46))
+    (tmp_path / "cases.json").write_text(json.dumps({"held_out": sorted(f"s{k}" for k in range(5)), "train": ["t1", "t2"], "half_vein": ["t1"]}))
+    (tmp_path / "cuts.jsonl").write_text(json.dumps({"role": "training", "released": {"esophagus to stomach": {"linked": False}}}) + "\n")
+    call = ["--experiment", first, "--cases", str(tmp_path / "cases.json"), "--cuts", str(tmp_path / "cuts.jsonl"), "--epochs", "250", "--out", str(tmp_path)]
+    MA.main([*call, "--experiment-repeat", second])
+    opened = {name: pick(pd.read_csv(tmp_path / f"{name}.csv"), group="examinations of the cohorts", junction=MA.LEFT, arm="vein", quantity="open").events
+              for name in ("experiment", "experiment_repeat")}
+    assert opened == {"experiment": 35, "experiment_repeat": 25}
+    with pytest.raises(ValueError, match="other CTs"):
+        MA.main([*call, "--experiment-repeat", other])
 
 
 def test_the_lumen_table_counts_a_mask_that_is_narrow_where_the_ct_is_not():
@@ -178,6 +221,45 @@ def test_failed_or_repeated_records_stop_the_tables():
     with pytest.raises(ValueError):
         MA.checked([{"case": "a", "status": "ok"}] * 2, "x")
     assert np.isnan(MA.judged({"case": "a", "junctions": {"a to b": {"n": [0, 5]}}}, "a to b", {})[1])
+
+
+def test_the_diameters_of_the_experiment_count_no_path_and_narrowing_per_network():
+    def vessel(kind, narrowing=None):
+        return {"state": kind} | ({"narrowing_pct": narrowing, "minimum_d_mm": (100 - narrowing) / 10, "reference_d_mm": 10.0,
+                                   "minimum_to_label_change_mm": 3.0 if narrowing > 50 else 3.5} if narrowing is not None else {})
+    def line(k, arm, vein, artery=("path", 5.0)):  # noqa: E306
+        return {"cohort": "AMOS", "case": f"a{k}", "arm": arm, "status": "ok", "left_vein": vessel(*vein), "left_artery": vessel(*artery)}
+    records = []
+    for k in range(40):
+        records.append(line(k, "intact", ("no path",) if k < 4 else ("path", 60.0) if k < 10 else ("path", 20.0)))
+        records.append(line(k, "vein", ("no path",) if k < 30 else ("path", 80.0)))
+        records.append(line(k, "others", ("nonmeasurable",) if k == 0 else ("path", 20.0), ("no path",)))
+    records += [line(k, "total", ("path", 70.0)) for k in range(39)]           # TotalSegmentator may lack an examination
+    table = MA.experiment_diameters(records)
+    get = lambda arm, q, v="left_vein": pick(table, group="examinations of the cohorts", vessel=v, arm=arm, quantity=q)  # noqa: E731
+    bad = "no path or narrowing above 50%"
+    assert (get("intact", "no path").events, get("intact", bad).events, get("intact", bad).n) == (4, 10, 40)
+    assert (get("intact", "narrowing above 50%, where measured").events, get("intact", "narrowing above 50%, where measured").n) == (6, 36)
+    assert get("vein", bad).pct == 100 and get("vein", "narrowing, %")["median"] == 80 and get("total", bad).n == 39
+    change = get("vein", bad + ", minus intact")
+    assert (change.gained, change.lost, change.pct) == (30, 0, 75) and change.p < 1e-6
+    assert get("vein", "narrowing, minus intact")["median"] == 60 and get("vein", "narrowing, minus intact").n == 10
+    small = get("vein", "smallest diameter, minus intact")
+    assert small["median"] == -6 and small.n == 10
+    near = "narrowest point within 3 mm of a change of label"
+    assert get("intact", "smallest diameter, mm")["median"] == 8 and get("vein", "smallest diameter, mm")["median"] == 2 and get("vein", "distal diameter, mm")["median"] == 10
+    assert (get("intact", near).events, get("intact", near).n) == (6, 36) and get("vein", near).pct == 100
+    assert get("others", "both labels present").events == 39 and get("others", bad + ", minus intact").n == 39
+    assert get("others", bad, "left_artery").pct == 100 and get("intact", bad, "left_artery").pct == 0
+    with pytest.raises(ValueError, match="did not see every examination"):
+        MA.experiment_diameters([r for r in records if (r["case"], r["arm"]) != ("a3", "vein")])
+    with pytest.raises(ValueError, match="twice"):
+        MA.experiment_diameters(records + records[:1])
+    with pytest.raises(ValueError, match="1 failed"):
+        MA.experiment_diameters([{**records[0], "status": "failed"}] + records[1:])
+    one = pd.DataFrame({"cohort": "AMOS", "case": [f"a{k}" for k in range(40)], "participant": [f"p{k // 2}" for k in range(40)]})
+    paired = pick(MA.experiment_diameters(records, one), vessel="left_vein", arm="vein", quantity=bad + ", minus intact")
+    assert paired.pct == 75 and paired.p > change.p                             # two examinations of one participant count as one
 
 
 def _ct(case, annotation_open, prediction_open, repeated, hu=160.0):

@@ -1,0 +1,136 @@
+group,junction,arm,quantity,events,n,pct,lo,hi,method,median,q1,q3,before,after,gained,lost,p
+held-out CTs,inferior_vena_cava to iliac_vena_left,intact,open,1,49,2.040816327,0.361167259,10.69352152,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,inferior_vena_cava to iliac_vena_left,vein,open,49,49,100,92.73021808,100,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,inferior_vena_cava to iliac_vena_left,vein,gap when open,,49,,,,,4.500000358,4.242640687,6.184658438,,,,,
+held-out CTs,inferior_vena_cava to iliac_vena_left,others,open,1,49,2.040816327,0.361167259,10.69352152,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,inferior_vena_cava to iliac_vena_left,half,open,31,49,63.26530612,49.26706756,75.33482703,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,inferior_vena_cava to iliac_vena_left,half,gap when open,,31,,,,,3,1.5,4.5,,,,,
+held-out CTs,inferior_vena_cava to iliac_vena_left,vein,"open, minus intact",48,49,97.95918367,93.87755102,100,cohort_stratified_participant_percentile,,,,2.040816327,100,48,0,4.262191598e-12
+held-out CTs,inferior_vena_cava to iliac_vena_left,others,"open, minus intact",0,49,0,-6.12244898,6.12244898,cohort_stratified_participant_percentile,,,,2.040816327,2.040816327,1,1,1
+held-out CTs,inferior_vena_cava to iliac_vena_left,half,"open, minus intact",30,49,61.2244898,46.93877551,75.51020408,cohort_stratified_participant_percentile,,,,2.040816327,63.26530612,30,0,4.320463058e-08
+held-out CTs,inferior_vena_cava to iliac_vena_right,intact,open,0,49,0,0,7.269781922,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,inferior_vena_cava to iliac_vena_right,vein,open,49,49,100,92.73021808,100,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,inferior_vena_cava to iliac_vena_right,vein,gap when open,,49,,,,,3.674234614,3.354101966,4.5,,,,,
+held-out CTs,inferior_vena_cava to iliac_vena_right,others,open,1,49,2.040816327,0.361167259,10.69352152,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,inferior_vena_cava to iliac_vena_right,half,open,32,49,65.30612245,51.31119429,77.07560717,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,inferior_vena_cava to iliac_vena_right,half,gap when open,,32,,,,,1.5,1.5,1.655330175,,,,,
+held-out CTs,inferior_vena_cava to iliac_vena_right,vein,"open, minus intact",49,49,100,92.74807363,100,exact_participants,,,,0,100,49,0,2.559625088e-12
+held-out CTs,inferior_vena_cava to iliac_vena_right,others,"open, minus intact",1,49,2.040816327,0,6.12244898,cohort_stratified_participant_percentile,,,,0,2.040816327,1,0,0.3173105079
+held-out CTs,inferior_vena_cava to iliac_vena_right,half,"open, minus intact",32,49,65.30612245,51.02040816,77.55102041,cohort_stratified_participant_percentile,,,,0,65.30612245,32,0,1.54172579e-08
+held-out CTs,aorta to iliac_artery_left,intact,open,0,49,0,0,7.269781922,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,aorta to iliac_artery_left,vein,open,0,50,0,0,7.134759913,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,aorta to iliac_artery_left,others,open,49,49,100,92.73021808,100,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,aorta to iliac_artery_left,others,gap when open,,49,,,,,4.242640687,3.354101966,4.5,,,,,
+held-out CTs,aorta to iliac_artery_left,half,open,21,49,42.85714286,30.02331908,56.72950691,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,aorta to iliac_artery_left,half,gap when open,,21,,,,,1.5,1.5,1.5,,,,,
+held-out CTs,aorta to iliac_artery_left,vein,"open, minus intact",0,49,0,,,not_estimable,,,,0,0,0,0,
+held-out CTs,aorta to iliac_artery_left,others,"open, minus intact",49,49,100,92.74807363,100,exact_participants,,,,0,100,49,0,2.559625088e-12
+held-out CTs,aorta to iliac_artery_left,half,"open, minus intact",21,49,42.85714286,28.57142857,57.14285714,cohort_stratified_participant_percentile,,,,0,42.85714286,21,0,4.592833712e-06
+held-out CTs,aorta to iliac_artery_right,intact,open,0,49,0,0,7.269781922,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,aorta to iliac_artery_right,vein,open,1,49,2.040816327,0.361167259,10.69352152,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,aorta to iliac_artery_right,others,open,49,49,100,92.73021808,100,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,aorta to iliac_artery_right,others,gap when open,,49,,,,,3.674234614,3,4.5,,,,,
+held-out CTs,aorta to iliac_artery_right,half,open,15,49,30.6122449,19.51549127,44.52789356,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,aorta to iliac_artery_right,half,gap when open,,15,,,,,1.5,1.5,2.359698277,,,,,
+held-out CTs,aorta to iliac_artery_right,vein,"open, minus intact",1,49,2.040816327,0,6.12244898,cohort_stratified_participant_percentile,,,,0,2.040816327,1,0,0.3173105079
+held-out CTs,aorta to iliac_artery_right,others,"open, minus intact",49,49,100,92.74807363,100,exact_participants,,,,0,100,49,0,2.559625088e-12
+held-out CTs,aorta to iliac_artery_right,half,"open, minus intact",15,49,30.6122449,18.36734694,44.89795918,cohort_stratified_participant_percentile,,,,0,30.6122449,15,0,0.0001075111767
+held-out CTs,esophagus to stomach,intact,open,12,45,26.66666667,15.96490352,41.03883775,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,esophagus to stomach,intact,gap when open,,12,,,,,1.5,1.5,3.354101966,,,,,
+held-out CTs,esophagus to stomach,vein,open,13,45,28.88888889,17.73008248,43.36854057,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,esophagus to stomach,vein,gap when open,,13,,,,,1.5,1.5,1.5,,,,,
+held-out CTs,esophagus to stomach,others,open,45,45,100,92.13484013,100,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,esophagus to stomach,others,gap when open,,45,,,,,4.5,4.242640687,4.974937186,,,,,
+held-out CTs,esophagus to stomach,half,open,37,45,82.22222222,68.67017537,90.70561049,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,esophagus to stomach,half,gap when open,,37,,,,,2.121320344,1.5,2.598076211,,,,,
+held-out CTs,esophagus to stomach,vein,"open, minus intact",1,45,2.222222222,-4.444444444,8.888888889,cohort_stratified_participant_percentile,,,,26.66666667,28.88888889,2,1,0.5637028617
+held-out CTs,esophagus to stomach,others,"open, minus intact",33,45,73.33333333,60,84.44444444,cohort_stratified_participant_percentile,,,,26.66666667,100,33,0,9.215887201e-09
+held-out CTs,esophagus to stomach,half,"open, minus intact",25,45,55.55555556,40,71.11111111,cohort_stratified_participant_percentile,,,,26.66666667,82.22222222,26,1,1.499875794e-06
+held-out CTs,inferior_vena_cava,intact,Dice,,50,,0.9658108631,0.9756494868,,0.9712418774,0.9565423682,0.9771743353,,,,,
+held-out CTs,iliac_vena_left,intact,Dice,,50,,0.9617119503,0.9722334744,,0.9702038233,0.9546365416,0.9747412318,,,,,
+held-out CTs,iliac_vena_right,intact,Dice,,50,,0.9572516836,0.9673596412,,0.9636635705,0.9517374768,0.9689823415,,,,,
+held-out CTs,aorta,intact,Dice,,50,,0.9795457536,0.9854882468,,0.9834337707,0.9722247384,0.9869784071,,,,,
+held-out CTs,iliac_artery_left,intact,Dice,,50,,0.9625972102,0.9711797636,,0.9678964428,0.9538878629,0.9748674404,,,,,
+held-out CTs,iliac_artery_right,intact,Dice,,50,,0.9581183247,0.970015869,,0.9640478594,0.9496207835,0.9731525482,,,,,
+held-out CTs,esophagus,intact,Dice,,45,,0.9507904931,0.966754485,,0.96073903,0.9433791858,0.9689781022,,,,,
+held-out CTs,stomach,intact,Dice,,49,,0.9705662888,0.9807384821,,0.9770984598,0.9630901787,0.9832535199,,,,,
+held-out CTs,inferior_vena_cava,vein,Dice,,50,,0.9573807088,0.9685103504,,0.9647160054,0.953190494,0.9718448661,,,,,
+held-out CTs,iliac_vena_left,vein,Dice,,50,,0.9626370456,0.9743134802,,0.9695078455,0.9552960528,0.9759795706,,,,,
+held-out CTs,iliac_vena_right,vein,Dice,,50,,0.9575163399,0.9672573479,,0.9632387967,0.9526477192,0.9703516197,,,,,
+held-out CTs,aorta,vein,Dice,,50,,0.9793617454,0.9858390937,,0.9836651679,0.9723078,0.9871784642,,,,,
+held-out CTs,iliac_artery_left,vein,Dice,,50,,0.961183272,0.9710643294,,0.9655970306,0.9571532613,0.97545484,,,,,
+held-out CTs,iliac_artery_right,vein,Dice,,50,,0.9579269871,0.9706971332,,0.96554802,0.9482821163,0.9734668451,,,,,
+held-out CTs,esophagus,vein,Dice,,45,,0.9525698828,0.9636408364,,0.9609300854,0.9445526828,0.9676682063,,,,,
+held-out CTs,stomach,vein,Dice,,49,,0.9721654664,0.9815925567,,0.9787306237,0.9661000904,0.9836598606,,,,,
+held-out CTs,inferior_vena_cava,others,Dice,,50,,0.9618197725,0.9751854531,,0.9699752937,0.9540958679,0.9768727501,,,,,
+held-out CTs,iliac_vena_left,others,Dice,,50,,0.9633427525,0.9719958761,,0.9666339055,0.95457014,0.9757514881,,,,,
+held-out CTs,iliac_vena_right,others,Dice,,50,,0.9583761605,0.9663140437,,0.9618959734,0.9510369033,0.970753353,,,,,
+held-out CTs,aorta,others,Dice,,50,,0.9744044598,0.9796155934,,0.9776143835,0.9672704385,0.9833139121,,,,,
+held-out CTs,iliac_artery_left,others,Dice,,50,,0.9597653959,0.9709073702,,0.9682661193,0.9560739396,0.9735008198,,,,,
+held-out CTs,iliac_artery_right,others,Dice,,50,,0.9596351197,0.9704260986,,0.9669584475,0.9502906897,0.9722868397,,,,,
+held-out CTs,esophagus,others,Dice,,45,,0.9197942465,0.9398636082,,0.9335510614,0.9132085351,0.9466821886,,,,,
+held-out CTs,stomach,others,Dice,,49,,0.9686745095,0.980362141,,0.9757364316,0.9644814485,0.9824512897,,,,,
+held-out CTs,inferior_vena_cava,half,Dice,,50,,0.9623747918,0.9710532937,,0.9679794247,0.9568489017,0.9753102925,,,,,
+held-out CTs,iliac_vena_left,half,Dice,,50,,0.9635408906,0.972953469,,0.9691901201,0.9562037654,0.9757129013,,,,,
+held-out CTs,iliac_vena_right,half,Dice,,50,,0.9591676123,0.9673602757,,0.9623549864,0.9560117672,0.9712538038,,,,,
+held-out CTs,aorta,half,Dice,,50,,0.9771287156,0.9835306771,,0.9818947474,0.9711289868,0.9855466555,,,,,
+held-out CTs,iliac_artery_left,half,Dice,,50,,0.9630386332,0.9705003249,,0.9656217289,0.9547114171,0.9737180156,,,,,
+held-out CTs,iliac_artery_right,half,Dice,,50,,0.9558609285,0.9698057703,,0.9651431531,0.9471930916,0.9732644454,,,,,
+held-out CTs,esophagus,half,Dice,,45,,0.9357974781,0.9480493498,,0.9429774585,0.9299891862,0.9507847021,,,,,
+held-out CTs,stomach,half,Dice,,49,,0.9694731302,0.9818700549,,0.9765229611,0.9601790746,0.9830155632,,,,,
+examinations of the cohorts,inferior_vena_cava to iliac_vena_left,intact,open,68,293,23.20819113,18.77133106,27.64505119,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,inferior_vena_cava to iliac_vena_left,intact,gap when open,,68,,,,,34.67261431,6.577317559,87.7200323,,,,,
+examinations of the cohorts,inferior_vena_cava to iliac_vena_left,vein,open,290,293,98.97610922,97.6109215,100,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,inferior_vena_cava to iliac_vena_left,vein,gap when open,,290,,,,,4.74341649,3.354101966,7.5,,,,,
+examinations of the cohorts,inferior_vena_cava to iliac_vena_left,others,open,75,293,25.59726962,20.81911263,30.37542662,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,inferior_vena_cava to iliac_vena_left,others,gap when open,,75,,,,,33.70830758,5.408326913,85.19938979,,,,,
+examinations of the cohorts,inferior_vena_cava to iliac_vena_left,half,open,190,293,64.84641638,59.38566553,69.96587031,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,inferior_vena_cava to iliac_vena_left,half,gap when open,,190,,,,,3.354101966,2.121320344,9.453514767,,,,,
+examinations of the cohorts,inferior_vena_cava to iliac_vena_left,vein,"open, minus intact",222,293,75.76791809,71.33105802,80.20477816,cohort_stratified_participant_percentile,,,,23.20819113,98.97610922,222,0,3.31238918e-50
+examinations of the cohorts,inferior_vena_cava to iliac_vena_left,others,"open, minus intact",7,293,2.389078498,-1.365187713,6.14334471,cohort_stratified_participant_percentile,,,,23.20819113,25.59726962,19,12,0.2086677877
+examinations of the cohorts,inferior_vena_cava to iliac_vena_left,half,"open, minus intact",122,293,41.63822526,35.49488055,47.44027304,cohort_stratified_participant_percentile,,,,23.20819113,64.84641638,127,5,2.438377968e-26
+examinations of the cohorts,inferior_vena_cava to iliac_vena_right,intact,open,44,294,14.96598639,11.2244898,18.70748299,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,inferior_vena_cava to iliac_vena_right,intact,gap when open,,44,,,,,66.16157578,26.625,109.5564746,,,,,
+examinations of the cohorts,inferior_vena_cava to iliac_vena_right,vein,open,295,295,100,98.75731825,100,exact_participants,,,,,,,,
+examinations of the cohorts,inferior_vena_cava to iliac_vena_right,vein,gap when open,,295,,,,,4.242640687,3.354101966,4.5,,,,,
+examinations of the cohorts,inferior_vena_cava to iliac_vena_right,others,open,52,293,17.74744027,13.65187713,21.84300341,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,inferior_vena_cava to iliac_vena_right,others,gap when open,,52,,,,,75.89059706,42.83443624,93.97566567,,,,,
+examinations of the cohorts,inferior_vena_cava to iliac_vena_right,half,open,202,295,68.47457627,63.05084746,73.55932203,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,inferior_vena_cava to iliac_vena_right,half,gap when open,,202,,,,,1.5,1.5,3,,,,,
+examinations of the cohorts,inferior_vena_cava to iliac_vena_right,vein,"open, minus intact",250,294,85.03401361,81.29251701,88.7755102,cohort_stratified_participant_percentile,,,,14.96598639,100,250,0,2.596807039e-56
+examinations of the cohorts,inferior_vena_cava to iliac_vena_right,others,"open, minus intact",10,292,3.424657534,0,6.849315068,cohort_stratified_participant_percentile,,,,14.38356164,17.80821918,18,8,0.04986020376
+examinations of the cohorts,inferior_vena_cava to iliac_vena_right,half,"open, minus intact",158,294,53.7414966,47.61904762,59.52380952,cohort_stratified_participant_percentile,,,,14.96598639,68.70748299,162,4,1.427874663e-34
+examinations of the cohorts,aorta to iliac_artery_left,intact,open,24,297,8.080808081,5.050505051,11.44781145,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,aorta to iliac_artery_left,intact,gap when open,,24,,,,,74.73455237,61.93575409,91.56570221,,,,,
+examinations of the cohorts,aorta to iliac_artery_left,vein,open,20,297,6.734006734,4.04040404,9.764309764,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,aorta to iliac_artery_left,vein,gap when open,,20,,,,,68.23207907,58.39106043,82.61203302,,,,,
+examinations of the cohorts,aorta to iliac_artery_left,others,open,295,297,99.32659933,98.31649832,100,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,aorta to iliac_artery_left,others,gap when open,,295,,,,,4.242640687,3.354101966,4.5,,,,,
+examinations of the cohorts,aorta to iliac_artery_left,half,open,143,297,48.14814815,42.42424242,53.87205387,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,aorta to iliac_artery_left,half,gap when open,,143,,,,,1.5,1.5,3,,,,,
+examinations of the cohorts,aorta to iliac_artery_left,vein,"open, minus intact",-4,297,-1.346801347,-3.367003367,0.6734006734,cohort_stratified_participant_percentile,,,,8.080808081,6.734006734,3,7,0.2059032107
+examinations of the cohorts,aorta to iliac_artery_left,others,"open, minus intact",271,297,91.24579125,87.87878788,94.27609428,cohort_stratified_participant_percentile,,,,8.080808081,99.32659933,271,0,6.870131929e-61
+examinations of the cohorts,aorta to iliac_artery_left,half,"open, minus intact",119,297,40.06734007,34.34343434,45.79124579,cohort_stratified_participant_percentile,,,,8.080808081,48.14814815,122,3,1.866031879e-26
+examinations of the cohorts,aorta to iliac_artery_right,intact,open,25,294,8.503401361,5.442176871,11.9047619,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,aorta to iliac_artery_right,intact,gap when open,,25,,,,,73.33143937,38.73951471,88.48728722,,,,,
+examinations of the cohorts,aorta to iliac_artery_right,vein,open,19,295,6.440677966,3.728813559,9.491525424,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,aorta to iliac_artery_right,vein,gap when open,,19,,,,,84.81302966,76.114814,113.4082444,,,,,
+examinations of the cohorts,aorta to iliac_artery_right,others,open,293,295,99.3220339,98.30508475,100,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,aorta to iliac_artery_right,others,gap when open,,293,,,,,4.242640687,3.354101966,4.5,,,,,
+examinations of the cohorts,aorta to iliac_artery_right,half,open,118,295,40,34.57627119,45.42372881,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,aorta to iliac_artery_right,half,gap when open,,118,,,,,1.5,1.5,3,,,,,
+examinations of the cohorts,aorta to iliac_artery_right,vein,"open, minus intact",-7,294,-2.380952381,-4.761904762,-0.3401360544,cohort_stratified_participant_percentile,,,,8.503401361,6.12244898,2,9,0.03480847881
+examinations of the cohorts,aorta to iliac_artery_right,others,"open, minus intact",267,294,90.81632653,87.41496599,93.87755102,cohort_stratified_participant_percentile,,,,8.503401361,99.31972789,267,0,5.113985374e-60
+examinations of the cohorts,aorta to iliac_artery_right,half,"open, minus intact",92,294,31.29251701,25.51020408,37.07482993,cohort_stratified_participant_percentile,,,,8.503401361,39.79591837,99,7,4.041331758e-19
+examinations of the cohorts,esophagus to stomach,intact,open,112,294,38.0952381,32.99319728,43.53741497,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,esophagus to stomach,intact,gap when open,,112,,,,,2.121320344,1.5,7.64852927,,,,,
+examinations of the cohorts,esophagus to stomach,vein,open,108,295,36.61016949,31.18644068,42.03389831,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,esophagus to stomach,vein,gap when open,,108,,,,,2.121320344,1.5,7.5,,,,,
+examinations of the cohorts,esophagus to stomach,others,open,294,294,100,98.7531179,100,exact_participants,,,,,,,,
+examinations of the cohorts,esophagus to stomach,others,gap when open,,294,,,,,4.5,4.242640687,5.408326913,,,,,
+examinations of the cohorts,esophagus to stomach,half,open,231,294,78.57142857,73.80952381,83.33333333,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,esophagus to stomach,half,gap when open,,231,,,,,2.121320344,1.5,3.354101966,,,,,
+examinations of the cohorts,esophagus to stomach,vein,"open, minus intact",-5,294,-1.700680272,-5.782312925,2.040816327,cohort_stratified_participant_percentile,,,,38.0952381,36.39455782,15,20,0.3980247195
+examinations of the cohorts,esophagus to stomach,others,"open, minus intact",181,293,61.77474403,56.31399317,67.23549488,cohort_stratified_participant_percentile,,,,38.22525597,100,181,0,2.931453547e-41
+examinations of the cohorts,esophagus to stomach,half,"open, minus intact",118,293,40.27303754,34.81228669,46.07508532,cohort_stratified_participant_percentile,,,,38.22525597,78.49829352,121,3,3.086385047e-26
+examinations of the cohorts,inferior_vena_cava to iliac_vena_left,TotalSegmentator,open,176,294,59.86394558,54.76190476,64.96598639,cohort_stratified_participant_percentile,,,,,,,,

@@ -1,0 +1,159 @@
+group,vessel,arm,quantity,events,n,pct,lo,hi,method,median,q1,q3,before,after,gained,lost,p
+held-out CTs,left_vein,intact,both labels present,50,50,100,92.86524009,100,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,left_vein,intact,no path,1,50,2,0.3539259272,10.49544359,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,left_vein,intact,no path or narrowing above 50%,15,50,30,19.1035535,43.75035046,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,left_vein,intact,"narrowing above 50%, where measured",14,47,29.78723404,18.6512505,43.97767392,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,left_vein,intact,"narrowing, %",,47,,26.57276995,42.36466469,,33.66654766,22.28433509,52.38295587,,,,,
+held-out CTs,left_vein,intact,narrowest point within 3 mm of a change of label,37,47,78.72340426,65.09597329,88.010292,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,left_vein,intact,"smallest diameter, mm",,47,,9.29,10.88,,10.26,8.355,11.495,,,,,
+held-out CTs,left_vein,intact,"distal diameter, mm",,47,,15.025,16.675,,15.98,14.5575,17.1925,,,,,
+held-out CTs,left_vein,vein,both labels present,50,50,100,92.86524009,100,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,left_vein,vein,no path,49,50,98,89.50455641,99.64607407,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,left_vein,vein,no path or narrowing above 50%,49,50,98,89.50455641,99.64607407,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,left_vein,others,both labels present,50,50,100,92.86524009,100,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,left_vein,others,no path,1,50,2,0.3539259272,10.49544359,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,left_vein,others,no path or narrowing above 50%,14,50,28,17.47417067,41.6651237,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,left_vein,others,"narrowing above 50%, where measured",13,47,27.65957447,16.93656337,41.75856362,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,left_vein,others,"narrowing, %",,47,,26.79487179,46.00952114,,36.82669789,20.83649529,50.97194145,,,,,
+held-out CTs,left_vein,others,narrowest point within 3 mm of a change of label,39,47,82.9787234,69.86022403,91.11363612,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,left_vein,others,"smallest diameter, mm",,47,,8.87,10.79,,10.11,8.24,11.41,,,,,
+held-out CTs,left_vein,others,"distal diameter, mm",,47,,15.24,16.89,,16.035,14.4275,17.0625,,,,,
+held-out CTs,left_vein,half,both labels present,50,50,100,92.86524009,100,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,left_vein,half,no path,31,50,62,48.15044693,74.13721069,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,left_vein,half,no path or narrowing above 50%,47,50,94,83.78290831,97.93850297,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,left_vein,half,"narrowing above 50%, where measured",16,18,88.88888889,67.20023487,96.89804774,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,left_vein,half,"narrowing, %",,18,,77.24483286,96.11400998,,89.59083243,76.13128797,96.42906765,,,,,
+held-out CTs,left_vein,half,narrowest point within 3 mm of a change of label,18,18,100,82.41207764,100,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,left_vein,half,"smallest diameter, mm",,18,,0.56,3.2,,1.62,0.56,3.36,,,,,
+held-out CTs,left_vein,half,"distal diameter, mm",,18,,13.84,16.5025,,15.105,13.70875,16.62125,,,,,
+held-out CTs,left_vein,vein,"no path or narrowing above 50%, minus intact",34,50,68,54,80,cohort_stratified_participant_percentile,,,,30,98,34,0,5.511207252e-09
+held-out CTs,left_vein,others,"no path or narrowing above 50%, minus intact",-1,50,-2,-16,10,cohort_stratified_participant_percentile,,,,30,28,5,6,0.7630246006
+held-out CTs,left_vein,others,"narrowing, minus intact",,46,,-4.141378079,3.746111988,,-0.4499512591,-7.409297025,5.84556169,,,,,0.9000154752
+held-out CTs,left_vein,others,"smallest diameter, minus intact",,46,,-0.64,0.58,,0.05,-0.8675,1.165,,,,,0.9235648984
+held-out CTs,left_vein,half,"no path or narrowing above 50%, minus intact",32,50,64,50,78,cohort_stratified_participant_percentile,,,,30,94,32,0,1.54172579e-08
+held-out CTs,left_vein,half,"narrowing, minus intact",,18,,30.30345737,60.65837099,,49.88783038,27.77152735,63.3127325,,,,,0.000233229334
+held-out CTs,left_vein,half,"smallest diameter, minus intact",,18,,-9.41,-4.51,,-7.625,-9.77,-4.2925,,,,,0.000233229334
+held-out CTs,left_artery,intact,both labels present,50,50,100,92.86524009,100,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,left_artery,intact,no path,0,50,0,0,7.134759913,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,left_artery,intact,no path or narrowing above 50%,0,50,0,0,7.134759913,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,left_artery,intact,"narrowing above 50%, where measured",0,49,0,0,7.269781922,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,left_artery,intact,"narrowing, %",,49,,1.063337957,5.57868443,,3.053763441,-0.2544529262,7.113402062,,,,,
+held-out CTs,left_artery,intact,narrowest point within 3 mm of a change of label,0,49,0,0,7.269781922,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,left_artery,intact,"smallest diameter, mm",,49,,11.16,12.15,,11.4,10.54,12.58,,,,,
+held-out CTs,left_artery,intact,"distal diameter, mm",,49,,11.09,12.435,,12.01,10.665,12.825,,,,,
+held-out CTs,left_artery,vein,both labels present,50,50,100,92.86524009,100,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,left_artery,vein,no path,0,50,0,0,7.134759913,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,left_artery,vein,no path or narrowing above 50%,0,50,0,0,7.134759913,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,left_artery,vein,"narrowing above 50%, where measured",0,49,0,0,7.269781922,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,left_artery,vein,"narrowing, %",,49,,1.548433561,5.921364282,,3.398243604,-1.70178282,7.60425184,,,,,
+held-out CTs,left_artery,vein,narrowest point within 3 mm of a change of label,0,49,0,0,7.269781922,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,left_artery,vein,"smallest diameter, mm",,49,,10.87,12.06,,11.56,10.2,12.55,,,,,
+held-out CTs,left_artery,vein,"distal diameter, mm",,49,,10.995,12.34,,12.01,10.545,12.83,,,,,
+held-out CTs,left_artery,others,both labels present,50,50,100,92.86524009,100,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,left_artery,others,no path,50,50,100,92.86524009,100,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,left_artery,others,no path or narrowing above 50%,50,50,100,92.86524009,100,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,left_artery,half,both labels present,50,50,100,92.86524009,100,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,left_artery,half,no path,11,50,22,12.75391597,35.24154958,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,left_artery,half,no path or narrowing above 50%,42,50,84,71.48578394,91.66257932,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,left_artery,half,"narrowing above 50%, where measured",31,38,81.57894737,66.58114193,90.77823481,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,left_artery,half,"narrowing, %",,38,,70.24028026,86.13658213,,77.23375487,64.91586298,91.67175832,,,,,
+held-out CTs,left_artery,half,narrowest point within 3 mm of a change of label,35,38,92.10526316,79.20062854,97.27854045,Wilson_independent_case_proxies,,,,,,,,
+held-out CTs,left_artery,half,"smallest diameter, mm",,38,,1.49,3.7,,2.905,0.98,4.24,,,,,
+held-out CTs,left_artery,half,"distal diameter, mm",,38,,11.0825,12.5775,,11.9225,10.6525,12.95875,,,,,
+held-out CTs,left_artery,vein,"no path or narrowing above 50%, minus intact",0,50,0,,,not_estimable,,,,0,0,0,0,
+held-out CTs,left_artery,vein,"narrowing, minus intact",,49,,-0.3542725095,0.3059773489,,0.1569714699,-1.622875472,0.936702723,,,,,0.7844300001
+held-out CTs,left_artery,vein,"smallest diameter, minus intact",,49,,-0.08,0,,-0.05,-0.14,0.07,,,,,0.1384230937
+held-out CTs,left_artery,others,"no path or narrowing above 50%, minus intact",50,50,100,92.88782635,100,exact_participants,,,,0,100,50,0,1.537459794e-12
+held-out CTs,left_artery,half,"no path or narrowing above 50%, minus intact",42,50,84,74,94,cohort_stratified_participant_percentile,,,,0,84,42,0,9.127341799e-11
+held-out CTs,left_artery,half,"narrowing, minus intact",,38,,62.60717206,81.28029487,,71.80947516,58.05851555,85.85510039,,,,,7.739732463e-08
+held-out CTs,left_artery,half,"smallest diameter, minus intact",,38,,-9.37,-7.49,,-8.975,-10.585,-6.615,,,,,7.736700151e-08
+examinations of the cohorts,left_vein,intact,both labels present,294,300,98,96.33333333,99.33333333,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_vein,intact,no path,68,294,23.1292517,18.70748299,27.55102041,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_vein,intact,no path or narrowing above 50%,154,294,52.38095238,46.93877551,57.82312925,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_vein,intact,"narrowing above 50%, where measured",86,210,40.95238095,34.28571429,47.61904762,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_vein,intact,"narrowing, %",,210,,38.83959044,48.29106946,,42.94239153,25.16321484,62.01252226,,,,,
+examinations of the cohorts,left_vein,intact,narrowest point within 3 mm of a change of label,181,210,86.19047619,81.42857143,90.47619048,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_vein,intact,"smallest diameter, mm",,210,,7.82,9.17,,8.56,5.2375,11.045,,,,,
+examinations of the cohorts,left_vein,intact,"distal diameter, mm",,210,,14.375,15.19,,14.785,13.505,16.19375,,,,,
+examinations of the cohorts,left_vein,vein,both labels present,296,300,98.66666667,97.33333333,99.66666667,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_vein,vein,no path,293,296,98.98648649,97.63513514,100,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_vein,vein,no path or narrowing above 50%,296,296,100,98.76149039,100,exact_participants,,,,,,,,
+examinations of the cohorts,left_vein,others,both labels present,293,300,97.66666667,96,99.00833333,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_vein,others,no path,75,293,25.59726962,20.81911263,30.37542662,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_vein,others,no path or narrowing above 50%,144,293,49.14675768,43.68600683,54.60750853,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_vein,others,"narrowing above 50%, where measured",69,203,33.99014778,27.5862069,40.39408867,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_vein,others,"narrowing, %",,203,,35.14419852,44.07582938,,38.39824465,25.95458936,60.07575408,,,,,
+examinations of the cohorts,left_vein,others,narrowest point within 3 mm of a change of label,175,203,86.20689655,81.28078818,90.64039409,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_vein,others,"smallest diameter, mm",,203,,8.46,9.79,,9.2,5.74,11.105,,,,,
+examinations of the cohorts,left_vein,others,"distal diameter, mm",,203,,14.587875,15.38525,,14.925,13.685,16.315,,,,,
+examinations of the cohorts,left_vein,half,both labels present,293,300,97.66666667,96,99.00833333,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_vein,half,no path,190,293,64.84641638,59.38566553,69.96587031,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_vein,half,no path or narrowing above 50%,264,293,90.10238908,86.6894198,93.51535836,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_vein,half,"narrowing above 50%, where measured",74,96,77.08333333,68.75,85.41666667,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_vein,half,"narrowing, %",,96,,66.24699728,83.07885997,,76.06038238,52.60009026,93.39361377,,,,,
+examinations of the cohorts,left_vein,half,narrowest point within 3 mm of a change of label,92,96,95.83333333,91.66666667,98.95833333,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_vein,half,"smallest diameter, mm",,96,,2.59,5.14025,,3.57,1.0925,6.9375,,,,,
+examinations of the cohorts,left_vein,half,"distal diameter, mm",,96,,14.3275,15.41,,14.955,13.5525,16.14625,,,,,
+examinations of the cohorts,left_vein,total,both labels present,294,300,98,96.33333333,99.33333333,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_vein,total,no path,176,294,59.86394558,54.76190476,64.96598639,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_vein,total,no path or narrowing above 50%,280,294,95.23809524,92.85714286,97.61904762,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_vein,total,"narrowing above 50%, where measured",104,109,95.41284404,90.82568807,99.08256881,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_vein,total,"narrowing, %",,109,,83.18903319,89.60701526,,85.9408796,76.30604689,93.7360179,,,,,
+examinations of the cohorts,left_vein,total,narrowest point within 3 mm of a change of label,109,109,100,96.67233352,100,exact_participants,,,,,,,,
+examinations of the cohorts,left_vein,total,"smallest diameter, mm",,109,,1.6,2.59,,2.19,0.98,3.34,,,,,
+examinations of the cohorts,left_vein,total,"distal diameter, mm",,109,,14.395,15.645,,15.09,13.955,16.19,,,,,
+examinations of the cohorts,left_vein,vein,"no path or narrowing above 50%, minus intact",140,294,47.61904762,42.17687075,53.06122449,cohort_stratified_participant_percentile,,,,52.38095238,100,140,0,2.66203489e-32
+examinations of the cohorts,left_vein,others,"no path or narrowing above 50%, minus intact",-10,293,-3.412969283,-8.19112628,1.365187713,cohort_stratified_participant_percentile,,,,52.55972696,49.14675768,21,31,0.1655178587
+examinations of the cohorts,left_vein,others,"narrowing, minus intact",,191,,-2.39747956,1.955109058,,-0.2944340111,-8.199186392,8.060743016,,,,,0.6891562651
+examinations of the cohorts,left_vein,others,"smallest diameter, minus intact",,191,,-0.2,0.43,,0.04,-1.245,1.245,,,,,0.5567976978
+examinations of the cohorts,left_vein,half,"no path or narrowing above 50%, minus intact",110,293,37.54266212,31.74061433,43.3447099,cohort_stratified_participant_percentile,,,,52.55972696,90.10238908,117,7,5.170688521e-23
+examinations of the cohorts,left_vein,half,"narrowing, minus intact",,91,,14.74950835,33.31876099,,25.04689022,4.833460551,45.4158462,,,,,4.961909475e-12
+examinations of the cohorts,left_vein,half,"smallest diameter, minus intact",,91,,-4.79,-2.26,,-3.41,-7.1,-0.68,,,,,5.879729241e-12
+examinations of the cohorts,left_vein,total,"no path or narrowing above 50%, minus intact",125,293,42.66211604,37.20136519,48.46416382,cohort_stratified_participant_percentile,,,,52.55972696,95.221843,126,1,1.372527489e-28
+examinations of the cohorts,left_vein,total,"narrowing, minus intact",,107,,40.02933665,54.7566719,,51.73645238,23.66360174,66.12006359,,,,,2.889936307e-19
+examinations of the cohorts,left_vein,total,"smallest diameter, minus intact",,107,,-8.45,-5.72,,-7.4,-10.13,-3.57,,,,,2.888799106e-19
+examinations of the cohorts,left_artery,intact,both labels present,299,300,99.66666667,99,100,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_artery,intact,no path,23,299,7.692307692,5.016722408,10.70234114,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_artery,intact,no path or narrowing above 50%,23,299,7.692307692,5.016722408,10.70234114,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_artery,intact,"narrowing above 50%, where measured",0,260,0,0,1.408782258,exact_participants,,,,,,,,
+examinations of the cohorts,left_artery,intact,"narrowing, %",,260,,0.2294157398,2.618671833,,1.57854903,-2.825080489,5.784523872,,,,,
+examinations of the cohorts,left_artery,intact,narrowest point within 3 mm of a change of label,6,260,2.307692308,0.7692307692,4.230769231,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_artery,intact,"smallest diameter, mm",,260,,10.425,10.88,,10.7,9.51,11.76,,,,,
+examinations of the cohorts,left_artery,intact,"distal diameter, mm",,260,,10.5449375,10.93,,10.7275,9.7125,11.81875,,,,,
+examinations of the cohorts,left_artery,vein,both labels present,298,300,99.33333333,98.33333333,100,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_artery,vein,no path,19,298,6.375838926,3.691275168,9.395973154,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_artery,vein,no path or narrowing above 50%,20,298,6.711409396,4.026845638,9.731543624,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_artery,vein,"narrowing above 50%, where measured",1,265,0.3773584906,0,1.132075472,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_artery,vein,"narrowing, %",,265,,0.9918068133,2.59422418,,1.621073961,-3.085150144,6.296851574,,,,,
+examinations of the cohorts,left_artery,vein,narrowest point within 3 mm of a change of label,19,265,7.169811321,4.150943396,10.18867925,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_artery,vein,"smallest diameter, mm",,265,,10.39,10.91,,10.7,9.42,11.81,,,,,
+examinations of the cohorts,left_artery,vein,"distal diameter, mm",,265,,10.425,10.89,,10.66,9.59,11.7,,,,,
+examinations of the cohorts,left_artery,others,both labels present,298,300,99.33333333,98.33333333,100,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_artery,others,no path,293,298,98.32214765,96.6442953,99.66442953,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_artery,others,no path or narrowing above 50%,294,298,98.65771812,97.31543624,99.66442953,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_artery,half,both labels present,299,300,99.66666667,99,100,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_artery,half,no path,106,299,35.45150502,30.10033445,40.80267559,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_artery,half,no path or narrowing above 50%,248,299,82.94314381,78.59531773,86.95652174,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_artery,half,"narrowing above 50%, where measured",142,181,78.45303867,72.37569061,84.53038674,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_artery,half,"narrowing, %",,181,,71.8171926,83.85864374,,78.58002407,57.0831398,93.41176471,,,,,
+examinations of the cohorts,left_artery,half,narrowest point within 3 mm of a change of label,174,181,96.13259669,93.37016575,98.89502762,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_artery,half,"smallest diameter, mm",,181,,1.78,2.99,,2.26,0.8,4.62,,,,,
+examinations of the cohorts,left_artery,half,"distal diameter, mm",,181,,10.355,10.82,,10.625,9.67,11.665,,,,,
+examinations of the cohorts,left_artery,total,both labels present,296,300,98.66666667,97.33333333,99.66666667,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_artery,total,no path,23,296,7.77027027,5.067567568,10.81081081,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_artery,total,no path or narrowing above 50%,26,296,8.783783784,5.743243243,12.16216216,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_artery,total,"narrowing above 50%, where measured",3,262,1.145038168,0,2.671755725,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_artery,total,"narrowing, %",,262,,3.593241162,6.461492098,,4.531454092,-1.624490505,14.56367451,,,,,
+examinations of the cohorts,left_artery,total,narrowest point within 3 mm of a change of label,98,262,37.40458015,31.67938931,43.12977099,cohort_stratified_participant_percentile,,,,,,,,
+examinations of the cohorts,left_artery,total,"smallest diameter, mm",,262,,9.66,10.335,,10.03,8.415,11.55,,,,,
+examinations of the cohorts,left_artery,total,"distal diameter, mm",,262,,10.32,10.905,,10.685,9.52,11.77625,,,,,
+examinations of the cohorts,left_artery,vein,"no path or narrowing above 50%, minus intact",-3,298,-1.006711409,-3.020134228,1.006711409,cohort_stratified_participant_percentile,,,,7.718120805,6.711409396,4,7,0.3657122963
+examinations of the cohorts,left_artery,vein,"narrowing, minus intact",,257,,-0.4216865159,0.4308367034,,0.08304005981,-1.679371679,1.731459177,,,,,0.9261913743
+examinations of the cohorts,left_artery,vein,"smallest diameter, minus intact",,257,,-0.07,0,,-0.03,-0.18,0.09,,,,,0.005224126487
+examinations of the cohorts,left_artery,others,"no path or narrowing above 50%, minus intact",271,298,90.93959732,87.58389262,93.95973154,cohort_stratified_participant_percentile,,,,7.718120805,98.65771812,271,0,6.870131929e-61
+examinations of the cohorts,left_artery,half,"no path or narrowing above 50%, minus intact",224,298,75.16778523,70.13422819,80.20134228,cohort_stratified_participant_percentile,,,,7.718120805,82.88590604,225,1,3.283075607e-50
+examinations of the cohorts,left_artery,half,"narrowing, minus intact",,177,,71.81494413,81.45183725,,77.13168829,49.57873944,88.39357476,,,,,1.115059177e-30
+examinations of the cohorts,left_artery,half,"smallest diameter, minus intact",,177,,-8.4,-7.33,,-7.94,-9.68,-5.37,,,,,9.168529016e-31
+examinations of the cohorts,left_artery,total,"no path or narrowing above 50%, minus intact",3,296,1.013513514,-2.027027027,4.054054054,cohort_stratified_participant_percentile,,,,7.77027027,8.783783784,13,10,0.5316145769
+examinations of the cohorts,left_artery,total,"narrowing, minus intact",,251,,1.280966919,3.789552026,,2.744708995,-0.6835571418,9.265553707,,,,,8.112407085e-14
+examinations of the cohorts,left_artery,total,"smallest diameter, minus intact",,251,,-0.45,-0.3,,-0.36,-1.07,-0.06,,,,,4.314848248e-26
