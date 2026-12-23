@@ -1,0 +1,79 @@
+vessel,group,quantity,events,n,pct,lo,hi,method,before,after,gained,lost,p,median,q1,q3
+left iliac vein,All,no path,203.0,1873,10.838227442605445,9.414862858091173,12.286347517730494,cohort_stratified_participant_percentile,47.62413240790176,58.462359850507205,205.0,2.0,4.887590599127064e-43,,,
+left iliac vein,All,no path or narrowing above 50 percent,134.0,1873,7.154297917778964,5.863539445628998,8.520900321543408,cohort_stratified_participant_percentile,89.21516284036305,96.36946075814203,153.0,19.0,2.3553947114830747e-24,,,
+left iliac vein,All,narrowing above 50 percent,110.0,758,14.511873350923482,11.655468777088174,17.466666666666665,cohort_stratified_participant_percentile,78.89182058047494,93.40369393139841,128.0,18.0,8.360800401032513e-20,,,
+left iliac vein,All,narrowest point within 3 mm of a label boundary,19.0,758,2.5065963060686016,1.176432191675626,3.937007874015748,cohort_stratified_participant_percentile,96.43799472295514,98.94459102902374,24.0,5.0,0.000344062600668955,,,
+left iliac vein,All,reference_d_mm,,758,,-0.015000000000000568,0.015000000000000568,,,,,,0.8655274889873357,0.0,-0.15499999999999936,0.14374999999999982
+left iliac vein,All,minimum_d_mm,,758,,-2.1100000000000003,-1.625,,,,,,6.932432507855395e-70,-1.875,-4.244999999999999,-0.20250000000000012
+left iliac vein,All,narrowing_pct,,758,,10.783100000000005,14.127899999999997,,,,,,1.7392461611812982e-69,12.376050000000003,1.4784500000000058,28.234975
+left iliac vein,All,narrowing_beyond_pct,,758,,-0.74573775,-0.28796150000000087,,,,,,0.00011870862831268007,-0.5223250000000004,-1.9965175000000008,1.1766975
+left iliac artery,All,no path,6.0,1873,0.32034169781099836,-0.16129032258064516,0.8492681755296296,cohort_stratified_participant_percentile,6.780565936999467,7.100907634810465,15.0,9.0,0.22067136191984327,,,
+left iliac artery,All,no path or narrowing above 50 percent,13.0,1873,0.6940736785904965,0.0536480686695279,1.3433637829124128,cohort_stratified_participant_percentile,8.916177255739456,9.610250934329951,25.0,12.0,0.03788128231538686,,,
+left iliac artery,All,narrowing above 50 percent,11.0,1695,0.6489675516224189,0.1189042979278693,1.1897857001218093,cohort_stratified_participant_percentile,2.005899705014749,2.6548672566371683,16.0,5.0,0.019630657257290664,,,
+left iliac artery,All,narrowest point within 3 mm of a label boundary,126.0,1695,7.433628318584071,5.769230769230769,9.074941451990632,cohort_stratified_participant_percentile,19.882005899705018,27.315634218289087,170.0,44.0,4.624956448746788e-17,,,
+left iliac artery,All,reference_d_mm,,1695,,-0.03750000000000053,-0.019999999999999574,,,,,,6.049154632240602e-10,-0.02999999999999936,-0.129999999999999,0.08000000000000096
+left iliac artery,All,minimum_d_mm,,1695,,-0.03999999999999915,0.0,,,,,,5.638445994359138e-06,-0.019999999999999574,-0.30999999999999983,0.19999999999999973
+left iliac artery,All,narrowing_pct,,1695,,-0.16530526381052682,0.24319163289202628,,,,,,0.01200199269955335,0.04495241349709023,-2.341309939517777,2.9895601713299413
+left iliac artery,All,narrowing_beyond_pct,,1695,,-1.4713064713064767,-1.1149599443501432,,,,,,5.850317458290221e-52,-1.2475604542666616,-3.6128761452694507,0.5178113726208307
+right iliac vein,All,no path,239.0,1871,12.77391769107429,11.212434178717672,14.353568294128172,cohort_stratified_participant_percentile,43.18546231961518,55.95938001068947,241.0,2.0,1.7423327945702628e-50,,,
+right iliac vein,All,no path or narrowing above 50 percent,319.0,1871,17.049706039551044,15.252393519532431,18.885970738547257,cohort_stratified_participant_percentile,76.0555852485302,93.10529128808123,342.0,23.0,1.350466093697268e-59,,,
+right iliac vein,All,narrowing above 50 percent,267.0,802,33.29177057356609,29.826732673267326,36.77750963918617,cohort_stratified_participant_percentile,53.11720698254364,86.40897755610972,288.0,21.0,1.6653182134199351e-50,,,
+right iliac vein,All,narrowest point within 3 mm of a label boundary,95.0,802,11.845386533665836,9.476143920501775,14.320995341543286,cohort_stratified_participant_percentile,84.53865336658353,96.38403990024938,103.0,8.0,2.6491960248069e-19,,,
+right iliac vein,All,reference_d_mm,,802,,-0.0649999999999995,-0.03500000000000014,,,,,,1.0423967153222328e-14,-0.049999999999998934,-0.16999999999999948,0.060000000000002274
+right iliac vein,All,minimum_d_mm,,802,,-3.42,-2.3899999999999997,,,,,,6.102761587011504e-80,-2.785,-6.225,-0.36
+right iliac vein,All,narrowing_pct,,802,,16.927696553479805,23.159668809839737,,,,,,3.224517096794276e-79,20.553610072836406,2.4456209075383626,44.38767658826
+right iliac vein,All,narrowing_beyond_pct,,802,,-1.0030279854010002,-0.7348157403832101,,,,,,4.705756951619326e-19,-0.8587537029752179,-2.4186491053773516,0.5943959212148912
+left iliac vein,All,"narrowing, native grid",,957,,69.685445,72.7436,,,,,,,70.8566,54.9124,84.1948
+left iliac vein,All,"no path or narrowing above 50 percent, native grid",1671.0,1873,89.21516284036305,87.72676351936053,90.60331019754405,cohort_stratified_participant_percentile,,,,,,,,
+left iliac vein,All,"bridging gap above 30 mm, native grid",50.0,892,5.605381165919283,4.171246711762495,7.174887892376682,cohort_stratified_participant_percentile,,,,,,,,
+left iliac vein,All,"narrowing, inference grid",,760,,84.1334,87.4824,,,,,,,86.15780000000001,74.32532499999999,94.61325000000001
+left iliac vein,All,"no path or narrowing above 50 percent, inference grid",1805.0,1873,96.36946075814203,95.49356223175965,97.19979526646509,cohort_stratified_participant_percentile,,,,,,,,
+left iliac vein,All,"bridging gap above 30 mm, inference grid",50.0,1095,4.5662100456621,3.3666969972702456,5.795801501273282,cohort_stratified_participant_percentile,,,,,,,,
+left iliac vein,AMOS,"narrowing, native grid",,158,,61.31465,69.78117875,,,,,,,65.5212,51.657725,82.1224
+left iliac vein,AMOS,"no path or narrowing above 50 percent, native grid",454.0,493,92.0892494929006,89.36831937561293,94.15933167529705,Wilson_independent_case_proxies,,,,,,,,
+left iliac vein,AMOS,"bridging gap above 30 mm, native grid",29.0,334,8.682634730538922,6.113329362937403,12.191546254331303,Wilson_independent_case_proxies,,,,,,,,
+left iliac vein,AMOS,"narrowing, inference grid",,119,,81.4731,87.9926,,,,,,,84.4348,72.53710000000001,92.5617
+left iliac vein,AMOS,"no path or narrowing above 50 percent, inference grid",487.0,493,98.78296146044624,97.37050743095807,99.44105920877135,Wilson_independent_case_proxies,,,,,,,,
+left iliac vein,AMOS,"bridging gap above 30 mm, inference grid",29.0,374,7.754010695187167,5.452844081749965,10.914194891080488,Wilson_independent_case_proxies,,,,,,,,
+left iliac vein,SAROS,"narrowing, native grid",,166,,60.95855,70.4936,,,,,,,67.19725,50.583775,79.016975
+left iliac vein,SAROS,"no path or narrowing above 50 percent, native grid",302.0,366,82.5136612021858,78.28998397135159,86.06191447694724,Wilson_independent_case_proxies,,,,,,,,
+left iliac vein,SAROS,"bridging gap above 30 mm, native grid",11.0,177,6.214689265536723,3.5052800965036326,10.784285465072681,Wilson_independent_case_proxies,,,,,,,,
+left iliac vein,SAROS,"narrowing, inference grid",,125,,83.189,90.1678,,,,,,,87.2392,74.8727,95.5382
+left iliac vein,SAROS,"no path or narrowing above 50 percent, inference grid",341.0,366,93.16939890710383,90.11117547898093,95.33084094817214,Wilson_independent_case_proxies,,,,,,,,
+left iliac vein,SAROS,"bridging gap above 30 mm, inference grid",11.0,223,4.932735426008969,2.7763776173882917,8.615481240793537,Wilson_independent_case_proxies,,,,,,,,
+left iliac vein,autoPET,"narrowing, native grid",,633,,71.4117,74.7905,,,,,,,73.4763,58.1045,85.4357
+left iliac vein,autoPET,"no path or narrowing above 50 percent, native grid",915.0,1014,90.23668639053254,88.33819241982506,92.13715194190338,cohort_stratified_participant_percentile,,,,,,,,
+left iliac vein,autoPET,"bridging gap above 30 mm, native grid",10.0,381,2.6246719160104988,1.0869565217391304,4.31266846361186,cohort_stratified_participant_percentile,,,,,,,,
+left iliac vein,autoPET,"narrowing, inference grid",,516,,83.95675,87.973,,,,,,,86.15780000000001,74.58495,94.538275
+left iliac vein,autoPET,"no path or narrowing above 50 percent, inference grid",977.0,1014,96.35108481262328,95.16284272203292,97.4659165644608,cohort_stratified_participant_percentile,,,,,,,,
+left iliac vein,autoPET,"bridging gap above 30 mm, inference grid",10.0,498,2.0080321285140563,0.8113590263691683,3.3398821218074657,cohort_stratified_participant_percentile,,,,,,,,
+left iliac vein,interval <=1.5 mm,"narrowing, native grid",,123,,81.9912,87.877,,,,,,,84.9571,74.39349999999999,91.96969999999999
+left iliac vein,interval <=1.5 mm,"no path or narrowing above 50 percent, native grid",265.0,276,96.01449275362319,93.47826086956522,98.18840579710145,cohort_stratified_participant_percentile,,,,,,,,
+left iliac vein,interval <=1.5 mm,"bridging gap above 30 mm, native grid",6.0,149,4.026845637583892,1.342281879194631,7.38255033557047,cohort_stratified_participant_percentile,,,,,,,,
+left iliac vein,interval <=1.5 mm,"narrowing, inference grid",,123,,81.3199,88.9027,,,,,,,83.9855,74.31710000000001,93.68515
+left iliac vein,interval <=1.5 mm,"no path or narrowing above 50 percent, inference grid",261.0,276,94.56521739130434,91.66666666666666,97.10144927536231,cohort_stratified_participant_percentile,,,,,,,,
+left iliac vein,interval <=1.5 mm,"bridging gap above 30 mm, inference grid",6.0,149,4.026845637583892,1.342281879194631,7.38255033557047,cohort_stratified_participant_percentile,,,,,,,,
+left iliac vein,interval >1.5 to 3 mm,"narrowing, native grid",,649,,68.7122,72.4928,,,,,,,70.4437,55.4939,82.5177
+left iliac vein,interval >1.5 to 3 mm,"no path or narrowing above 50 percent, native grid",1019.0,1145,88.99563318777292,87.16392020815265,90.77600019678484,cohort_stratified_participant_percentile,,,,,,,,
+left iliac vein,interval >1.5 to 3 mm,"bridging gap above 30 mm, native grid",15.0,483,3.1055900621118013,1.6528925619834711,4.732510288065844,cohort_stratified_participant_percentile,,,,,,,,
+left iliac vein,interval >1.5 to 3 mm,"narrowing, inference grid",,510,,84.3683,87.98835,,,,,,,86.5255,73.94685,94.5866
+left iliac vein,interval >1.5 to 3 mm,"no path or narrowing above 50 percent, inference grid",1101.0,1145,96.15720524017468,95.04424778761062,97.22703639514731,cohort_stratified_participant_percentile,,,,,,,,
+left iliac vein,interval >1.5 to 3 mm,"bridging gap above 30 mm, inference grid",15.0,625,2.4,1.2738853503184715,3.668408059067213,cohort_stratified_participant_percentile,,,,,,,,
+left iliac vein,interval >3 mm,"narrowing, native grid",,185,,58.2067,64.92621249999993,,,,,,,60.1016,46.3824,76.2477
+left iliac vein,interval >3 mm,"no path or narrowing above 50 percent, native grid",387.0,452,85.61946902654867,82.30088495575221,88.71681415929203,cohort_stratified_participant_percentile,,,,,,,,
+left iliac vein,interval >3 mm,"bridging gap above 30 mm, native grid",29.0,260,11.153846153846155,7.307692307692308,15.0,cohort_stratified_participant_percentile,,,,,,,,
+left iliac vein,interval >3 mm,"narrowing, inference grid",,127,,82.2724,88.9902,,,,,,,86.3765,74.48310000000001,95.38159999999999
+left iliac vein,interval >3 mm,"no path or narrowing above 50 percent, inference grid",443.0,452,98.00884955752213,96.68141592920354,99.11504424778761,cohort_stratified_participant_percentile,,,,,,,,
+left iliac vein,interval >3 mm,"bridging gap above 30 mm, inference grid",29.0,321,9.034267912772584,5.919003115264798,12.149532710280374,cohort_stratified_participant_percentile,,,,,,,,
+left iliac vein,adequately opacified,"narrowing, native grid",,302,,72.51915,75.97269375,,,,,,,74.44295,60.40845,84.443
+left iliac vein,adequately opacified,"no path or narrowing above 50 percent, native grid",421.0,467,90.14989293361884,87.4200079552655,92.77899343544857,cohort_stratified_participant_percentile,,,,,,,,
+left iliac vein,adequately opacified,"bridging gap above 30 mm, native grid",4.0,162,2.4691358024691357,0.6060606060606061,5.0,cohort_stratified_participant_percentile,,,,,,,,
+left iliac vein,adequately opacified,"narrowing, inference grid",,258,,82.0321,88.57075,,,,,,,85.1097,74.30715000000001,93.700525
+left iliac vein,adequately opacified,"no path or narrowing above 50 percent, inference grid",450.0,467,96.35974304068522,94.60043196544277,97.88135593220339,cohort_stratified_participant_percentile,,,,,,,,
+left iliac vein,adequately opacified,"bridging gap above 30 mm, inference grid",4.0,206,1.9417475728155338,0.4761904761904762,3.9215686274509802,cohort_stratified_participant_percentile,,,,,,,,
+left iliac vein,not adequately opacified,"narrowing, native grid",,655,,67.2262,71.15376499999999,,,,,,,69.6877,52.90575,83.48089999999999
+left iliac vein,not adequately opacified,"no path or narrowing above 50 percent, native grid",1250.0,1406,88.90469416785206,87.17760398173455,90.55793991416309,cohort_stratified_participant_percentile,,,,,,,,
+left iliac vein,not adequately opacified,"bridging gap above 30 mm, native grid",46.0,730,6.301369863013699,4.57681793907354,8.137931034482758,cohort_stratified_participant_percentile,,,,,,,,
+left iliac vein,not adequately opacified,"narrowing, inference grid",,502,,84.12275,87.74629999999999,,,,,,,86.3487,74.364975,94.99527499999999
+left iliac vein,not adequately opacified,"no path or narrowing above 50 percent, inference grid",1355.0,1406,96.37268847795164,95.37037037037037,97.30305180979418,cohort_stratified_participant_percentile,,,,,,,,
+left iliac vein,not adequately opacified,"bridging gap above 30 mm, inference grid",46.0,889,5.174353205849269,3.777619047619048,6.6815144766147,cohort_stratified_participant_percentile,,,,,,,,

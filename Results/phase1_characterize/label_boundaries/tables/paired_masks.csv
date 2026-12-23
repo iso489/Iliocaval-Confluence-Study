@@ -1,0 +1,67 @@
+vessel,grid,quantity,events,n,pct,lo,hi,method,median,q1,q3
+left_vein,native,joined by faces,763,1873,40.7367859,38.48223537,43.02513603,cohort_stratified_participant_percentile,,,
+left_vein,native,"joined by edges, not by faces",195,1873,10.41110518,9.032602886,11.79631403,cohort_stratified_participant_percentile,,,
+left_vein,native,joined by corners only,23,1873,1.227976508,0.7490636704,1.759085288,cohort_stratified_participant_percentile,,,
+left_vein,native,disconnected,892,1873,47.62413241,45.37624399,49.91905455,cohort_stratified_participant_percentile,,,
+left_vein,native,"disconnected, 6 neighbors",1110,1873,59.2632141,56.97486397,61.51776463,cohort_stratified_participant_percentile,,,
+left_vein,native,"disconnected, 18 neighbors",915,1873,48.85210892,46.59151906,51.14798331,cohort_stratified_participant_percentile,,,
+left_vein,native,"disconnected, 26 neighbors",892,1873,47.62413241,45.37624399,49.91905455,cohort_stratified_participant_percentile,,,
+left_vein,native,"contact of the trunk with both branches, mm2",,1873,,0,1.593391418,,0,0,25.45996094
+left_vein,native,"contact of the trunk with both branches, mm2, where joined",,981,,16.64747429,21.79781024,,19.82862091,3.941917419,50.54473877
+left_vein,native,"contact of the branch with the rest, mm2",,1873,,16.4453125,19.18017926,,17.7734375,0,37.109375
+left_vein,native,"contact of the branch with the rest, mm2, where joined",,981,,27.86805725,32.39307404,,30.43066406,15.5078119,46.95195233
+left_vein,inference,joined by faces,381,1873,20.34169781,18.4424013,22.23983306,cohort_stratified_participant_percentile,,,
+left_vein,inference,"joined by edges, not by faces",334,1873,17.83235451,16.12898948,19.5572501,cohort_stratified_participant_percentile,,,
+left_vein,inference,joined by corners only,63,1873,3.363587827,2.536983624,4.266666667,cohort_stratified_participant_percentile,,,
+left_vein,inference,disconnected,1095,1873,58.46235985,56.20969399,60.72939256,cohort_stratified_participant_percentile,,,
+left_vein,inference,"disconnected, 6 neighbors",1492,1873,79.65830219,77.76016694,81.5575987,cohort_stratified_participant_percentile,,,
+left_vein,inference,"disconnected, 18 neighbors",1158,1873,61.82594768,59.62037772,64.05752738,cohort_stratified_participant_percentile,,,
+left_vein,inference,"disconnected, 26 neighbors",1095,1873,58.46235985,56.20969399,60.72939256,cohort_stratified_participant_percentile,,,
+left_vein,inference,"contact of the trunk with both branches, mm2",,1873,,0,0,,0,0,0
+left_vein,inference,"contact of the trunk with both branches, mm2, where joined",,778,,0,2.25,,2.25,0,6.75
+left_vein,inference,"contact of the branch with the rest, mm2",,1873,,15.75,18,,15.75,2.25,33.75
+left_vein,inference,"contact of the branch with the rest, mm2, where joined",,778,,24.75,29.25,,27,15.75,40.5
+right_vein,native,joined by faces,857,1871,45.80438268,43.46422808,48.11279471,cohort_stratified_participant_percentile,,,
+right_vein,native,"joined by edges, not by faces",170,1871,9.086050241,7.802547771,10.41898765,cohort_stratified_participant_percentile,,,
+right_vein,native,joined by corners only,22,1871,1.175841796,0.6974248927,1.697612732,cohort_stratified_participant_percentile,,,
+right_vein,native,disconnected,822,1871,43.93372528,41.68421721,46.22388859,cohort_stratified_participant_percentile,,,
+right_vein,native,"disconnected, 6 neighbors",1014,1871,54.19561732,51.88720529,56.53577192,cohort_stratified_participant_percentile,,,
+right_vein,native,"disconnected, 18 neighbors",844,1871,45.10956708,42.85695577,47.41941057,cohort_stratified_participant_percentile,,,
+right_vein,native,"disconnected, 26 neighbors",822,1871,43.93372528,41.68421721,46.22388859,cohort_stratified_participant_percentile,,,
+right_vein,native,"contact of the trunk with both branches, mm2",,1871,,0,1.558906555,,0,0,25.47412109
+right_vein,native,"contact of the trunk with both branches, mm2, where joined",,1049,,16.69271851,21.06353226,,19.22616959,3.77702713,49.12261963
+right_vein,native,"contact of the branch with the rest, mm2",,1871,,25.69403305,29.68977866,,27.32728577,4.702560425,60.06434631
+right_vein,native,"contact of the branch with the rest, mm2, where joined",,1049,,45.75862656,52.3125,,49.22531128,25.50252914,83.12231445
+right_vein,inference,joined by faces,402,1871,21.48583645,19.56986349,23.40085288,cohort_stratified_participant_percentile,,,
+right_vein,inference,"joined by edges, not by faces",347,1871,18.54623196,16.78172214,20.27674295,cohort_stratified_participant_percentile,,,
+right_vein,inference,joined by corners only,65,1871,3.474078033,2.623126338,4.371340889,cohort_stratified_participant_percentile,,,
+right_vein,inference,disconnected,1057,1871,56.49385355,54.19794958,58.82037534,cohort_stratified_participant_percentile,,,
+right_vein,inference,"disconnected, 6 neighbors",1469,1871,78.51416355,76.59914712,80.43013651,cohort_stratified_participant_percentile,,,
+right_vein,inference,"disconnected, 18 neighbors",1122,1871,59.96793159,57.74798928,62.30292964,cohort_stratified_participant_percentile,,,
+right_vein,inference,"disconnected, 26 neighbors",1057,1871,56.49385355,54.19794958,58.82037534,cohort_stratified_participant_percentile,,,
+right_vein,inference,"contact of the trunk with both branches, mm2",,1871,,0,0,,0,0,0
+right_vein,inference,"contact of the trunk with both branches, mm2, where joined",,814,,0,2.25,,0,0,6.75
+right_vein,inference,"contact of the branch with the rest, mm2",,1871,,15.75,20.25,,18,2.25,36
+right_vein,inference,"contact of the branch with the rest, mm2, where joined",,814,,29.25,31.5,,31.5,18,45
+left_artery,native,joined by faces,1739,1873,92.84570208,91.68477678,93.96876683,cohort_stratified_participant_percentile,,,
+left_artery,native,"joined by edges, not by faces",6,1873,0.3203416978,0.1060445387,0.5898123324,cohort_stratified_participant_percentile,,,
+left_artery,native,joined by corners only,1,1873,0.05339028297,0,0.1617250674,cohort_stratified_participant_percentile,,,
+left_artery,native,disconnected,127,1873,6.780565937,5.674518201,7.909022817,cohort_stratified_participant_percentile,,,
+left_artery,native,"disconnected, 6 neighbors",134,1873,7.154297918,6.031233172,8.315223223,cohort_stratified_participant_percentile,,,
+left_artery,native,"disconnected, 18 neighbors",128,1873,6.83395622,5.720450461,7.961830248,cohort_stratified_participant_percentile,,,
+left_artery,native,"disconnected, 26 neighbors",127,1873,6.780565937,5.674518201,7.909022817,cohort_stratified_participant_percentile,,,
+left_artery,native,"contact of the trunk with both branches, mm2",,1873,,161.2682439,171.6613874,,166.0549854,114.7240334,232.1411133
+left_artery,native,"contact of the trunk with both branches, mm2, where joined",,1746,,165.3515625,176.6807556,,171.4046312,122.2787466,236.5698239
+left_artery,native,"contact of the branch with the rest, mm2",,1873,,91.546875,97.06496899,,94.5676384,59.63671875,135.0421175
+left_artery,native,"contact of the branch with the rest, mm2, where joined",,1746,,93.91992188,100.1379776,,96.73319751,62.62217903,137.5762272
+left_artery,inference,joined by faces,1728,1873,92.25840897,91.06471774,93.41126461,cohort_stratified_participant_percentile,,,
+left_artery,inference,"joined by edges, not by faces",10,1873,0.5339028297,0.2148227712,0.8985200846,cohort_stratified_participant_percentile,,,
+left_artery,inference,joined by corners only,2,1873,0.1067805659,0,0.2683843264,cohort_stratified_participant_percentile,,,
+left_artery,inference,disconnected,133,1873,7.100907635,5.990205248,8.267578242,cohort_stratified_participant_percentile,,,
+left_artery,inference,"disconnected, 6 neighbors",145,1873,7.74159103,6.588735388,8.935282265,cohort_stratified_participant_percentile,,,
+left_artery,inference,"disconnected, 18 neighbors",135,1873,7.207688201,6.086492258,8.382282316,cohort_stratified_participant_percentile,,,
+left_artery,inference,"disconnected, 26 neighbors",133,1873,7.100907635,5.990205248,8.267578242,cohort_stratified_participant_percentile,,,
+left_artery,inference,"contact of the trunk with both branches, mm2",,1873,,157.5,168.75,,162,110.25,222.75
+left_artery,inference,"contact of the trunk with both branches, mm2, where joined",,1740,,162,173.25,,167.625,117,227.25
+left_artery,inference,"contact of the branch with the rest, mm2",,1873,,87.75,94.5,,92.25,58.5,130.5
+left_artery,inference,"contact of the branch with the rest, mm2, where joined",,1740,,91.125,96.75,,94.5,60.75,132.75

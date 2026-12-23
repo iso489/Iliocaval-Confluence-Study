@@ -25,11 +25,20 @@ and what a diameter measured across the boundary returns. They use the functions
 | 11 | `acquisition_headers.py`, `phase_estimate.py`, `acquisition_table.py` | public DICOM headers, dataset metadata, step 1 | recorded acquisition and estimated contrast phase |
 | 12 | `build_tables.py` | step 1 | one row per examination, one row per cut mask |
 | 13 | `sampling_experiment.py` | label maps on the native grid | planes kept at wider intervals, with one row per examination, interval, and offset |
-| 14 | `variants.py`, `analyse.py`, `supporting.py`, `further_analyses.py`, `network_analyses.py`, `mechanism_analyses.py`, `confluence_tables.py`, `review_analyses.py` | the records above | the summary tables |
-| 15 | `source_data.py` | steps 12 and 13 | the source data of the charts |
+| 13 | `mask_measures.py` | label maps on both grids | the contact between voxels that a connection needs, the contact area, and the masks sampled from 16 starts |
+| 13 | `phantom_measures.py` | nothing | the error of the measures on synthetic tubes of known width, narrowing, and gap |
+| 13 | `mask_measures.py` | label maps on both grids | the contact between voxels that a connection needs, the contact area, and the masks sampled from 16 starts |
+| 13 | `phantom_measures.py` | nothing | the error of the measures on synthetic tubes of known width, narrowing, and gap |
+| 14 | `variants.py`, `analyse.py`, `supporting.py`, `further_analyses.py`, `network_analyses.py`, `mechanism_analyses.py`, `confluence_tables.py`, `review_analyses.py`, `outcomes.py`, `paired_analyses.py` | the records above | the summary tables |
+| 15 | `source_data.py` | the published tables and measurements, named in `places.json` | the source data of the charts, one sheet per panel |
+| 16 | `make_figures.py` | the same, with the CTs, label maps, and renderings of the examples | the seven figures |
 
 `boundary_statistics.py` holds the statistics: resampling of participants within cohorts, the clustered McNemar test, and
-Holm's adjustment. `coverage_sheet.py` draws the examinations excluded for coverage, and `validate_tool.py` compares the program in
+Holm's adjustment. `figure_data.py` holds the numbers of every chart and compares them with the summary tables, `figure_style.py` the
+look of the figures, `figure_pictures.py` the pictures of single examinations, and `figure_cases.py`, `figure_new.py`, and `figure_kept.py` the
+layout of each figure. `figure_data.py` holds the numbers of every chart and compares them with the summary tables, `figure_style.py` the
+look of the figures, `figure_pictures.py` the pictures of single examinations, and `figure_cases.py`, `figure_new.py`, and `figure_kept.py` the
+layout of each figure. `coverage_sheet.py` draws the examinations excluded for coverage, and `validate_tool.py` compares the program in
 `Code/label_continuity/` with these measurements. Every script describes its input and output at the top and with `--help`.
 
 The resulting tables, and the commands that recompute them from the published measurements, are in
@@ -41,6 +50,10 @@ A manifest is a JSON list with one entry per examination (`cohort`, `case`, and 
 folder with the two label maps of each examination, `native_multilabel.nii.gz` and `internal_multilabel.nii.gz`. Images,
 masks, and model weights are not distributed. Besides the packages in `environment.yml`, steps 4 and 8 need TotalSegmentator
 2.17.0 with PyTorch, the variants `v3` and `released_v3` of `gpu_variants.py` need TotalSegmentator 3.0.1, `label_experiment.py` needs nnU-Net 2.8.1, and `vista3d_run.py` needs MONAI and safetensors.
+
+The examinations shown in the figures are listed in `Results/phase1_characterize/label_boundaries/cases/figure_examples.csv`, by panel.
+
+The examinations shown in the figures are listed in `Results/phase1_characterize/label_boundaries/cases/figure_examples.csv`, by panel.
 
 ## Tests
 

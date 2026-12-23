@@ -1,0 +1,73 @@
+group,measure,n,value,p5,p95,absolute,mean
+all,"joined labels read as joined, percent",480,99.7917,,,,
+all,"smallest diameter, mm",479,-0.205428,-0.777001,0.0110735,0.205428,-0.2854
+all,"distal diameter, mm",479,-0.0191584,-0.116406,0.0652271,0.0305362,-0.0212039
+all,"largest ball that passes, mm",480,-0.032018,-1.05076,0.713128,0.311616,-0.0656809
+all,"narrowing, points",479,1.38152,-0.226349,6.97661,1.40933,2.22382
+all,"above or below 50 percent as the truth, narrowing of 0 to 40 percent, percent",255,100,,,,
+all,"above or below 50 percent as the truth, narrowing of 40 to 60 percent, percent",128,90.625,,,,
+all,"above or below 50 percent as the truth, narrowing of 60 to 75 percent, percent",96,100,,,,
+slices of 2 mm or less,"joined labels read as joined, percent",122,100,,,,
+slices of 2 mm or less,"smallest diameter, mm",122,-0.126574,-0.411172,-0.0187357,0.128777,-0.165962
+slices of 2 mm or less,"distal diameter, mm",122,-0.0146481,-0.0793352,0.0570784,0.0241239,-0.0133373
+slices of 2 mm or less,"largest ball that passes, mm",122,-0.015865,-0.521133,0.599216,0.230281,-0.0230096
+slices of 2 mm or less,"narrowing, points",122,0.949249,0.00218554,3.58985,0.964596,1.33966
+slices of 2 mm or less,"above or below 50 percent as the truth, narrowing of 0 to 40 percent, percent",66,100,,,,
+slices of 2 mm or less,"above or below 50 percent as the truth, narrowing of 40 to 60 percent, percent",25,100,,,,
+slices of 2 mm or less,"above or below 50 percent as the truth, narrowing of 60 to 75 percent, percent",31,100,,,,
+slices of more than 2 to 3.5 mm,"joined labels read as joined, percent",185,100,,,,
+slices of more than 2 to 3.5 mm,"smallest diameter, mm",185,-0.21251,-0.580497,0.00487072,0.21251,-0.261993
+slices of more than 2 to 3.5 mm,"distal diameter, mm",185,-0.0199648,-0.105552,0.0546151,0.0318104,-0.0237161
+slices of more than 2 to 3.5 mm,"largest ball that passes, mm",185,0.00642534,-0.785989,0.70626,0.313141,-0.0276216
+slices of more than 2 to 3.5 mm,"narrowing, points",185,1.3549,-0.219449,5.45759,1.41744,2.1041
+slices of more than 2 to 3.5 mm,"above or below 50 percent as the truth, narrowing of 0 to 40 percent, percent",104,100,,,,
+slices of more than 2 to 3.5 mm,"above or below 50 percent as the truth, narrowing of 40 to 60 percent, percent",50,94,,,,
+slices of more than 2 to 3.5 mm,"above or below 50 percent as the truth, narrowing of 60 to 75 percent, percent",31,100,,,,
+slices of more than 3.5 mm,"joined labels read as joined, percent",173,99.422,,,,
+slices of more than 3.5 mm,"smallest diameter, mm",172,-0.321271,-1.24786,0.0388721,0.321271,-0.395295
+slices of more than 3.5 mm,"distal diameter, mm",172,-0.0214049,-0.130267,0.0815726,0.0387133,-0.0240817
+slices of more than 3.5 mm,"largest ball that passes, mm",173,-0.0716234,-1.16165,0.868541,0.380125,-0.136472
+slices of more than 3.5 mm,"narrowing, points",172,2.09859,-0.346519,9.38795,2.09859,2.97972
+slices of more than 3.5 mm,"above or below 50 percent as the truth, narrowing of 0 to 40 percent, percent",85,100,,,,
+slices of more than 3.5 mm,"above or below 50 percent as the truth, narrowing of 40 to 60 percent, percent",53,83.0189,,,,
+slices of more than 3.5 mm,"above or below 50 percent as the truth, narrowing of 60 to 75 percent, percent",34,100,,,,
+width below 12 mm,"joined labels read as joined, percent",159,99.3711,,,,
+width below 12 mm,"smallest diameter, mm",158,-0.274878,-1.23769,0.00747531,0.274878,-0.385857
+width below 12 mm,"distal diameter, mm",158,-0.0296031,-0.129832,0.0615787,0.0410668,-0.0328221
+width below 12 mm,"largest ball that passes, mm",159,-0.0711844,-0.947339,0.641601,0.310091,-0.100555
+width below 12 mm,"narrowing, points",158,2.55803,-0.247219,12.4222,2.55803,3.78071
+width below 12 mm,"above or below 50 percent as the truth, narrowing of 0 to 40 percent, percent",85,100,,,,
+width below 12 mm,"above or below 50 percent as the truth, narrowing of 40 to 60 percent, percent",44,81.8182,,,,
+width below 12 mm,"above or below 50 percent as the truth, narrowing of 60 to 75 percent, percent",29,100,,,,
+width of 12 mm or more,"joined labels read as joined, percent",321,100,,,,
+width of 12 mm or more,"smallest diameter, mm",321,-0.182147,-0.671361,0.0109034,0.182383,-0.235954
+width of 12 mm or more,"distal diameter, mm",321,-0.0131788,-0.105909,0.0658174,0.0268968,-0.0154853
+width of 12 mm or more,"largest ball that passes, mm",321,0.00150567,-1.05684,0.764435,0.313296,-0.048407
+width of 12 mm or more,"narrowing, points",321,1.07535,-0.159041,4.52794,1.09273,1.4575
+width of 12 mm or more,"above or below 50 percent as the truth, narrowing of 0 to 40 percent, percent",170,100,,,,
+width of 12 mm or more,"above or below 50 percent as the truth, narrowing of 40 to 60 percent, percent",84,95.2381,,,,
+width of 12 mm or more,"above or below 50 percent as the truth, narrowing of 60 to 75 percent, percent",67,100,,,,
+tilt of 30 degrees or less,"joined labels read as joined, percent",245,100,,,,
+tilt of 30 degrees or less,"smallest diameter, mm",245,-0.134039,-0.432783,0.0413957,0.140001,-0.165613
+tilt of 30 degrees or less,"distal diameter, mm",245,-0.0170508,-0.105273,0.065719,0.0297867,-0.0176182
+tilt of 30 degrees or less,"largest ball that passes, mm",245,0.0493344,-0.60128,0.708101,0.259755,0.0401903
+tilt of 30 degrees or less,"narrowing, points",245,0.858555,-0.354943,3.53923,0.911526,1.2395
+tilt of 30 degrees or less,"above or below 50 percent as the truth, narrowing of 0 to 40 percent, percent",129,100,,,,
+tilt of 30 degrees or less,"above or below 50 percent as the truth, narrowing of 40 to 60 percent, percent",63,96.8254,,,,
+tilt of 30 degrees or less,"above or below 50 percent as the truth, narrowing of 60 to 75 percent, percent",53,100,,,,
+tilt above 30 degrees,"joined labels read as joined, percent",235,99.5745,,,,
+tilt above 30 degrees,"smallest diameter, mm",234,-0.318451,-1.24447,-0.0448868,0.318451,-0.410819
+tilt above 30 degrees,"distal diameter, mm",234,-0.0211849,-0.125469,0.0631093,0.0325677,-0.0249582
+tilt above 30 degrees,"largest ball that passes, mm",235,-0.118521,-1.16281,0.742046,0.354724,-0.176057
+tilt above 30 degrees,"narrowing, points",234,2.13082,0.180693,9.7574,2.13082,3.25441
+tilt above 30 degrees,"above or below 50 percent as the truth, narrowing of 0 to 40 percent, percent",126,100,,,,
+tilt above 30 degrees,"above or below 50 percent as the truth, narrowing of 40 to 60 percent, percent",65,84.6154,,,,
+tilt above 30 degrees,"above or below 50 percent as the truth, narrowing of 60 to 75 percent, percent",43,100,,,,
+gap of 0.5 to 2 mm,"read as disconnected, percent",25,0,,,,
+gap of 0.5 to 2 mm,"gap where disconnected, mm",0,,,,,
+gap of 1.5 to 3 mm,"read as disconnected, percent",37,27.027,,,,
+gap of 1.5 to 3 mm,"gap where disconnected, mm",10,-0.749787,-1.22537,0.135098,0.749787,-0.67503
+gap of 3 to 5 mm,"read as disconnected, percent",50,74,,,,
+gap of 3 to 5 mm,"gap where disconnected, mm",37,-1.85869,-3.38452,-0.365819,1.85869,-1.8563
+gap of 5 to 10 mm,"read as disconnected, percent",128,100,,,,
+gap of 5 to 10 mm,"gap where disconnected, mm",128,-2.30014,-3.66542,0.0647119,2.30014,-2.16577

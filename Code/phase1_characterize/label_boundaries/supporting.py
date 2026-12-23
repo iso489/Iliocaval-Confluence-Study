@@ -114,17 +114,27 @@ def all_measured(v, m, name):
     return v
 
 
-def controls(m, folders):
+def vessel_frames(m, folders):
+    """One row per examination and grid for every vessel: whether there is a path, and its diameters."""
     left = pd.concat([m.assign(grid=g, path=~m[f"{g}_disc"], **{c: m[f"{g}_{c}"] for c in ("reference_d_mm", "minimum_d_mm", "narrowing_pct", "lowest_to_label_change_mm")})
                       [KEY + ["participant", "grid", "path", "adequate", "reference_d_mm", "minimum_d_mm", "narrowing_pct", "lowest_to_label_change_mm"]
                        + ([f"{g}_narrowing_beyond_pct"] if f"{g}_narrowing_beyond_pct" in m else [])].rename(columns={f"{g}_narrowing_beyond_pct": "narrowing_beyond_pct"})
                       for g in AN.GRIDS], ignore_index=True)
     vessels = {"left iliac vein": left}
-    for name, folder in folders.items():
-        if folder and any(pathlib.Path(folder).glob("*.jsonl*")):
-            v = all_measured(measured(folder), m, name)
+    for name, path in folders.items():
+        if path:                                       # a folder of files or one file; a vessel that was asked for is never left out silently
+            v = measured(path)
+            if v.empty:
+                raise ValueError(f"{name}: no measurements in {path}")
+            v = all_measured(v, m, name)
             v = v[~v.state.isin(["no label", "empty label"])]
             vessels[name] = v.merge(m[KEY + ["adequate"]], on=KEY, how="inner")
+    return vessels
+
+
+def controls(m, folders):
+    vessels = vessel_frames(m, folders)
+    left = vessels["left iliac vein"]
     rows = []
     for name, v in vessels.items():
         for g in AN.GRIDS:

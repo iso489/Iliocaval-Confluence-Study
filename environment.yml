@@ -3,6 +3,8 @@
 # The scripts that run a segmentation model need it, with PyTorch and a CUDA GPU: model_grid_audit.py,
 # class_score_resampling.py, and gpu_variants.py and second_reference.py in label_boundaries/.
 # vista3d_run.py needs MONAI and safetensors instead.
+# pyvista and vtk are needed only to draw the pictures of label surfaces (make_figures.py).
+# pyvista and vtk are needed only to draw the pictures of label surfaces (make_figures.py).
 name: ivcs-analysis
 channels:
   - conda-forge
@@ -15,8 +17,18 @@ dependencies:
   - simpleitk=2.5.2
   - scikit-image=0.25.2
   - matplotlib=3.10.6
+  - pillow=11.3.0
+  - pillow=11.3.0
   - statsmodels=0.14.6
   - threadpoolctl=3.6.0
   - openpyxl=3.1.5
   - pydicom=3.0.2
   - pytest=9.0.3
+  - pip
+  - pip:
+      - pyvista==0.49.1
+      - vtk==9.6.2
+  - pip
+  - pip:
+      - pyvista==0.49.1
+      - vtk==9.6.2

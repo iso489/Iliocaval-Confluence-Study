@@ -109,6 +109,23 @@ def cut(volume, first, others):
     return out
 
 
+def cut_size(volume, spacing):
+    """What a cut takes away at each junction: its volume, the volume of the whole label, and the area of the faces that touched before."""
+    out, voxel = {}, float(np.prod(spacing))
+    for pairs in CUTS.values():
+        for first, others in pairs:
+            a, b = volume == INDEX[first], np.isin(volume, [INDEX[name] for name in others])
+            gone = cut(volume, first, others) != volume
+            faces = 0.0
+            for axis in range(3):
+                x, y = [slice(None)] * 3, [slice(None)] * 3
+                x[axis], y[axis] = slice(1, None), slice(None, -1)
+                x, y = tuple(x), tuple(y)
+                faces += float(((a[x] & b[y]) | (b[x] & a[y])).sum()) * voxel / spacing[axis]
+            out[first] = {"removed_mm3": float(gone.sum()) * voxel, "label_mm3": float(a.sum()) * voxel, "contact_mm2": faces}
+    return out
+
+
 def measure(volume, spacing):
     out = {SJ.key(pair): SJ.junction(volume, INDEX[pair[0]], INDEX[pair[1]], spacing) for pair in PAIRS}
     masks = tuple(volume == INDEX[name] for name in EM2.VEINS)
@@ -152,6 +169,7 @@ def prepare_case(task):
         save(volume, held / f"{case}_label.nii.gz")
         return record
     maps = arm_labels(volume, case, cases, arms)
+    record["cut_size"] = cut_size(volume, spacing)
     first = raw / f"Dataset{ARMS['intact']}_intact" / "imagesTr" / f"{case}_0000.nii.gz"
     nib.save(ct, str(first))
     for arm, labels in maps.items():

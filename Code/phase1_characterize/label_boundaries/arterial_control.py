@@ -77,6 +77,7 @@ def one_grid(volume, index, affine, vessel="left_artery"):
     out = {"status": "measured", "class26": EM2.MCG.classify_topology(masks)["class26"], "path": route["path"]}
     if path is not None:
         route["profile"] = EM2.diameter_profile(path, union, vol, renamed, aff)
+        out["bottleneck_radius_mm"] = EM2.GC.bottleneck_radius(a, b, union, spacing)      # the largest ball that passes, without a centerline
         out.update(BT.narrowing(route))
     return out
 

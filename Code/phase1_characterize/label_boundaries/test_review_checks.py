@@ -167,3 +167,19 @@ def test_the_crossing_summary_counts_every_measurable_examination():
     assert found["all", "boundary to the surface of the artery, mm"]["median"] == 5 and found["all", "crossing above the boundary, mm"]["n"] == 3
     assert found["all", "crossing above the boundary, mm"]["median"] == -8 and found["all", "within 10 mm along the body"]["events"] == 2
     assert found["disconnected", "30 mm farther down, to the surface of the artery, mm"]["n"] == 1
+
+
+def test_the_ball_is_compared_where_both_vessels_are_joined():
+    RA = load("review_analyses")
+    m = pd.DataFrame({"cohort": "AMOS", "case": [f"c{k}" for k in range(6)], "participant": [f"p{k}" for k in range(6)],
+                      "inference_cl_bottleneck_radius_mm": [1.5, 1.5, 3.0, 1.5, np.nan, np.nan], "native_cl_bottleneck_radius_mm": [1.5] * 6})
+    records = [{"cohort": "AMOS", "case": f"c{k}", "inference": {} if k == 3 else {"bottleneck_radius_mm": 5.0}, "native": {"bottleneck_radius_mm": 5.0}} for k in range(6)]
+    rows = pd.DataFrame(RA.passage(m, records)).set_index(["group", "quantity"])
+    vein, artery = (rows.loc[(f"inference, {v}, both joined", "a ball of 5 mm passes")] for v in ("vein", "artery"))
+    assert (vein.events, vein.n, artery.events, artery.n) == (1, 3, 3, 3)
+    assert rows.loc[("inference, vein", "a ball of 5 mm passes")].n == 4 and rows.loc[("inference, artery", "largest ball, mm")]["median"] == 10
+    more = pd.DataFrame(RA.passage(m, records + [{**records[0], "case": "without a left label"}]))
+    assert more.equals(rows.reset_index()[more.columns])
+    for wrong in (records[1:], records + records[:1]):
+        with pytest.raises(ValueError):
+            RA.passage(m, wrong)

@@ -49,6 +49,17 @@ def test_a_wide_junction_shows_no_narrowing_and_a_waist_is_found(vessel):
     assert waist["narrowing_beyond_pct"] < 15          # the upper edge of the waist reaches just past 20 mm
 
 
+def test_the_largest_ball_that_passes_measures_the_connection_between_the_labels():
+    names = AC.UPPER["left_brachiocephalic_vein"]
+    ball = lambda v: AC.one_grid(v, INDEX, AFFINE, "left_brachiocephalic_vein").get("bottleneck_radius_mm")  # noqa: E731
+    pinched = upper(names)
+    x, y, z = np.meshgrid(np.arange(90) * 1.5, np.arange(30) * 1.5, np.arange(110) * 1.5, indexing="ij")
+    pinched[(np.abs(z - 82) < 3) & ((x - 67) ** 2 + (y - 22) ** 2 > 9)] = 0          # a neck of 6 mm where the labels meet
+    assert 2 * ball(upper(names)) == pytest.approx(12, abs=1.5) and 2 * ball(pinched) == pytest.approx(6, abs=1.5)
+    assert 2 * ball(upper(names, waist=3.0)) == pytest.approx(12, abs=1.5)          # a waist farther up is not a neck between the labels
+    assert ball(upper(names, gap=4.5)) is None
+
+
 def test_a_gap_leaves_no_path_and_an_absent_label_is_named():
     names = AC.UPPER["left_brachiocephalic_vein"]
     out = AC.one_grid(upper(names, gap=4.5), INDEX, AFFINE, "left_brachiocephalic_vein")

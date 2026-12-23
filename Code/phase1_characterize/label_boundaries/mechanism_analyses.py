@@ -555,10 +555,13 @@ def flare(records):
 
 # --- the experiment -------------------------------------------------------------------------
 
+ARMS = ("intact", "vein", "others", "half")
+
+
 def experiment(records, m=None):
     """Open junctions per arm, and the paired change from the network that learned from the joined labels. With the
     table of examinations, also the rate of TotalSegmentator at the left iliac vein in the same examinations."""
-    arms = [a for a in ("intact", "vein", "others", "half") if a in records[0]]
+    arms = [a for a in ARMS if a in records[0]]
     names = [n for n in records[0]["intact"] if n not in ("class26", "dice")]
     rows = []
     for group in ("held-out CTs", "examinations of the cohorts"):
@@ -609,7 +612,7 @@ def experiment_diameters(records, m=None):
     at = {(r["cohort"], r["case"], r["arm"]): r for r in records}
     if len(at) != len(records):
         raise ValueError("an examination occurs twice for the same network")
-    arms, rows = [a for a in ("intact", "vein", "others", "half", "total") if any(k[2] == a for k in at)], []
+    arms, rows = [a for a in (*ARMS, "total") if any(k[2] == a for k in at)], []
     for group in ("held-out CTs", "examinations of the cohorts"):
         cases = sorted({k[:2] for k in at if (k[0] == "released") == (group == "held-out CTs")})
         for vessel in ("left_vein", "left_artery") if cases else ():

@@ -1,0 +1,15 @@
+panel,dataset,case
+1a,autoPET,PETCT_a2a68bbe97_08-21-2003-NA-PET-CTGanzkoerpernativu.mitKM-31502
+2a,autoPET,PETCT_7d01eb835d_03-31-2002-NA-PET-CTGanzkoerperprimaermitKM-36135
+2b,autoPET,PETCT_47cd731006_01-25-2002-NA-PET-CTGanzkoerperprimaermitKM-31216
+2c,autoPET,PETCT_1fc35d02da_08-09-2003-NA-PET-CTGanzkoerperprimaermitKM-36800
+3a,autoPET,PETCT_04a4e1c874_11-18-2001-NA-PET-CTGanzkoerperprimaermitKM-96019
+3b,AMOS,amos_0236
+3c,autoPET,PETCT_a2a68bbe97_08-21-2003-NA-PET-CTGanzkoerpernativu.mitKM-31502
+3d,AMOS,amos_0222
+3e,autoPET,PETCT_c2ffda4725_04-11-2003-NA-PET-CTTeilkoerperprimaermitKM-94251
+4a,autoPET,PETCT_1472967bef_12-21-2002-NA-PET-CTGanzkoerperprimaermitKM-48645
+5b1,TotalSegmentator dataset,s1152
+5b2,TotalSegmentator dataset,s0441
+6a,TotalSegmentator dataset,s0924
+6b,AMOS,amos_0244

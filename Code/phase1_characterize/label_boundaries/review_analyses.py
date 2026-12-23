@@ -2,13 +2,15 @@
 """Further checks of the main results. Every input except the first is optional.
 
     python review_analyses.py --examinations EX --out review.csv [--measures DIR] [--lumen DIR] [--acquisition CSV] [--structures CSV] [--vista DIR]
-        [--topology JSONL] [--crossing JSONL] [--pinch JSONL] [--released JSONL --split META --released-v3 JSONL]
+        [--topology JSONL] [--crossing JSONL] [--pinch JSONL] [--released JSONL --split META --released-v3 JSONL] [--arterial JSONL]
 
 One long table; the column `topic` names the question:
 
 discrimination  Does a severe narrowing of the mask tell which veins are narrowed on the CT? Two-by-two counts, predictive values, rank correlation
 returned        What the measurement returned in the adequately opacified examinations
 chance          The share of the searched stretch that lies within 3 mm of a change of label, which is the chance level for the narrowest point
+passage         The largest ball that can pass from one trunk to the other where they are joined, in the vein and in the left common iliac
+                artery of the same examinations (arterial_control.py). It needs no centerline
 junctions       The rank correlation over 21 junctions with the anatomical group as the unit: exact permutation test over the group means
 collections     The rate in SAROS with whole collections resampled
 vista           VISTA3D and TotalSegmentator without AMOS, on which VISTA3D was trained
@@ -90,6 +92,24 @@ def chance(m, measures, lumen):
     a = pd.DataFrame([{"cohort": r["cohort"], "case": r["case"], "participant": r["participant"], "share": near_share(r["artery"]["s_mm"], r["artery"]["label"])}
                       for r in lumen if r["artery"]["state"] == "measured"])
     rows.append({"topic": "chance", "group": "left iliac artery", "quantity": "searched stretch within 3 mm of a change of label, percent", "mean": a.share.mean(), **RS.median(a, "share")})
+    return rows
+
+
+def passage(m, records, wide_mm=5.0):
+    """The width of the connection between the labels without a centerline: twice the radius of the largest ball that passes."""
+    by_case, rows = {(r["cohort"], r["case"]): r for r in records}, []
+    if len(by_case) != len(records) or not set(zip(m.cohort, m.case)) <= set(by_case):       # the records also hold those without a left iliac label
+        raise ValueError("the arterial records do not cover the examinations once each")
+    for grid in ("inference", "native"):
+        d = m[KEY + ["participant"]].copy()
+        d["vein"] = 2 * pd.to_numeric(m[f"{grid}_cl_bottleneck_radius_mm"])
+        d["artery"] = [2 * by_case[k][grid].get("bottleneck_radius_mm", np.nan) for k in zip(m.cohort, m.case)]
+        both = d.vein.notna() & d.artery.notna()
+        for vessel in ("vein", "artery"):
+            for group, keep in ((vessel, d[vessel].notna()), (f"{vessel}, both joined", both)):
+                part = d[keep].reset_index(drop=True)
+                rows.append({"topic": "passage", "group": f"{grid}, {group}", "quantity": "largest ball, mm", **RS.median(part, vessel)})
+                rows.append({"topic": "passage", "group": f"{grid}, {group}", "quantity": f"a ball of {wide_mm:g} mm passes", **RS.rate(part, part[vessel].ge(wide_mm).to_numpy())})
     return rows
 
 
@@ -218,7 +238,7 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--examinations", required=True)
     parser.add_argument("--out", required=True)
-    for name in ("measures", "lumen", "acquisition", "structures", "vista", "topology", "crossing", "pinch", "released", "split", "released-v3"):
+    for name in ("measures", "lumen", "acquisition", "structures", "vista", "topology", "crossing", "pinch", "released", "split", "released-v3", "arterial"):
         parser.add_argument(f"--{name}")
     args = parser.parse_args(argv)
     m = MA.AN.load(args.examinations)[1].reset_index(drop=True)
@@ -228,6 +248,8 @@ def main(argv=None):
         rows += discrimination(m, records)
     if args.measures and records:
         rows += chance(m, MA.rows_of(args.measures), records)
+    if args.arterial:
+        rows += passage(m, MA.checked(MA.rows_of(args.arterial), "arterial"))
     if args.structures:
         rows += junction_permutation(pd.read_csv(args.structures))
     if args.acquisition:

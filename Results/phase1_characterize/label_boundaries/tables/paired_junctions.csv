@@ -1,0 +1,51 @@
+voxels,end_mm,n,quantity,value,lo,hi,junction,source
+100,10,21,rank correlation over the junctions,0.8857142857,,,,
+100,10,21,"rank correlation, participants resampled",0.8857142857,0.825974026,0.9103896104,,
+100,10,21,"rank correlation, participants and parts of the body resampled",0.8857142857,0.6691148048,0.9843103584,,
+100,10,21,"open, percent",53.33333333,49.38466647,57.53978049,inferior_vena_cava to iliac_vena_left,annotations
+100,10,21,"open, percent",58.27067669,55.91342633,60.52217966,inferior_vena_cava to iliac_vena_left,predictions
+100,10,21,"open, percent",54.73684211,50.70915721,58.86675394,inferior_vena_cava to iliac_vena_right,annotations
+100,10,21,"open, percent",58.99087493,56.63590995,61.25933831,inferior_vena_cava to iliac_vena_right,predictions
+100,10,21,"open, percent",7.899159664,5.843043102,10.14060092,aorta to iliac_artery_left,annotations
+100,10,21,"open, percent",7.393617021,6.292883532,8.612459631,aorta to iliac_artery_left,predictions
+100,10,21,"open, percent",7.407407407,5.445544554,9.574554435,aorta to iliac_artery_right,annotations
+100,10,21,"open, percent",6.329787234,5.160584938,7.45023054,aorta to iliac_artery_right,predictions
+100,10,21,"open, percent",4.196816208,2.844827953,5.747207042,superior_vena_cava to brachiocephalic_vein_left,annotations
+100,10,21,"open, percent",6.885508407,5.433008253,8.440514469,superior_vena_cava to brachiocephalic_vein_left,predictions
+100,10,21,"open, percent",1.149425287,0.4225203542,1.97740113,superior_vena_cava to brachiocephalic_vein_right,annotations
+100,10,21,"open, percent",1.042502005,0.5434571958,1.673373545,superior_vena_cava to brachiocephalic_vein_right,predictions
+100,10,21,"open, percent",0.7142857143,0.143472023,1.412479323,aorta to brachiocephalic_trunk,annotations
+100,10,21,"open, percent",0.641025641,0.2399952038,1.118233209,aorta to brachiocephalic_trunk,predictions
+100,10,21,"open, percent",7.313642757,5.424011938,9.41840917,aorta to common_carotid_artery_left,annotations
+100,10,21,"open, percent",6.714628297,5.304739147,8.267211061,aorta to common_carotid_artery_left,predictions
+100,10,21,"open, percent",0.4207573633,0,0.9695627034,aorta to subclavian_artery_left,annotations
+100,10,21,"open, percent",0.96,0.4776975054,1.51279917,aorta to subclavian_artery_left,predictions
+100,10,21,"open, percent",4.992657856,3.488284003,6.733807947,brachiocephalic_trunk to common_carotid_artery_right,annotations
+100,10,21,"open, percent",8.507223114,6.950091628,10.15087547,brachiocephalic_trunk to common_carotid_artery_right,predictions
+100,10,21,"open, percent",2.597402597,1.519289858,3.913119489,brachiocephalic_trunk to subclavian_artery_right,annotations
+100,10,21,"open, percent",5.613472334,4.344262295,6.959507462,brachiocephalic_trunk to subclavian_artery_right,predictions
+100,10,21,"open, percent",14.96688742,12.56680992,17.59473514,heart to aorta,annotations
+100,10,21,"open, percent",11.47079521,10.01373545,12.9100887,heart to aorta,predictions
+100,10,21,"open, percent",0.58910162,0.1420204113,1.19760479,heart to superior_vena_cava,annotations
+100,10,21,"open, percent",0.1525553013,0,0.3843419605,heart to superior_vena_cava,predictions
+100,10,21,"open, percent",5.568720379,4.037885,7.16087963,heart to inferior_vena_cava,annotations
+100,10,21,"open, percent",4.127682994,3.271511932,5.065447253,heart to inferior_vena_cava,predictions
+100,10,21,"open, percent",10.62937063,8.441362854,13.01384093,heart to pulmonary_vein,annotations
+100,10,21,"open, percent",3.280929597,2.372841165,4.218679958,heart to pulmonary_vein,predictions
+100,10,21,"open, percent",6.475903614,4.624232924,8.43373494,heart to atrial_appendage_left,annotations
+100,10,21,"open, percent",1.385681293,0.8276744344,2.069005183,heart to atrial_appendage_left,predictions
+100,10,21,"open, percent",29.36117936,26.25721248,32.54082354,esophagus to stomach,annotations
+100,10,21,"open, percent",33.93713372,31.71615838,35.99600664,esophagus to stomach,predictions
+100,10,21,"open, percent",20.53973013,17.52265861,23.69693782,stomach to duodenum,annotations
+100,10,21,"open, percent",20.22116904,18.40572627,22.1109825,stomach to duodenum,predictions
+100,10,21,"open, percent",12.40063593,9.908501189,15.00039936,duodenum to small_bowel,annotations
+100,10,21,"open, percent",9.373354397,8.035455008,10.64666325,duodenum to small_bowel,predictions
+100,10,21,"open, percent",3.355704698,2.091900193,4.670454545,small_bowel to colon,annotations
+100,10,21,"open, percent",0.158061117,0,0.3688189989,small_bowel to colon,predictions
+100,10,21,"open, percent",43.85964912,37.37851819,50.45087143,brain to spinal_cord,annotations
+100,10,21,"open, percent",24.36131387,21.86019102,27.04529,brain to spinal_cord,predictions
+50,10,21,rank correlation over the junctions,0.8857142857,,,,
+200,10,21,rank correlation over the junctions,0.8857142857,,,,
+500,10,21,rank correlation over the junctions,0.8831168831,,,,
+100,5,21,rank correlation over the junctions,0.8805194805,,,,
+100,20,21,rank correlation over the junctions,0.8753246753,,,,

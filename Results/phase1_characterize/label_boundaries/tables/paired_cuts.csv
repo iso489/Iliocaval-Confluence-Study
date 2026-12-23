@@ -1,0 +1,13 @@
+label,quantity,n,median,q1,q3,nothing_removed
+inferior_vena_cava,removed_mm3,179,1225.125,918,1613.25,0
+inferior_vena_cava,label_mm3,179,81084.38789,64207.6875,97306.3125,0
+inferior_vena_cava,contact_mm2,179,126,30.375,222.75,0
+inferior_vena_cava,percent of the label,179,1.643625727,1.221023702,2.123890613,0
+aorta,removed_mm3,179,1623.375,1215,1955.8125,0
+aorta,label_mm3,179,183971.25,85942.6875,285921.5398,0
+aorta,contact_mm2,179,369,237.375,519.75,0
+aorta,percent of the label,179,0.7945554513,0.5564607717,1.853134272,0
+esophagus,removed_mm3,179,891,303.75,1355.0625,28
+esophagus,label_mm3,179,26750.25,11390.62454,37398.37649,28
+esophagus,contact_mm2,179,13.5,0,133.8749954,28
+esophagus,percent of the label,179,3.537402295,1.941992147,7.323752721,28

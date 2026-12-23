@@ -20,7 +20,7 @@ no reference standard, and has its own [instructions](Code/label_continuity/READ
 | `Code/phase0_data/` | The case rosters, the autoPET identifier crosswalk, and the export of the venous and vertebral masks from TotalSegmentator's output |
 | `Code/phase1_characterize/` | The measurement, statistics and model-grid code, with its tests |
 | `Code/phase1_characterize/summary/` | The code that builds the summary tables behind the reported numbers |
-| `Code/phase1_characterize/label_boundaries/` | The boundaries between labels: 21 junctions, annotations against predictions of the same CTs, diameters, the width of the vessel on the CT, other settings, and a second model ([order of the scripts](Code/phase1_characterize/label_boundaries/README.md)) |
+| `Code/phase1_characterize/label_boundaries/` | The boundaries between labels: 21 junctions, annotations against predictions of the same CTs, diameters, the width of the vessel on the CT, other settings, a second model, networks trained on joined and cut labels, and the figures ([order of the scripts](Code/phase1_characterize/label_boundaries/README.md)) |
 | `Code/label_continuity/` | A program that checks whether labels that belong together meet, for any label map, with the list of the 21 pairs of TotalSegmentator labels (`pairs_totalsegmentator.json`) |
 | `Code/common/` | Shared configuration, statistics and file helpers |
 | `Results/phase1_characterize/` | The per-examination tables derived from the TotalSegmentator 2.17.0 masks, keyed to the public case identifiers, and the summary tables (`summary/t1_*.csv`, described in `summary/RESULTS_SUMMARY.md`) |
@@ -72,7 +72,7 @@ python Code/phase1_characterize/summary/class_score_intervals.py
 
 The scripts in `Code/phase1_characterize/label_boundaries/` start from the CT images and label maps. Their
 README lists the order and the inputs. The main summary tables can be recomputed from the published
-measurements without images. The commands are in
+measurements without images, and so can the source data of the figures. The commands are in
 [`Results/phase1_characterize/label_boundaries/README.md`](Results/phase1_characterize/label_boundaries/README.md).
 
 ## Data sources

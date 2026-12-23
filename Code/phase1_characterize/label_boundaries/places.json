@@ -1,0 +1,14 @@
+{
+ "tables": "Results/phase1_characterize/label_boundaries/tables",
+ "cases": "Results/phase1_characterize/label_boundaries/cases",
+ "examinations": "Results/phase1_characterize/label_boundaries/cases/examinations.csv.gz",
+ "lumen": "Results/phase1_characterize/label_boundaries/records/ct_lumen.jsonl",
+ "artery": "Results/phase1_characterize/label_boundaries/records/arterial.jsonl",
+ "right_vein": "Results/phase1_characterize/label_boundaries/records/right_vein.jsonl",
+ "upper": "Results/phase1_characterize/label_boundaries/records/other_confluences/cohorts_all.jsonl",
+ "boundary": "Results/phase1_characterize/label_boundaries/records/boundary_profile.jsonl",
+ "experiment": "Results/phase1_characterize/label_boundaries/records/experiment/diameters_first_training.jsonl",
+ "experiment_repeat": "Results/phase1_characterize/label_boundaries/records/experiment/diameters_second_training.jsonl",
+ "ball": "Results/phase1_characterize/label_boundaries/records/arterial.jsonl",
+ "scores": "Results/phase1_characterize/label_boundaries/records/class_scores/scores.jsonl"
+}

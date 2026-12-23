@@ -262,3 +262,20 @@ def test_voxels_of_the_repeat_are_summed_over_examinations_and_both_iliac_veins(
     assert both.loc["only in the repeat, iliopsoas in the standard run", ["events", "n"]].tolist() == [48, 60]
     assert both.loc["only in the repeat", "pct"] == pytest.approx(15) and both.loc["only in the standard run", ["events", "n"]].tolist() == [6, 360]
     assert t.loc[("inferior_vena_cava", "only in the repeat"), "only_standard_max"] == 2
+
+
+def test_the_measurements_of_a_vessel_can_be_a_file_or_a_folder_and_must_not_be_empty(tmp_path):
+    m = pd.DataFrame({"cohort": "AMOS", "case": ["a", "b"], "participant": ["p", "q"], "adequate": True,
+                      **{f"{g}_{c}": [1.0, 2.0] for g in AN.GRIDS for c in ("reference_d_mm", "minimum_d_mm", "narrowing_pct", "lowest_to_label_change_mm")}, **{f"{g}_disc": [False, False] for g in AN.GRIDS}})
+    one = {"status": "measured", "path": True, "reference_d_mm": 9.0, "minimum_d_mm": 8.0, "narrowing_pct": 11.0}
+    file, empty = tmp_path / "records" / "vessel.jsonl", tmp_path / "empty"
+    file.parent.mkdir()
+    empty.mkdir()
+    file.write_text("".join(json.dumps({"cohort": "AMOS", "case": c, "participant": p, "status": "ok", **{g: one for g in AN.GRIDS}}) + "\n" for c, p in (("a", "p"), ("b", "q"))))
+    from_file, from_folder = (SU.vessel_frames(m, {"artery": str(x)})["artery"] for x in (file, file.parent))
+    assert len(from_file) == 4 and from_file.equals(from_folder)
+    assert set(SU.vessel_frames(m, {"artery": None})) == {"left iliac vein"}                    # not asked for
+    with pytest.raises(ValueError, match="no measurements"):
+        SU.vessel_frames(m, {"artery": str(empty)})
+    with pytest.raises(FileNotFoundError):
+        SU.vessel_frames(m, {"artery": str(tmp_path / "absent.jsonl")})
