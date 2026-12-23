@@ -1,0 +1,1900 @@
+cohort,case,seconds,seconds_sd,brain_in_scan,phase
+AMOS,amos_0001,0.13,0.306,False,unenhanced
+AMOS,amos_0025,75.32,0.96,False,portal venous or later
+AMOS,amos_0049,-0.16,0.447,False,unenhanced
+AMOS,amos_0073,39.84,2.317,False,late arterial
+AMOS,amos_0098,43.18,18.597,False,late arterial
+AMOS,amos_0123,75.53,2.253,False,portal venous or later
+AMOS,amos_0148,0.45,0.792,False,unenhanced
+AMOS,amos_0172,-0.02,0.32,False,unenhanced
+AMOS,amos_0196,76.86,1.188,False,portal venous or later
+AMOS,amos_0220,-0.75,0.888,False,unenhanced
+AMOS,amos_0244,76.71,0.91,False,portal venous or later
+AMOS,amos_0268,64.18,5.123,False,portal venous or later
+AMOS,amos_0294,79.03,2.329,False,portal venous or later
+AMOS,amos_0318,51.19,1.513,False,late arterial
+AMOS,amos_0342,67.73,1.368,False,portal venous or later
+AMOS,amos_0366,0.4,0.844,False,unenhanced
+AMOS,amos_0390,-0.26,0.381,False,unenhanced
+AMOS,amos_0414,69.94,0.857,False,portal venous or later
+AMOS,amos_0438,4.15,5.646,False,unenhanced
+AMOS,amos_0464,-0.63,0.471,False,unenhanced
+AMOS,amos_0488,2.4,4.11,False,unenhanced
+SAROS,case_012,75.13,1.907,False,portal venous or later
+SAROS,case_037,64.92,0.969,False,portal venous or later
+SAROS,case_062,70.54,1.383,False,portal venous or later
+SAROS,case_087,79.15,2.5,False,portal venous or later
+SAROS,case_113,79.42,2.442,False,portal venous or later
+SAROS,case_139,45.01,2.852,False,late arterial
+SAROS,case_168,64.63,11.899,False,portal venous or later
+SAROS,case_200,71.49,14.551,False,portal venous or later
+SAROS,case_226,73.49,1.23,False,portal venous or later
+SAROS,case_254,79.57,2.388,False,portal venous or later
+SAROS,case_281,69.43,1.195,False,portal venous or later
+SAROS,case_610,-0.11,0.058,True,unenhanced
+SAROS,case_655,-0.07,0.471,True,unenhanced
+SAROS,case_708,-0.19,0.273,True,unenhanced
+SAROS,case_745,5.3,4.148,True,unenhanced
+SAROS,case_832,1.73,1.11,True,unenhanced
+autoPET,PETCT_0143bab87a_07-17-2005-NA-PET-CTGanzkoerperprimaermitKM-33529,73.67,0.681,True,portal venous or later
+autoPET,PETCT_080922db5a_01-28-2006-NA-PET-CTTeilkoerperprimaermitKM-83609,79.59,1.303,False,portal venous or later
+autoPET,PETCT_11afab3485_05-25-2003-NA-PET-CTGanzkoerperprimaermitKM-50146,72.63,0.668,True,portal venous or later
+autoPET,PETCT_1774857f8e_11-23-2006-NA-PET-CTGanzkoerperprimaermitKM-33663,79.33,1.31,True,portal venous or later
+autoPET,PETCT_1bb48bfb40_12-02-2000-NA-PET-CTGanzkoerperprimaermitKM-90244,75.65,1.627,True,portal venous or later
+autoPET,PETCT_23ed525e82_08-01-2003-NA-PET-CTGanzkoerperprimaermitKM-24219,69.34,0.895,True,portal venous or later
+autoPET,PETCT_2a41141775_09-24-2005-NA-PET-CTGanzkoerperprimaermitKM-94391,69.51,2.287,True,portal venous or later
+autoPET,PETCT_30e2b83b74_04-26-2003-NA-PET-CTGanzkoerperprimaermitKM-85741,75.15,0.443,True,portal venous or later
+autoPET,PETCT_37952b7ffb_08-24-2002-NA-PET-CTGanzkoerperprimaermitKM-55543,77.97,1.527,True,portal venous or later
+autoPET,PETCT_3c71e8f518_12-11-2000-NA-PET-CTGanzkoerperprimaermitKM-59350,79.84,0.634,True,portal venous or later
+autoPET,PETCT_41f4d41517_11-13-2004-NA-PET-CTGanzkoerperprimaermitKM-79881,76.66,0.971,True,portal venous or later
+autoPET,PETCT_4760c0139a_01-26-2006-NA-PET-CTGanzkoerperprimaermitKM-28262,72.76,1.22,True,portal venous or later
+autoPET,PETCT_4cc808d16f_06-11-2006-NA-PET-CTGanzkoerperprimaermitKM-36881,70.71,0.635,True,portal venous or later
+autoPET,PETCT_548213edf7_09-19-2005-NA-PET-CTGanzkoerperprimaermitKM-05001,69.54,2.296,True,portal venous or later
+autoPET,PETCT_5ac322455f_05-26-2003-NA-PET-CTGanzkoerperprimaermitKM-53199,78.98,5.071,True,portal venous or later
+autoPET,PETCT_5fa9d9a820_03-24-2003-NA-PET-CTGanzkoerpernativ-75918,0.4,0.119,True,unenhanced
+autoPET,PETCT_63508c679d_02-17-2005-NA-PET-CTGanzkoerperprimaermitKM-71545,69.3,1.015,True,portal venous or later
+autoPET,PETCT_69c90b6820_11-21-2005-NA-PET-CTGanzkoerperprimaermitKM-67571,57.48,3.573,True,late arterial
+autoPET,PETCT_7255ccbcf4_06-15-2003-NA-PET-CTGanzkoerperprimaermitKM-75929,78.76,2.923,True,portal venous or later
+autoPET,PETCT_78355d1d4f_01-23-2006-NA-PET-CTGanzkoerperprimaermitKM-63813,65.17,1.986,True,portal venous or later
+autoPET,PETCT_7d97f7a102_04-21-2002-NA-PET-CTGanzkoerperprimaermitKM-22679,81.54,2.409,True,portal venous or later
+autoPET,PETCT_846c1af245_12-06-2002-NA-PET-CTGanzkoerperprimaermitKM-40971,70.58,2.057,True,portal venous or later
+autoPET,PETCT_8b74860ce6_03-10-2005-NA-PET-CTGanzkoerperprimaermitKM-00433,71.01,1.327,True,portal venous or later
+autoPET,PETCT_94986389d4_11-11-2002-NA-PET-CTGanzkoerperprimaermitKM-46343,75.36,1.413,True,portal venous or later
+autoPET,PETCT_99a7bfad23_08-26-2000-NA-PET-CTGanzkoerperprimaermitKM-87293,69.67,1.236,True,portal venous or later
+autoPET,PETCT_9d6e9223cc_11-16-2002-NA-UnspecifiedCT-30924,74.26,2.008,True,portal venous or later
+autoPET,PETCT_a37b4bca43_06-23-2002-NA-PET-CTGanzkoerperprimaermitKM-47963,76.39,4.497,True,portal venous or later
+autoPET,PETCT_a8a5e96821_09-30-2005-NA-PET-CTGanzkoerperprimaermitKM-49352,71.27,1.379,True,portal venous or later
+autoPET,PETCT_ae96f738c0_05-01-2003-NA-PET-CTGanzkoerperprimaermitKM-67749,73.07,0.662,True,portal venous or later
+autoPET,PETCT_b3e923029c_11-21-2003-NA-PET-CTGanzkoerperprimaermitKM-64843,74.6,0.788,True,portal venous or later
+autoPET,PETCT_b7c1533a39_02-12-2005-NA-PET-CTGanzkoerperprimaermitKM-24066,71.11,1.15,True,portal venous or later
+autoPET,PETCT_bfd89440db_02-05-2006-NA-PET-CTGanzkoerperprimaermitKM-45908,72.9,1.592,True,portal venous or later
+autoPET,PETCT_c58b637e17_06-11-2005-NA-PET-CTGanzkoerperprimaermitKM-16929,73.38,1.392,True,portal venous or later
+autoPET,PETCT_cb240e6f0f_04-19-2007-NA-PET-CTGanzkoerperprimaermitKM-72397,79.94,2.249,True,portal venous or later
+autoPET,PETCT_d1f456d229_09-01-2006-NA-PET-CTGanzkoerperprimaermitKM-50388,71.84,0.936,True,portal venous or later
+autoPET,PETCT_d51664a9e4_11-05-2004-NA-PET-CTGanzkoerperprimaermitKM-38087,70.12,1.129,True,portal venous or later
+autoPET,PETCT_d8d9e52cd5_07-04-2004-NA-PET-CTGanzkoerperprimaermitKM-31141,66.42,1.204,True,portal venous or later
+autoPET,PETCT_dec9ff6a91_03-03-2003-NA-PET-CTGanzkoerperprimaermitKM-15283,77.97,1.608,True,portal venous or later
+autoPET,PETCT_e4e99dbb47_07-17-2005-NA-PET-CTGanzkoerperprimaermitKM-52196,70.43,1.126,True,portal venous or later
+autoPET,PETCT_ea0fd89f0f_10-25-2003-NA-PET-CTGanzkoerperprimaermitKM-32502,73.69,1.555,True,portal venous or later
+autoPET,PETCT_f0a1a38a3b_03-27-2005-NA-PET-CTGanzkoerperprimaermitKM-38725,73.42,2.203,True,portal venous or later
+autoPET,PETCT_f650c87621_12-08-2005-NA-PET-CTGanzkoerperprimaermitKM-18719,68.18,0.59,True,portal venous or later
+autoPET,PETCT_fe705ea1cc_12-29-2002-NA-UnspecifiedCTABDOMEN-93772,71.77,1.509,True,portal venous or later
+AMOS,amos_0002,29.18,1.692,False,early arterial
+AMOS,amos_0026,37.24,1.625,False,late arterial
+AMOS,amos_0050,-1.15,0.621,False,unenhanced
+AMOS,amos_0074,0.09,0.125,False,unenhanced
+AMOS,amos_0099,-0.08,0.298,False,unenhanced
+AMOS,amos_0124,34.36,1.571,False,late arterial
+AMOS,amos_0149,-0.64,0.513,False,unenhanced
+AMOS,amos_0173,-0.35,0.322,False,unenhanced
+AMOS,amos_0197,38.94,3.115,False,late arterial
+AMOS,amos_0221,61.54,2.398,False,portal venous or later
+AMOS,amos_0245,0.08,0.18,False,unenhanced
+AMOS,amos_0269,70.66,0.841,False,portal venous or later
+AMOS,amos_0295,-0.15,0.289,False,unenhanced
+AMOS,amos_0319,-0.18,0.146,False,unenhanced
+AMOS,amos_0343,71.27,1.551,False,portal venous or later
+AMOS,amos_0367,0.04,0.488,False,unenhanced
+AMOS,amos_0391,0.04,0.15,False,unenhanced
+AMOS,amos_0415,-0.09,0.117,False,unenhanced
+AMOS,amos_0439,55.22,4.702,False,late arterial
+AMOS,amos_0465,38.05,1.911,False,late arterial
+AMOS,amos_0489,29.32,1.485,False,early arterial
+SAROS,case_013,66.79,15.367,False,portal venous or later
+SAROS,case_038,66.52,7.547,False,portal venous or later
+SAROS,case_063,69.5,1.294,False,portal venous or later
+SAROS,case_088,49.37,1.655,False,late arterial
+SAROS,case_114,65.06,10.723,False,portal venous or later
+SAROS,case_140,60.88,3.074,False,portal venous or later
+SAROS,case_170,42.6,3.411,False,late arterial
+SAROS,case_201,64.93,12.338,False,portal venous or later
+SAROS,case_227,70.57,5.65,False,portal venous or later
+SAROS,case_255,71.19,2.164,False,portal venous or later
+SAROS,case_282,71.46,11.94,False,portal venous or later
+SAROS,case_612,-0.62,0.467,True,unenhanced
+SAROS,case_656,0.3,0.104,True,unenhanced
+SAROS,case_710,71.07,1.483,True,portal venous or later
+SAROS,case_746,-0.54,0.926,True,unenhanced
+SAROS,case_836,0.29,0.324,True,unenhanced
+autoPET,PETCT_01682f60c3_03-11-2002-NA-PET-CTGanzkoerperprimaermitKM-03431,79.3,1.841,True,portal venous or later
+autoPET,PETCT_08198c4f0c_11-10-2005-NA-PET-CTGanzkoerperprimaermitKM-57428,81.55,1.452,True,portal venous or later
+autoPET,PETCT_11e258cc1f_03-06-2003-NA-PET-CTGanzkoerperprimaermitKM-87979,70.59,1.541,True,portal venous or later
+autoPET,PETCT_1781ba966c_08-08-2002-NA-PET-CTGanzkoerperprimaermitKM-99061,81.16,3.301,True,portal venous or later
+autoPET,PETCT_1bdefef7d5_01-14-2006-NA-PET-CTGanzkoerperprimaermitKM-32502,78.43,1.357,True,portal venous or later
+autoPET,PETCT_2428b44e92_03-22-2007-NA-PET-CTGanzkoerperprimaermitKM-30857,70.02,1.226,True,portal venous or later
+autoPET,PETCT_2a6f4f0753_07-31-2003-NA-PET-CTGanzkoerperprimaermitKM-21938,69.35,1.754,True,portal venous or later
+autoPET,PETCT_30e2b83b74_07-21-2003-NA-PET-CTGanzkoerpernativ-81120,0.17,0.119,True,unenhanced
+autoPET,PETCT_380f71df1e_08-19-2001-NA-PET-CTGanzkoerperprimaermitKM-68308,74.54,0.761,True,portal venous or later
+autoPET,PETCT_3c94a00f90_05-11-2007-NA-PET-CTGanzkoerperprimaermitKM-83405,70.4,1.241,True,portal venous or later
+autoPET,PETCT_41fadf6520_02-27-2003-NA-PET-CTGanzkoerperprimaermitKM-27536,73.84,0.739,True,portal venous or later
+autoPET,PETCT_4776e75543_04-01-2007-NA-PET-CTGanzkoerperprimaermitKM-74749,75.45,2.846,True,portal venous or later
+autoPET,PETCT_4d7b745a7b_01-23-2003-NA-PET-CTGanzkoerperprimaermitKM-29523,73.63,0.41,True,portal venous or later
+autoPET,PETCT_548bd05667_04-24-2004-NA-PET-CTGanzkoerperprimaermitKM-17081,67.65,1.593,True,portal venous or later
+autoPET,PETCT_5ac4fd9091_11-14-2004-NA-PET-CTGanzkoerperprimaermitKM-54461,71.95,0.272,True,portal venous or later
+autoPET,PETCT_5fa9d9a820_09-13-2003-NA-PET-CTGanzkoerpernativ-36159,0.3,0.112,True,unenhanced
+autoPET,PETCT_63508c679d_08-21-2005-NA-PET-CTGanzkoerperprimaermitKM-75693,71.75,1.034,True,portal venous or later
+autoPET,PETCT_69ee62b035_12-26-2002-NA-PET-CTGanzkoerperprimaermitKM-42071,80.14,2.739,True,portal venous or later
+autoPET,PETCT_72725f2bda_07-06-2007-NA-PET-CTGanzkoerperprimaermitKM-20241,66.59,0.695,True,portal venous or later
+autoPET,PETCT_78b89bc739_11-08-2004-NA-PET-CTGanzkoerperprimaermitKM-17334,71.35,3.291,True,portal venous or later
+autoPET,PETCT_7e56b0b62c_05-27-2006-NA-PET-CTGanzkoerperprimaermitKM-57089,67.13,0.719,True,portal venous or later
+autoPET,PETCT_84e7715ed9_01-04-2002-NA-PET-CTGanzkoerperprimaermitKM-97526,83.5,1.444,True,portal venous or later
+autoPET,PETCT_8bebb676bf_12-20-2002-NA-PET-CTGanzkoerperprimaermitKM-96920,67.5,1.575,True,portal venous or later
+autoPET,PETCT_94cc0dac49_03-09-2007-NA-PET-CTGanzkoerperprimaermitKM-58245,75.6,1.612,True,portal venous or later
+autoPET,PETCT_99e5728030_04-18-2002-NA-PET-CTGanzkoerperprimaermitKM-06580,70.29,1.3,True,portal venous or later
+autoPET,PETCT_9d97ac5d4d_12-12-2004-NA-PET-CTGanzkoerperprimaermitKM-99586,82.06,2.064,True,portal venous or later
+autoPET,PETCT_a37c4e231f_12-13-2002-NA-PET-CTGanzkoerperprimaermitKM-39859,68.81,3.197,True,portal venous or later
+autoPET,PETCT_a90955352e_05-16-2003-NA-PET-CTGanzkoerperprimaermitKM-28986,71.69,1.481,True,portal venous or later
+autoPET,PETCT_ae96f738c0_09-11-2003-NA-PET-CTGanzkoerperprimaermitKM-60169,75.26,1.473,True,portal venous or later
+autoPET,PETCT_b41bc7c1e5_03-12-2005-NA-PET-CTGanzkoerperprimaermitKM-18795,75.11,3.891,True,portal venous or later
+autoPET,PETCT_b899150306_08-11-2002-NA-PET-CTGanzkoerperprimaermitKM-26543,73.82,3.035,True,portal venous or later
+autoPET,PETCT_bfd89440db_03-11-2007-NA-PET-CTGanzkoerperprimaermitKM-10321,70.73,0.405,True,portal venous or later
+autoPET,PETCT_c596a50286_05-16-2003-NA-PET-CTGanzkoerpernativ-76854,0.2,0.349,True,unenhanced
+autoPET,PETCT_cb83710e3d_03-10-2006-NA-PET-CTGanzkoerperprimaermitKM-91744,64.3,1.361,True,portal venous or later
+autoPET,PETCT_d206b891ee_10-27-2005-NA-PET-CTGanzkoerperprimaermitKM-03873,69.02,1.386,True,portal venous or later
+autoPET,PETCT_d51bacdaba_06-28-2001-NA-PET-CTGanzkoerperprimaermitKM-86564,71.9,0.594,True,portal venous or later
+autoPET,PETCT_d8d9e52cd5_10-07-2005-NA-PET-CTGanzkoerperprimaermitKM-71939,62.78,1.014,True,portal venous or later
+autoPET,PETCT_ded50b1e68_02-09-2006-NA-PET-CTGanzkoerperprimaermitKM-93797,77.2,1.632,True,portal venous or later
+autoPET,PETCT_e52eca67d7_03-13-2006-NA-PET-CTGanzkoerpernativ-86848,-0.25,0.192,True,unenhanced
+autoPET,PETCT_ea42c88cc7_02-26-2006-NA-PET-CTGanzkoerperprimaermitKM-88113,70.11,1.136,True,portal venous or later
+autoPET,PETCT_f0e1b89b41_05-17-2007-NA-PET-CTGanzkoerperprimaermitKM-23556,67.65,0.823,True,portal venous or later
+autoPET,PETCT_f65602d938_03-25-2007-NA-PET-CTGanzkoerperprimaermitKM-91477,75.1,1.139,True,portal venous or later
+autoPET,PETCT_ff1451316e_03-31-2003-NA-PET-CTGanzkoerperprimaermitKM-22165,68.06,1.254,True,portal venous or later
+AMOS,amos_0003,45.3,6.186,False,late arterial
+AMOS,amos_0027,70.18,1.21,False,portal venous or later
+AMOS,amos_0051,12.23,6.763,False,early arterial
+AMOS,amos_0075,78.2,0.915,False,portal venous or later
+AMOS,amos_0100,79.64,2.236,False,portal venous or later
+AMOS,amos_0125,0.26,0.364,False,unenhanced
+AMOS,amos_0150,0.49,0.684,False,unenhanced
+AMOS,amos_0174,74.7,1.603,False,portal venous or later
+AMOS,amos_0198,-0.26,0.429,False,unenhanced
+AMOS,amos_0222,65.01,1.675,False,portal venous or later
+AMOS,amos_0246,8.15,6.255,False,unenhanced
+AMOS,amos_0270,0.07,0.386,False,unenhanced
+AMOS,amos_0296,0.22,0.273,False,unenhanced
+AMOS,amos_0320,46.88,4.116,False,late arterial
+AMOS,amos_0344,32.87,1.386,False,late arterial
+AMOS,amos_0368,-0.28,0.293,False,unenhanced
+AMOS,amos_0392,6.79,2.572,False,unenhanced
+AMOS,amos_0416,69.67,1.621,False,portal venous or later
+AMOS,amos_0440,3.26,2.57,False,unenhanced
+AMOS,amos_0466,70.14,0.679,False,portal venous or later
+AMOS,amos_0490,0.01,0.733,False,unenhanced
+SAROS,case_014,76.67,1.807,False,portal venous or later
+SAROS,case_039,80.71,3.921,False,portal venous or later
+SAROS,case_064,82.32,2.336,False,portal venous or later
+SAROS,case_089,76.26,1.819,False,portal venous or later
+SAROS,case_115,87.73,3.309,False,portal venous or later
+SAROS,case_141,74.7,2.113,False,portal venous or later
+SAROS,case_171,44.28,3.172,False,late arterial
+SAROS,case_202,71.08,0.693,False,portal venous or later
+SAROS,case_228,55.03,21.8,False,late arterial
+SAROS,case_256,36.71,3.643,False,late arterial
+SAROS,case_283,70.13,1.672,False,portal venous or later
+SAROS,case_616,0.9,2.168,True,unenhanced
+SAROS,case_658,-0.25,0.21,True,unenhanced
+SAROS,case_711,0.05,0.117,True,unenhanced
+SAROS,case_749,-0.04,0.407,False,unenhanced
+SAROS,case_838,0.72,0.959,True,unenhanced
+autoPET,PETCT_0168f65af8_04-04-2003-NA-PET-CTGanzkoerperprimaermitKM-82224,82.36,2.668,True,portal venous or later
+autoPET,PETCT_08212d7f6c_09-11-2003-NA-PET-CTGanzkoerperprimaermitKM-65721,78.53,1.534,True,portal venous or later
+autoPET,PETCT_12025abab5_11-01-2004-NA-PET-CTGanzkoerperprimaermitKM-18831,74.24,1.639,True,portal venous or later
+autoPET,PETCT_17b46d7275_11-13-2003-NA-PET-CTTeilkoerperprimaermitKM-01963,73.97,0.999,False,portal venous or later
+autoPET,PETCT_1cb2d26a19_06-04-2007-NA-PET-CTGanzkoerperprimaermitKM-70937,73.6,1.826,True,portal venous or later
+autoPET,PETCT_245182006a_11-04-2000-NA-PET-CTGanzkoerperprimaermitKM-02942,83.36,2.317,True,portal venous or later
+autoPET,PETCT_2a78eed085_12-22-2001-NA-PET-CTGanzkoerperprimaermitKM-17302,86.29,1.583,True,portal venous or later
+autoPET,PETCT_30e2b83b74_09-01-2002-NA-PET-CTGanzkoerperprimaermitKM-04419,66.79,0.73,True,portal venous or later
+autoPET,PETCT_38106fde84_02-13-2003-NA-PET-CTGanzkoerperprimaermitKM-54309,72.64,1.617,True,portal venous or later
+autoPET,PETCT_3cd49210eb_12-29-2002-NA-PET-CTGanzkoerperprimaermitKM-16881,71.9,1.265,True,portal venous or later
+autoPET,PETCT_424e9b79c5_05-11-2003-NA-PET-CTGanzkoerperprimaermitKM-12121,70.4,1.443,True,portal venous or later
+autoPET,PETCT_4785066413_08-24-2006-NA-PET-CTGanzkoerperprimaermitKM-27776,77.96,0.69,True,portal venous or later
+autoPET,PETCT_4dcf62f869_11-03-2000-NA-PET-CTGanzkoerperprimaermitKM-52454,78.24,3.01,True,portal venous or later
+autoPET,PETCT_54977a7e76_02-21-2003-NA-PET-CTGanzkoerperprimaermitKM-77235,72.64,1.78,True,portal venous or later
+autoPET,PETCT_5b0aa4e971_09-10-2006-NA-PET-CTGanzkoerperprimaermitKM-53737,70.46,0.406,True,portal venous or later
+autoPET,PETCT_5fa9d9a820_09-15-2002-NA-PET-CTGanzkoerpernativ-75551,-0.13,0.5,True,unenhanced
+autoPET,PETCT_63dd9503eb_01-18-2001-NA-PET-CTGanzkoerperprimaermitKM-34683,77.94,1.019,True,portal venous or later
+autoPET,PETCT_6a3477cd9a_01-15-2005-NA-PET-CTGanzkoerperprimaermitKM-52826,72.71,1.041,True,portal venous or later
+autoPET,PETCT_72d2d6de52_08-05-2005-NA-PET-CTTeilkoerperprimaermitKM-55761,66.93,0.914,False,portal venous or later
+autoPET,PETCT_790246c76c_02-07-2004-NA-PET-CTGanzkoerperprimaermitKM-97446,73.12,0.647,True,portal venous or later
+autoPET,PETCT_7e5729ea40_02-21-2003-NA-PET-CTGanzkoerperprimaermitKM-35422,74.57,1.285,True,portal venous or later
+autoPET,PETCT_855c7fca12_07-27-2006-NA-PET-CTGanzkoerperprimaermitKM-14836,72.76,0.624,True,portal venous or later
+autoPET,PETCT_8bf08c9a42_06-09-2006-NA-PET-CTGanzkoerperprimaermitKM-26861,69.54,1.831,True,portal venous or later
+autoPET,PETCT_94cc0dac49_03-10-2006-NA-PET-CTGanzkoerperprimaermitKM-53966,72.69,1.483,True,portal venous or later
+autoPET,PETCT_9a2bfe901f_08-06-2005-NA-PET-CTGanzkoerperprimaermitKM-57085,77.88,2.217,True,portal venous or later
+autoPET,PETCT_9da159b835_03-23-2002-NA-PET-CTGanzkoerperprimaermitKM-29121,72.12,0.971,True,portal venous or later
+autoPET,PETCT_a37da9e85d_03-02-2002-NA-PET-CTGanzkoerperprimaermitKM-84920,71.97,1.953,True,portal venous or later
+autoPET,PETCT_a933c9af60_09-19-2002-NA-PET-CTGanzkoerpernativ-00786,0.16,0.126,True,unenhanced
+autoPET,PETCT_aea7906fd2_12-16-2001-NA-PET-CTGanzkoerperprimaermitKM-08307,73.09,1.135,True,portal venous or later
+autoPET,PETCT_b41bc7c1e5_08-06-2006-NA-PET-CTGanzkoerperprimaermitKM-19480,72.5,3.46,True,portal venous or later
+autoPET,PETCT_b926177c87_10-10-2004-NA-PET-CTGanzkoerperprimaermitKM-99946,74.99,1.295,True,portal venous or later
+autoPET,PETCT_c018b45a49_11-26-2006-NA-PET-CTGanzkoerperprimaermitKM-81137,64.91,0.902,True,portal venous or later
+autoPET,PETCT_c5a143a604_08-12-2006-NA-PET-CTGanzkoerperprimaermitKM-37820,74.69,1.328,True,portal venous or later
+autoPET,PETCT_cbbc9e2879_01-16-2006-NA-PET-CTGanzkoerperprimaermitKM-56695,72.47,0.555,True,portal venous or later
+autoPET,PETCT_d27451634d_03-12-2005-NA-PET-CTGanzkoerperprimaermitKM-00632,70.07,0.91,True,portal venous or later
+autoPET,PETCT_d539f5a88b_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88842,67.72,0.99,True,portal venous or later
+autoPET,PETCT_d8e3aa97a0_05-19-2005-NA-PET-CTGanzkoerperprimaermitKM-76076,69.82,0.468,True,portal venous or later
+autoPET,PETCT_df2e16771a_11-14-2003-NA-PET-CTGanzkoerperprimaermitKM-63775,75.01,0.93,True,portal venous or later
+autoPET,PETCT_e5b1d6b4bd_10-23-2004-NA-PET-CTGanzkoerperprimaermitKM-90543,71.2,1.501,True,portal venous or later
+autoPET,PETCT_ea6c621616_08-08-2005-NA-PET-CTGanzkoerperprimaermitKM-54129,79.8,1.097,True,portal venous or later
+autoPET,PETCT_f11f3d3692_10-24-2003-NA-PET-CTGanzkoerperprimaermitKM-24052,75.77,1.345,True,portal venous or later
+autoPET,PETCT_f7067b7bbb_05-26-2001-NA-PET-CTGanzkoerperprimaermitKM-25597,80.83,6.069,True,portal venous or later
+autoPET,PETCT_ff39795341_09-22-2005-NA-PET-CTGanzkoerperprimaermitKM-98939,73.42,1.481,True,portal venous or later
+AMOS,amos_0004,73.33,1.842,False,portal venous or later
+AMOS,amos_0028,-0.22,0.249,False,unenhanced
+AMOS,amos_0052,-0.01,0.27,False,unenhanced
+AMOS,amos_0076,-0.66,0.871,False,unenhanced
+AMOS,amos_0101,-0.2,0.919,False,unenhanced
+AMOS,amos_0126,30.07,1.732,False,late arterial
+AMOS,amos_0151,0.04,0.103,False,unenhanced
+AMOS,amos_0175,43.13,4.375,False,late arterial
+AMOS,amos_0199,1.48,2.026,False,unenhanced
+AMOS,amos_0223,69.91,1.478,False,portal venous or later
+AMOS,amos_0247,70.37,1.037,False,portal venous or later
+AMOS,amos_0271,0.51,0.548,False,unenhanced
+AMOS,amos_0297,77.64,2.26,False,portal venous or later
+AMOS,amos_0321,34.92,1.077,False,late arterial
+AMOS,amos_0345,27.58,1.265,False,early arterial
+AMOS,amos_0369,3.15,2.8,False,unenhanced
+AMOS,amos_0393,0.46,0.489,False,unenhanced
+AMOS,amos_0417,-0.83,0.484,False,unenhanced
+AMOS,amos_0441,6.44,6.717,False,unenhanced
+AMOS,amos_0467,6.3,7.241,False,unenhanced
+AMOS,amos_0491,-0.09,0.667,False,unenhanced
+SAROS,case_015,66.88,4.538,False,portal venous or later
+SAROS,case_040,55.23,19.683,False,late arterial
+SAROS,case_065,74.53,2.289,False,portal venous or later
+SAROS,case_090,70.16,7.068,False,portal venous or later
+SAROS,case_116,78.09,1.628,False,portal venous or later
+SAROS,case_142,69.98,1.813,False,portal venous or later
+SAROS,case_172,50.84,21.572,False,late arterial
+SAROS,case_203,50.47,23.55,False,late arterial
+SAROS,case_229,66.82,1.02,False,portal venous or later
+SAROS,case_257,29.31,1.447,False,early arterial
+SAROS,case_284,65.15,1.479,False,portal venous or later
+SAROS,case_617,-0.01,0.179,True,unenhanced
+SAROS,case_659,0.15,0.763,True,unenhanced
+SAROS,case_712,-0.43,0.38,True,unenhanced
+SAROS,case_753,0.74,1.045,True,unenhanced
+SAROS,case_839,1.45,0.765,True,unenhanced
+autoPET,PETCT_0223010e46_09-04-2003-NA-PET-CTGanzkoerperprimaermitKM-25360,60.02,2.068,True,portal venous or later
+autoPET,PETCT_08cdb15e0b_11-21-2003-NA-PET-CTGanzkoerperprimaermitKM-47234,76.61,1.684,True,portal venous or later
+autoPET,PETCT_1253499c80_10-07-2005-NA-PET-CTGanzkoerperprimaermitKM-50242,73.32,0.794,True,portal venous or later
+autoPET,PETCT_17d334cb6c_08-28-2000-NA-UnspecifiedCTABDOMEN-62383,86.2,3.557,True,portal venous or later
+autoPET,PETCT_1e43e3d692_09-19-2002-NA-PET-CTGanzkoerperprimaermitKM-73301,71.4,0.828,True,portal venous or later
+autoPET,PETCT_249c02c01c_03-06-2003-NA-PET-CTGanzkoerperprimaermitKM-65884,71.61,3.548,True,portal venous or later
+autoPET,PETCT_2ad62beb52_03-08-2003-NA-PET-CTGanzkoerperprimaermitKM-98926,80.04,5.378,True,portal venous or later
+autoPET,PETCT_31ddf5013a_02-22-2001-NA-PET-CTGanzkoerperprimaermitKM-04471,79.67,2.075,True,portal venous or later
+autoPET,PETCT_38733c001e_07-28-2006-NA-PET-CTGanzkoerperprimaermitKM-05310,76.83,0.45,True,portal venous or later
+autoPET,PETCT_3cf68da275_03-20-2003-NA-PET-CTGanzkoerperprimaermitKM-37413,81.4,1.157,True,portal venous or later
+autoPET,PETCT_4250de48c8_02-12-2001-NA-PET-CTGanzkoerperprimaermitKM-84118,73.56,1.408,True,portal venous or later
+autoPET,PETCT_47cd731006_01-25-2002-NA-PET-CTGanzkoerperprimaermitKM-31216,72.22,1.412,True,portal venous or later
+autoPET,PETCT_4e3d83bfe3_09-29-2003-NA-PET-CTGanzkoerpernativu.mitKM-11805,77.32,1.915,True,portal venous or later
+autoPET,PETCT_54bed1d98f_05-24-2003-NA-PET-CTGanzkoerpernativ-15731,-0.99,0.778,True,unenhanced
+autoPET,PETCT_5b10c3f524_09-12-2002-NA-PET-CTGanzkoerperprimaermitKM-40542,78.51,1.477,True,portal venous or later
+autoPET,PETCT_5fa9d9a820_09-27-2004-NA-PET-CTGanzkoerpernativ-86237,0.09,0.131,True,unenhanced
+autoPET,PETCT_642d6c78d6_05-02-2005-NA-PET-CTGanzkoerperprimaermitKM-84654,72.81,5.779,True,portal venous or later
+autoPET,PETCT_6aea5c3a03_12-27-2001-NA-PET-CTGanzkoerperprimaermitKM-48586,68.62,0.444,True,portal venous or later
+autoPET,PETCT_72ee9ec897_11-12-2001-NA-PET-CTGanzkoerperprimaermitKM-30869,78.41,3.262,True,portal venous or later
+autoPET,PETCT_791ec15924_04-16-2001-NA-PET-CTGanzkoerperprimaermitKM-50308,77.76,2.565,True,portal venous or later
+autoPET,PETCT_7ed037687a_01-27-2003-NA-PET-CTGanzkoerperprimaermitKM-34568,64.73,4.869,True,portal venous or later
+autoPET,PETCT_85b69fed1c_01-21-2006-NA-PET-CTGanzkoerperprimaermitKM-08512,74.79,1.666,True,portal venous or later
+autoPET,PETCT_8c5d99b459_05-04-2007-NA-PET-CTGanzkoerperprimaermitKM-16657,67.67,1.102,True,portal venous or later
+autoPET,PETCT_9521502dbb_05-17-2007-NA-PET-CTGanzkoerperprimaermitKM-42207,72.18,0.623,True,portal venous or later
+autoPET,PETCT_9a2c6e618a_02-14-2000-NA-PET-CTGanzkoerperprimaermitKM-05254,70.9,0.899,True,portal venous or later
+autoPET,PETCT_9e864bb710_09-14-2003-NA-PET-CTGanzkoerperprimaermitKM-82476,75.2,1.3,True,portal venous or later
+autoPET,PETCT_a3ce52b2a8_10-19-2002-NA-PET-CTGanzkoerperprimaermitKM-28693,71.12,0.988,True,portal venous or later
+autoPET,PETCT_a9d7a14ba1_08-14-2000-NA-PET-CTGanzkoerperprimaermitKM-73530,76.29,0.641,True,portal venous or later
+autoPET,PETCT_aee7d68f86_04-15-2002-NA-PET-CTGanzkoerperprimaermitKM-24870,78.72,1.477,True,portal venous or later
+autoPET,PETCT_b41bc7c1e5_11-05-2006-NA-PET-CTGanzkoerperprimaermitKM-32035,75.91,0.852,True,portal venous or later
+autoPET,PETCT_b92d7f441e_03-22-2007-NA-PET-CTGanzkoerperprimaermitKM-93813,70.88,0.933,True,portal venous or later
+autoPET,PETCT_c08293f2b2_07-13-2006-NA-PET-CTGanzkoerperprimaermitKM-63210,77.1,2.589,True,portal venous or later
+autoPET,PETCT_c6730783de_01-05-2006-NA-PET-CTGanzkoerperprimaermitKM-13754,72.19,1.489,True,portal venous or later
+autoPET,PETCT_cbbc9e2879_03-31-2006-NA-PET-CTGanzkoerperprimaermitKM-22146,69.25,0.844,True,portal venous or later
+autoPET,PETCT_d31a5688a2_09-21-2003-NA-PET-CTGanzkoerperprimaermitKM-27218,81.22,2.097,True,portal venous or later
+autoPET,PETCT_d5e2aa7feb_04-17-2003-NA-PET-CTGanzkoerperprimaermitKM-69127,77.41,2.147,True,portal venous or later
+autoPET,PETCT_d951eeb735_01-23-2003-NA-PET-CTGanzkoerperprimaermitKM-21299,70.02,0.4,True,portal venous or later
+autoPET,PETCT_e00c98b415_10-19-2002-NA-PET-CTGanzkoerperprimaermitKM-86450,72.93,0.836,True,portal venous or later
+autoPET,PETCT_e5c7be07a8_04-08-2005-NA-PET-CTGanzkoerperprimaermitKM-61301,72.03,0.961,True,portal venous or later
+autoPET,PETCT_ea9302fb0f_08-23-2003-NA-PET-CTGanzkoerperprimaermitKM-17015,74.1,1.033,True,portal venous or later
+autoPET,PETCT_f144b214af_02-23-2001-NA-PET-CTGanzkoerperprimaermitKM-64199,74.73,1.256,True,portal venous or later
+autoPET,PETCT_f75d25523c_09-13-2002-NA-PET-CTGanzkoerperprimaermitKM-56532,71.73,1.87,True,portal venous or later
+AMOS,amos_0005,-0.12,1.121,False,unenhanced
+AMOS,amos_0029,76.3,1.788,False,portal venous or later
+AMOS,amos_0053,0.15,0.145,False,unenhanced
+AMOS,amos_0078,-0.25,0.445,False,unenhanced
+AMOS,amos_0102,0.09,0.125,False,unenhanced
+AMOS,amos_0127,15.74,8.776,False,early arterial
+AMOS,amos_0152,74.84,1.308,False,portal venous or later
+AMOS,amos_0176,39.68,3.385,False,late arterial
+AMOS,amos_0200,76.85,1.179,False,portal venous or later
+AMOS,amos_0224,73.56,0.991,False,portal venous or later
+AMOS,amos_0248,31.08,1.16,False,late arterial
+AMOS,amos_0272,82.5,7.525,False,portal venous or later
+AMOS,amos_0298,73.18,0.67,False,portal venous or later
+AMOS,amos_0322,-0.05,0.449,False,unenhanced
+AMOS,amos_0346,73.46,1.07,False,portal venous or later
+AMOS,amos_0370,-0.08,0.288,False,unenhanced
+AMOS,amos_0394,-0.75,0.528,False,unenhanced
+AMOS,amos_0418,72.73,1.567,False,portal venous or later
+AMOS,amos_0442,-0.02,0.751,False,unenhanced
+AMOS,amos_0468,75.89,2.023,False,portal venous or later
+AMOS,amos_0492,-0.11,0.304,False,unenhanced
+SAROS,case_016,49.31,20.419,False,late arterial
+SAROS,case_041,71.42,2.111,False,portal venous or later
+SAROS,case_066,60.93,3.91,False,portal venous or later
+SAROS,case_091,76.69,1.782,False,portal venous or later
+SAROS,case_117,66.18,2.143,False,portal venous or later
+SAROS,case_143,60.31,3.339,False,portal venous or later
+SAROS,case_175,42.0,7.184,False,late arterial
+SAROS,case_204,78.56,0.817,False,portal venous or later
+SAROS,case_230,67.91,1.437,False,portal venous or later
+SAROS,case_258,75.8,0.908,False,portal venous or later
+SAROS,case_285,77.93,2.034,False,portal venous or later
+SAROS,case_619,-0.14,0.385,True,unenhanced
+SAROS,case_660,-0.04,0.218,True,unenhanced
+SAROS,case_713,0.98,1.707,True,unenhanced
+SAROS,case_768,75.83,2.037,True,portal venous or later
+SAROS,case_846,-0.34,0.189,True,unenhanced
+autoPET,PETCT_0225325b91_08-22-2005-NA-PET-CTTeilkoerperprimaermitKM-72660,71.84,0.608,False,portal venous or later
+autoPET,PETCT_098c4b7b87_08-31-2003-NA-PET-CTGanzkoerpernativ-71743,5.44,0.871,True,unenhanced
+autoPET,PETCT_1285b86bea_02-24-2006-NA-PET-CTGanzkoerperprimaermitKM-49419,64.27,4.256,True,portal venous or later
+autoPET,PETCT_182bdeba22_05-10-2007-NA-PET-CTGanzkoerperprimaermitKM-88669,70.7,3.049,True,portal venous or later
+autoPET,PETCT_1f2a4f4280_06-12-2005-NA-PET-CTGanzkoerperprimaermitKM-46988,71.61,0.485,True,portal venous or later
+autoPET,PETCT_249c02c01c_07-26-2003-NA-PET-CTGanzkoerperprimaermitKM-83154,73.67,0.957,True,portal venous or later
+autoPET,PETCT_2b29531d8c_10-16-2005-NA-PET-CTGanzkoerperprimaermitKM-56534,73.35,1.834,True,portal venous or later
+autoPET,PETCT_321bba14bc_03-07-2002-NA-PET-CTGanzkoerperprimaermitKM-18724,82.86,2.972,True,portal venous or later
+autoPET,PETCT_389462c0ac_03-03-2005-NA-PET-CTGanzkoerperprimaermitKM-96605,72.13,3.706,True,portal venous or later
+autoPET,PETCT_3d6f425a76_01-28-2002-NA-PET-CTGanzkoerperprimaermitKM-67631,80.4,1.481,True,portal venous or later
+autoPET,PETCT_42e9f16c09_01-05-2003-NA-PET-CTGanzkoerperprimaermitKM-35445,68.0,2.682,True,portal venous or later
+autoPET,PETCT_47f4460050_08-06-2006-NA-PET-CTGanzkoerperprimaermitKM-39942,77.51,0.958,True,portal venous or later
+autoPET,PETCT_4ea806706c_10-30-2003-NA-PET-CTGanzkoerperprimaermitKM-87631,77.54,0.786,True,portal venous or later
+autoPET,PETCT_556b56485a_08-29-2003-NA-PET-CTGanzkoerperprimaermitKM-83019,81.24,1.549,True,portal venous or later
+autoPET,PETCT_5bd311a5e9_09-12-2005-NA-PET-CTGanzkoerperprimaermitKM-27550,79.81,2.142,True,portal venous or later
+autoPET,PETCT_6016a6c3af_07-01-2002-NA-PET-CTGanzkoerperprimaermitKM-97119,74.09,1.182,True,portal venous or later
+autoPET,PETCT_642d6c78d6_09-10-2005-NA-PET-CTGanzkoerperprimaermitKM-47111,71.52,1.155,True,portal venous or later
+autoPET,PETCT_6b177a3c28_06-30-2005-NA-PET-CTGanzkoerperprimaermitKM-89194,79.05,1.306,True,portal venous or later
+autoPET,PETCT_7323c415d0_02-26-2006-NA-PET-CTGanzkoerperprimaermitKM-21910,66.19,0.703,True,portal venous or later
+autoPET,PETCT_792d7b6ad0_04-04-2005-NA-PET-CTTeilkoerperprimaermitKM-71581,68.04,0.64,False,portal venous or later
+autoPET,PETCT_7ee7610b9e_01-21-2006-NA-PET-CTGanzkoerperprimaermitKM-58977,75.87,2.305,True,portal venous or later
+autoPET,PETCT_86153b2974_03-19-2006-NA-PET-CTGanzkoerperprimaermitKM-79492,71.34,2.173,True,portal venous or later
+autoPET,PETCT_8c8cd2699c_01-18-2004-NA-PET-CTGanzkoerperprimaermitKM-44294,79.35,2.802,True,portal venous or later
+autoPET,PETCT_956520090b_11-01-2003-NA-PET-CTGanzkoerperprimaermitKM-86141,78.57,2.119,True,portal venous or later
+autoPET,PETCT_9a418f3b3a_05-11-2003-NA-PET-CTGanzkoerperprimaermitKM-28692,73.18,1.409,True,portal venous or later
+autoPET,PETCT_9f206193d3_04-07-2003-NA-PET-CTGanzkoerperprimaermitKM-98703,74.71,3.467,True,portal venous or later
+autoPET,PETCT_a3ce52b2a8_11-15-2003-NA-PET-CTGanzkoerperprimaermitKM-48149,82.62,2.468,True,portal venous or later
+autoPET,PETCT_aa27cb9156_12-14-2003-NA-PET-CTGanzkoerperprimaermitKM-81079,74.84,1.446,True,portal venous or later
+autoPET,PETCT_af119148fe_02-11-2005-NA-PET-CTGanzkoerperprimaermitKM-59730,71.07,0.985,True,portal venous or later
+autoPET,PETCT_b4247b8ecd_05-27-2007-NA-PET-CTGanzkoerperprimaermitKM-57904,64.16,1.507,True,portal venous or later
+autoPET,PETCT_ba717a1f22_03-28-2003-NA-PET-CTGanzkoerperprimaermitKM-01506,84.28,1.099,True,portal venous or later
+autoPET,PETCT_c094a24c03_01-29-2006-NA-PET-CTGanzkoerperprimaermitKM-87666,73.93,1.132,True,portal venous or later
+autoPET,PETCT_c73c2685c0_02-01-2001-NA-PET-CTGanzkoerperprimaermitKM-03331,71.66,1.783,True,portal venous or later
+autoPET,PETCT_cbbc9e2879_06-28-2007-NA-PET-CTGanzkoerperprimaermitKM-35581,73.21,0.869,True,portal venous or later
+autoPET,PETCT_d31c9ebd93_07-21-2003-NA-PET-CTGanzkoerperprimaermitKM-37139,76.82,2.784,True,portal venous or later
+autoPET,PETCT_d626611daf_04-03-2003-NA-PET-CTGanzkoerperprimaermitKM-63001,80.8,1.528,True,portal venous or later
+autoPET,PETCT_d9da6129f8_04-14-2002-NA-PET-CTGanzkoerperprimaermitKM-51600,76.92,0.849,True,portal venous or later
+autoPET,PETCT_e03b96666f_05-17-2001-NA-PET-CTGanzkoerperprimaermitKM-34716,73.67,0.989,True,portal venous or later
+autoPET,PETCT_e5d50c5569_08-24-2006-NA-PET-CTGanzkoerperprimaermitKM-02506,74.75,1.366,True,portal venous or later
+autoPET,PETCT_eafa147e24_04-18-2005-NA-PET-CTGanzkoerperprimaermitKM-44792,53.65,1.814,True,late arterial
+autoPET,PETCT_f1501b1f45_03-20-2005-NA-PET-CTGanzkoerperprimaermitKM-34354,67.86,1.572,True,portal venous or later
+autoPET,PETCT_f7a9267a69_02-01-2003-NA-PET-CTGanzkoerpernativ-68818,0.02,0.431,True,unenhanced
+AMOS,amos_0006,30.98,1.861,False,late arterial
+AMOS,amos_0030,49.45,0.7,False,late arterial
+AMOS,amos_0054,0.02,0.076,False,unenhanced
+AMOS,amos_0079,-0.41,0.305,False,unenhanced
+AMOS,amos_0103,8.29,2.715,False,unenhanced
+AMOS,amos_0128,-0.11,0.332,False,unenhanced
+AMOS,amos_0153,70.93,0.525,False,portal venous or later
+AMOS,amos_0177,33.58,1.864,False,late arterial
+AMOS,amos_0201,-0.22,0.276,False,unenhanced
+AMOS,amos_0225,67.1,1.22,False,portal venous or later
+AMOS,amos_0249,73.96,0.791,False,portal venous or later
+AMOS,amos_0273,74.94,1.772,False,portal venous or later
+AMOS,amos_0299,-0.24,0.311,False,unenhanced
+AMOS,amos_0323,80.22,1.109,False,portal venous or later
+AMOS,amos_0347,67.44,2.454,False,portal venous or later
+AMOS,amos_0371,-0.23,0.16,False,unenhanced
+AMOS,amos_0395,0.73,3.047,False,unenhanced
+AMOS,amos_0419,46.09,3.312,False,late arterial
+AMOS,amos_0444,-0.22,0.625,False,unenhanced
+AMOS,amos_0469,-0.06,0.309,False,unenhanced
+AMOS,amos_0493,77.51,0.666,False,portal venous or later
+SAROS,case_017,56.04,17.438,False,late arterial
+SAROS,case_042,69.38,3.784,False,portal venous or later
+SAROS,case_067,43.93,2.867,False,late arterial
+SAROS,case_092,77.3,1.029,False,portal venous or later
+SAROS,case_118,68.44,1.533,False,portal venous or later
+SAROS,case_144,75.97,1.429,False,portal venous or later
+SAROS,case_176,65.06,1.0,False,portal venous or later
+SAROS,case_205,81.9,3.972,False,portal venous or later
+SAROS,case_231,57.28,15.196,False,late arterial
+SAROS,case_259,69.17,1.875,False,portal venous or later
+SAROS,case_286,71.13,2.086,False,portal venous or later
+SAROS,case_620,-0.07,0.405,True,unenhanced
+SAROS,case_663,-0.66,0.419,True,unenhanced
+SAROS,case_714,-0.22,0.581,True,unenhanced
+SAROS,case_779,0.02,0.081,True,unenhanced
+SAROS,case_848,0.02,0.929,True,unenhanced
+autoPET,PETCT_02ba7e20f5_10-12-2001-NA-PET-CTGanzkoerperprimaermitKM-27172,76.62,2.944,True,portal venous or later
+autoPET,PETCT_099b3fd402_01-03-2003-NA-PET-CTGanzkoerpernativ-84728,0.11,0.07,True,unenhanced
+autoPET,PETCT_1291700093_07-13-2003-NA-PET-CTGanzkoerperprimaermitKM-76048,79.09,3.773,True,portal venous or later
+autoPET,PETCT_185bac7954_01-22-2005-NA-PET-CTGanzkoerperprimaermitKM-96761,46.98,3.96,True,late arterial
+autoPET,PETCT_1f2a4f4280_12-20-2002-NA-PET-CTGanzkoerperprimaermitKM-44694,74.71,0.783,True,portal venous or later
+autoPET,PETCT_249dd35d0c_05-20-2005-NA-PET-CTGanzkoerperprimaermitKM-75049,74.32,1.333,True,portal venous or later
+autoPET,PETCT_2b60c8135a_12-09-2005-NA-PET-CTGanzkoerperprimaermitKM-49696,77.05,2.064,True,portal venous or later
+autoPET,PETCT_32219760da_03-13-2003-NA-PET-CTGanzkoerperprimaermitKM-33621,83.47,2.357,True,portal venous or later
+autoPET,PETCT_389462c0ac_04-27-2003-NA-PET-CTGanzkoerperprimaermitKM-97036,63.88,8.219,True,portal venous or later
+autoPET,PETCT_3d6f425a76_07-22-2002-NA-PET-CTGanzkoerperprimaermitKM-37622,74.43,0.343,True,portal venous or later
+autoPET,PETCT_43323b7d42_05-27-2001-NA-PET-CTGanzkoerperprimaermitKM-89158,75.72,1.068,True,portal venous or later
+autoPET,PETCT_4848bebb10_02-23-2003-NA-PET-CTGanzkoerperprimaermitKM-17214,74.46,1.208,True,portal venous or later
+autoPET,PETCT_4ef69de4e1_10-25-2002-NA-PET-CTTeilkoerperprimaermitKM-18049,74.01,0.715,False,portal venous or later
+autoPET,PETCT_55819a54c2_04-14-2007-NA-PET-CTGanzkoerperprimaermitKM-69186,71.28,0.701,True,portal venous or later
+autoPET,PETCT_5c1baad5d8_03-06-2003-NA-PET-CTGanzkoerperprimaermitKM-62219,55.42,3.174,True,late arterial
+autoPET,PETCT_605369e88d_09-15-2002-NA-PET-CTGanzkoerperprimaermitKM-20636,73.22,1.375,True,portal venous or later
+autoPET,PETCT_644d80e987_02-15-2003-NA-PET-CTGanzkoerperprimaermitKM-86028,51.54,6.164,True,late arterial
+autoPET,PETCT_6b20c7eabb_07-31-2003-NA-PET-CTTeilkoerperprimaermitKM-89480,73.99,1.375,False,portal venous or later
+autoPET,PETCT_73597f33fe_02-10-2007-NA-PET-CTGanzkoerperprimaermitKM-77540,67.65,0.746,True,portal venous or later
+autoPET,PETCT_7948aa0e26_08-10-2001-NA-PET-CTGanzkoerperprimaermitKM-23662,68.56,0.343,True,portal venous or later
+autoPET,PETCT_7ef5343426_05-12-2005-NA-PET-CTGanzkoerperprimaermitKM-51720,76.07,2.195,True,portal venous or later
+autoPET,PETCT_86153b2974_04-03-2005-NA-PET-CTGanzkoerperprimaermitKM-66144,83.93,2.035,True,portal venous or later
+autoPET,PETCT_8de6953d23_01-19-2001-NA-PET-CTGanzkoerperprimaermitKM-85501,80.36,1.783,True,portal venous or later
+autoPET,PETCT_95efdaba3c_10-11-2003-NA-PET-CTGanzkoerperprimaermitKM-59531,71.65,1.404,True,portal venous or later
+autoPET,PETCT_9a583160ea_06-21-2007-NA-PET-CTGanzkoerperprimaermitKM-74768,73.55,1.135,True,portal venous or later
+autoPET,PETCT_9f206193d3_08-04-2003-NA-PET-CTGanzkoerperprimaermitKM-09043,77.08,1.423,True,portal venous or later
+autoPET,PETCT_a3df01d3a3_10-05-2002-NA-PET-CTGanzkoerperprimaermitKM-66224,78.35,3.139,True,portal venous or later
+autoPET,PETCT_aaf2c3aa12_12-05-2002-NA-PET-CTGanzkoerperprimaermitKM-42067,70.49,0.762,True,portal venous or later
+autoPET,PETCT_af119148fe_10-05-2003-NA-PET-CTGanzkoerperprimaermitKM-60877,71.55,2.133,True,portal venous or later
+autoPET,PETCT_b4247b8ecd_10-20-2006-NA-PET-CTGanzkoerperprimaermitKM-38148,66.4,0.468,True,portal venous or later
+autoPET,PETCT_ba81e4b04b_12-02-2005-NA-PET-CTGanzkoerperprimaermitKM-51905,82.57,1.128,True,portal venous or later
+autoPET,PETCT_c094a24c03_03-04-2007-NA-PET-CTGanzkoerperprimaermitKM-67291,75.22,1.314,True,portal venous or later
+autoPET,PETCT_c787334539_01-05-2003-NA-PET-CTGanzkoerperprimaermitKM-93319,70.96,0.644,True,portal venous or later
+autoPET,PETCT_cbbc9e2879_08-06-2006-NA-PET-CTGanzkoerperprimaermitKM-27031,73.52,1.865,True,portal venous or later
+autoPET,PETCT_d3208ff062_03-14-2003-NA-PET-CTGanzkoerperprimaermitKM-85521,73.83,1.275,True,portal venous or later
+autoPET,PETCT_d626611daf_06-19-2005-NA-PET-CTGanzkoerperprimaermitKM-37237,72.56,1.991,True,portal venous or later
+autoPET,PETCT_da4ce0da01_06-13-2003-NA-PET-CTGanzkoerperprimaermitKM-85721,71.79,1.246,True,portal venous or later
+autoPET,PETCT_e04b7fa860_06-01-2002-NA-PET-CTGanzkoerperprimaermitKM-44830,80.03,2.373,True,portal venous or later
+autoPET,PETCT_e5e1918765_07-24-2003-NA-PET-CTGanzkoerperprimaermitKM-69923,72.67,1.348,True,portal venous or later
+autoPET,PETCT_ebaa30ba2e_04-17-2003-NA-PET-CTGanzkoerperprimaermitKM-69806,75.33,1.58,True,portal venous or later
+autoPET,PETCT_f1594a7d8a_04-25-2003-NA-PET-CTGanzkoerperprimaermitKM-44309,77.31,1.15,True,portal venous or later
+autoPET,PETCT_f7a9267a69_11-01-2002-NA-PET-CTGanzkoerpernativ-75431,0.06,0.425,True,unenhanced
+AMOS,amos_0007,0.1,0.095,False,unenhanced
+AMOS,amos_0031,46.81,2.651,False,late arterial
+AMOS,amos_0055,-0.06,0.479,False,unenhanced
+AMOS,amos_0080,0.17,0.141,False,unenhanced
+AMOS,amos_0104,-0.2,0.588,False,unenhanced
+AMOS,amos_0129,73.35,2.081,False,portal venous or later
+AMOS,amos_0154,56.16,2.207,False,late arterial
+AMOS,amos_0178,37.24,1.514,False,late arterial
+AMOS,amos_0202,0.3,0.61,False,unenhanced
+AMOS,amos_0226,33.01,1.238,False,late arterial
+AMOS,amos_0250,67.36,1.342,False,portal venous or later
+AMOS,amos_0275,31.4,0.709,False,late arterial
+AMOS,amos_0300,2.73,2.67,False,unenhanced
+AMOS,amos_0324,34.18,3.36,False,late arterial
+AMOS,amos_0348,72.63,0.891,False,portal venous or later
+AMOS,amos_0372,-0.02,0.111,False,unenhanced
+AMOS,amos_0396,-0.51,0.211,False,unenhanced
+AMOS,amos_0420,67.12,1.204,False,portal venous or later
+AMOS,amos_0445,79.12,1.406,False,portal venous or later
+AMOS,amos_0470,-0.3,0.342,False,unenhanced
+AMOS,amos_0494,80.34,2.187,False,portal venous or later
+SAROS,case_018,59.75,16.505,False,late arterial
+SAROS,case_043,85.21,2.568,False,portal venous or later
+SAROS,case_068,63.33,10.843,False,portal venous or later
+SAROS,case_093,57.03,3.006,False,late arterial
+SAROS,case_119,76.42,1.771,False,portal venous or later
+SAROS,case_145,69.94,1.135,False,portal venous or later
+SAROS,case_178,79.52,2.568,False,portal venous or later
+SAROS,case_206,79.92,0.938,False,portal venous or later
+SAROS,case_232,52.08,17.045,False,late arterial
+SAROS,case_260,81.03,2.096,False,portal venous or later
+SAROS,case_287,66.78,1.372,False,portal venous or later
+SAROS,case_621,-0.02,0.317,True,unenhanced
+SAROS,case_666,70.27,2.132,True,portal venous or later
+SAROS,case_715,-0.03,0.169,True,unenhanced
+SAROS,case_782,0.1,0.589,True,unenhanced
+SAROS,case_857,5.69,3.683,True,unenhanced
+autoPET,PETCT_0410759456_08-22-2003-NA-PET-CTGanzkoerperprimaermitKM-20805,71.8,1.456,True,portal venous or later
+autoPET,PETCT_09ee00bdc6_09-30-2005-NA-PET-CTGanzkoerperprimaermitKM-22800,66.99,0.865,True,portal venous or later
+autoPET,PETCT_13b40a817b_02-18-2001-NA-PET-CTGanzkoerperprimaermitKM-46202,75.42,1.229,True,portal venous or later
+autoPET,PETCT_185da4c8b6_04-18-2003-NA-PET-CTGanzkoerperprimaermitKM-06919,75.84,0.808,True,portal venous or later
+autoPET,PETCT_1f65acff65_05-06-2007-NA-PET-CTGanzkoerpernativu.mitKM-95034,73.05,1.878,True,portal venous or later
+autoPET,PETCT_24cb79a92b_04-13-2003-NA-PET-CTGanzkoerpernativ-59029,0.22,0.086,True,unenhanced
+autoPET,PETCT_2b8064fbe2_06-11-2006-NA-PET-CTGanzkoerperprimaermitKM-34492,74.97,3.148,True,portal venous or later
+autoPET,PETCT_323cc5aff8_11-09-2001-NA-UnspecifiedCTABDOMEN-48314,79.48,3.637,True,portal venous or later
+autoPET,PETCT_389462c0ac_08-29-2005-NA-PET-CTGanzkoerperprimaermitKM-43274,75.8,3.45,True,portal venous or later
+autoPET,PETCT_3d8b79d739_11-28-2004-NA-PET-CTGanzkoerperprimaermitKM-35511,70.27,1.559,True,portal venous or later
+autoPET,PETCT_43647ff727_03-02-2006-NA-PET-CTGanzkoerperprimaermitKM-05703,73.52,2.414,True,portal venous or later
+autoPET,PETCT_48a34ccdf0_02-15-2003-NA-PET-CTGanzkoerperprimaermitKM-78651,72.31,3.742,True,portal venous or later
+autoPET,PETCT_4f6ff86453_08-25-2006-NA-PET-CTGanzkoerperprimaermitKM-68065,67.99,1.961,True,portal venous or later
+autoPET,PETCT_55ae7986e1_05-10-2003-NA-PET-CTGanzkoerperprimaermitKM-11736,77.98,3.142,True,portal venous or later
+autoPET,PETCT_5c35fcbe89_08-10-2002-NA-PET-CTGanzkoerperprimaermitKM-30248,67.37,1.345,True,portal venous or later
+autoPET,PETCT_607c1b38e3_04-14-2007-NA-PET-CTGanzkoerperprimaermitKM-59817,72.56,1.756,True,portal venous or later
+autoPET,PETCT_64909533c5_04-14-2003-NA-PET-CTGanzkoerperprimaermitKM-98015,72.15,0.795,True,portal venous or later
+autoPET,PETCT_6c23f2686d_04-21-2007-NA-PET-CTGanzkoerperprimaermitKM-36051,70.87,0.652,True,portal venous or later
+autoPET,PETCT_73597f33fe_05-17-2007-NA-PET-CTGanzkoerperprimaermitKM-62514,73.26,0.837,True,portal venous or later
+autoPET,PETCT_7958ce0f7c_08-31-2003-NA-PET-CTGanzkoerperprimaermitKM-85489,70.61,3.644,True,portal venous or later
+autoPET,PETCT_7f2a604e03_05-05-2002-NA-PET-CTGanzkoerperprimaermitKM-38994,73.83,1.888,True,portal venous or later
+autoPET,PETCT_86153b2974_06-05-2003-NA-PET-CTGanzkoerperprimaermitKM-72845,79.86,8.715,True,portal venous or later
+autoPET,PETCT_8de70b5cd7_07-22-2002-NA-PET-CTGanzkoerperprimaermitKM-09110,64.79,1.104,True,portal venous or later
+autoPET,PETCT_960c5f4262_01-16-2003-NA-UnspecifiedCT-00303,77.13,2.757,True,portal venous or later
+autoPET,PETCT_9a66a81ad1_02-26-2005-NA-PET-CTGanzkoerperprimaermitKM-42006,70.15,2.121,True,portal venous or later
+autoPET,PETCT_9f491f1481_02-12-2006-NA-PET-CTGanzkoerperprimaermitKM-19458,76.28,2.604,True,portal venous or later
+autoPET,PETCT_a41d59682f_09-29-2006-NA-PET-CTGanzkoerperprimaermitKM-76863,73.85,3.799,True,portal venous or later
+autoPET,PETCT_ab1fa26e5e_06-23-2001-NA-PET-CTGanzkoerperprimaermitKM-50764,71.54,0.63,True,portal venous or later
+autoPET,PETCT_af119148fe_12-05-2002-NA-PET-CTGanzkoerperprimaermitKM-32785,72.81,3.705,True,portal venous or later
+autoPET,PETCT_b42adab18e_09-05-2003-NA-PET-CTGanzkoerperprimaermitKM-60746,68.07,0.747,True,portal venous or later
+autoPET,PETCT_baacf43b4f_02-24-2003-NA-PET-CTGanzkoerperprimaermitKM-81091,70.03,1.876,True,portal venous or later
+autoPET,PETCT_c10f48b173_11-27-2004-NA-PET-CTGanzkoerperprimaermitKM-67287,73.58,2.508,True,portal venous or later
+autoPET,PETCT_c799ccc2f6_08-26-2002-NA-PET-CTGanzkoerperprimaermitKM-15112,69.26,1.983,True,portal venous or later
+autoPET,PETCT_cc1698663a_10-15-2004-NA-PET-CTGanzkoerperprimaermitKM-19081,69.66,0.672,True,portal venous or later
+autoPET,PETCT_d325897ff4_05-10-2007-NA-PET-CTGanzkoerperprimaermitKM-19525,73.15,1.714,True,portal venous or later
+autoPET,PETCT_d626611daf_10-02-2003-NA-PET-CTGanzkoerperprimaermitKM-36435,59.52,2.254,True,late arterial
+autoPET,PETCT_da6161d7eb_06-20-2003-NA-PET-CTGanzkoerperprimaermitKM-72862,76.59,0.265,True,portal venous or later
+autoPET,PETCT_e09a20d8fc_03-16-2006-NA-PET-CTGanzkoerperprimaermitKM-62436,76.62,1.727,True,portal venous or later
+autoPET,PETCT_e61c9da258_12-13-2002-NA-PET-CTGanzkoerperprimaermitKM-78457,72.14,1.981,True,portal venous or later
+autoPET,PETCT_ebb0045704_09-27-2002-NA-UnspecifiedCT-08213,65.78,1.826,True,portal venous or later
+autoPET,PETCT_f15b868db6_02-03-2006-NA-PET-CTGanzkoerperprimaermitKM-17521,71.93,1.663,True,portal venous or later
+autoPET,PETCT_f8314eb3f7_03-14-2003-NA-PET-CTGanzkoerpernativ-46438,5.97,4.223,True,unenhanced
+AMOS,amos_0008,0.29,0.506,False,unenhanced
+AMOS,amos_0032,67.6,3.429,False,portal venous or later
+AMOS,amos_0056,-0.16,0.226,False,unenhanced
+AMOS,amos_0081,0.18,0.401,False,unenhanced
+AMOS,amos_0105,0.09,0.337,False,unenhanced
+AMOS,amos_0130,-0.01,0.504,False,unenhanced
+AMOS,amos_0155,73.41,1.245,False,portal venous or later
+AMOS,amos_0179,30.04,1.411,False,late arterial
+AMOS,amos_0203,59.87,3.55,False,late arterial
+AMOS,amos_0227,-0.25,0.678,False,unenhanced
+AMOS,amos_0251,54.12,2.937,False,late arterial
+AMOS,amos_0276,71.91,0.915,False,portal venous or later
+AMOS,amos_0301,0.57,2.154,False,unenhanced
+AMOS,amos_0325,0.04,0.346,False,unenhanced
+AMOS,amos_0349,-1.04,0.95,False,unenhanced
+AMOS,amos_0373,-0.14,0.504,False,unenhanced
+AMOS,amos_0397,-0.54,0.881,False,unenhanced
+AMOS,amos_0421,-0.34,0.57,False,unenhanced
+AMOS,amos_0446,-0.08,0.319,False,unenhanced
+AMOS,amos_0471,72.0,1.014,False,portal venous or later
+AMOS,amos_0495,71.06,1.403,False,portal venous or later
+SAROS,case_019,49.86,13.844,False,late arterial
+SAROS,case_044,75.11,1.497,False,portal venous or later
+SAROS,case_069,60.53,10.416,False,portal venous or later
+SAROS,case_094,3.7,2.392,False,unenhanced
+SAROS,case_120,69.91,5.581,False,portal venous or later
+SAROS,case_146,76.75,1.69,False,portal venous or later
+SAROS,case_179,63.81,9.56,False,portal venous or later
+SAROS,case_207,75.67,1.277,False,portal venous or later
+SAROS,case_233,65.25,2.979,False,portal venous or later
+SAROS,case_261,52.85,18.381,False,late arterial
+SAROS,case_288,70.72,1.657,False,portal venous or later
+SAROS,case_622,6.34,2.37,True,unenhanced
+SAROS,case_667,0.34,0.701,True,unenhanced
+SAROS,case_717,0.09,0.392,True,unenhanced
+SAROS,case_790,-0.14,0.956,True,unenhanced
+SAROS,case_859,0.3,0.123,True,unenhanced
+autoPET,PETCT_0410759456_11-07-2002-NA-PET-CTGanzkoerperprimaermitKM-75415,71.73,2.162,True,portal venous or later
+autoPET,PETCT_0af7ffe12a_08-12-2005-NA-PET-CTGanzkoerperprimaermitKM-96698,77.41,3.618,True,portal venous or later
+autoPET,PETCT_13d0984c93_09-08-2003-NA-PET-CTGanzkoerperprimaermitKM-48750,72.18,1.761,True,portal venous or later
+autoPET,PETCT_18e8b02af3_08-14-2005-NA-PET-CTGanzkoerpernativ-69934,0.03,0.213,True,unenhanced
+autoPET,PETCT_1f6b6b0548_10-16-2003-NA-PET-CTGanzkoerperprimaermitKM-05707,74.44,0.795,True,portal venous or later
+autoPET,PETCT_25707f94a2_07-03-2003-NA-PET-CTGanzkoerperprimaermitKM-46163,72.82,1.326,True,portal venous or later
+autoPET,PETCT_2ce074c2ea_02-04-2006-NA-PET-CTGanzkoerperprimaermitKM-43376,69.09,1.714,True,portal venous or later
+autoPET,PETCT_32aa845af1_01-26-2007-NA-PET-CTGanzkoerperprimaermitKM-03437,68.41,2.484,True,portal venous or later
+autoPET,PETCT_389c968170_02-17-2006-NA-PET-CTGanzkoerperprimaermitKM-04769,68.41,0.859,True,portal venous or later
+autoPET,PETCT_3eac8f16d4_09-30-2001-NA-PET-CTGanzkoerperprimaermitKM-53315,71.18,1.5,True,portal venous or later
+autoPET,PETCT_437d2c96fe_11-16-2003-NA-PET-CTTeilkoerpernativ-51325,1.19,0.626,False,unenhanced
+autoPET,PETCT_48c70dc4a3_04-13-2007-NA-PET-CTGanzkoerperprimaermitKM-01170,75.12,1.232,True,portal venous or later
+autoPET,PETCT_4f7a8f41c0_05-27-2001-NA-PET-CTGanzkoerperprimaermitKM-67950,78.2,1.556,True,portal venous or later
+autoPET,PETCT_55ca11402a_06-05-2003-NA-PET-CTGanzkoerperprimaermitKM-30298,76.98,1.529,True,portal venous or later
+autoPET,PETCT_5c55b3087d_12-11-2000-NA-PET-CTGanzkoerperprimaermitKM-76223,67.99,0.7,True,portal venous or later
+autoPET,PETCT_607c1b38e3_10-16-2006-NA-PET-CTGanzkoerperprimaermitKM-03164,73.27,0.908,True,portal venous or later
+autoPET,PETCT_64aff75516_01-20-2006-NA-PET-CTGanzkoerperprimaermitKM-95123,71.52,1.443,True,portal venous or later
+autoPET,PETCT_6c469107a0_06-23-2002-NA-PET-CTGanzkoerperprimaermitKM-84161,69.73,2.206,True,portal venous or later
+autoPET,PETCT_7365362464_03-22-2007-NA-PET-CTGanzkoerperprimaermitKM-59710,70.95,1.061,True,portal venous or later
+autoPET,PETCT_7978e9fe62_03-23-2003-NA-PET-CTGanzkoerperprimaermitKM-85763,74.02,0.572,True,portal venous or later
+autoPET,PETCT_7faf36a152_06-14-2002-NA-PET-CTGanzkoerperprimaermitKM-16783,74.06,3.113,True,portal venous or later
+autoPET,PETCT_86153b2974_10-02-2005-NA-PET-CTGanzkoerperprimaermitKM-13514,74.9,1.722,True,portal venous or later
+autoPET,PETCT_8e02f36295_11-08-2004-NA-PET-CTGanzkoerperprimaermitKM-16386,74.07,2.019,True,portal venous or later
+autoPET,PETCT_960c5f4262_02-25-2005-NA-UnspecifiedCTABDOMEN-99933,75.25,0.645,True,portal venous or later
+autoPET,PETCT_9a66a81ad1_05-13-2006-NA-PET-CTGanzkoerperprimaermitKM-84406,71.76,2.018,True,portal venous or later
+autoPET,PETCT_9f6e8b1b43_11-16-2002-NA-PET-CTGanzkoerpernativ-64835,0.07,0.161,True,unenhanced
+autoPET,PETCT_a471649d35_05-06-2002-NA-PET-CTGanzkoerperprimaermitKM-07385,74.59,0.803,True,portal venous or later
+autoPET,PETCT_ab953a5230_11-03-2003-NA-PET-CTGanzkoerperprimaermitKM-96099,74.27,3.156,True,portal venous or later
+autoPET,PETCT_af547fa618_03-11-2006-NA-PET-CTGanzkoerperprimaermitKM-11358,68.1,1.364,True,portal venous or later
+autoPET,PETCT_b4e5c1047c_10-10-2004-NA-PET-CTGanzkoerperprimaermitKM-42556,72.19,1.72,True,portal venous or later
+autoPET,PETCT_bacc741e2c_01-28-2002-NA-PET-CTGanzkoerperprimaermitKM-74707,76.34,1.445,True,portal venous or later
+autoPET,PETCT_c16c13211c_10-26-2003-NA-PET-CTGanzkoerperprimaermitKM-76612,69.34,0.379,True,portal venous or later
+autoPET,PETCT_c7dc6f848c_02-02-2006-NA-PET-CTGanzkoerperprimaermitKM-41299,77.71,1.491,True,portal venous or later
+autoPET,PETCT_cc5c58c82d_07-26-2001-NA-PET-CTGanzkoerperprimaermitKM-77724,77.5,1.953,True,portal venous or later
+autoPET,PETCT_d325897ff4_07-15-2005-NA-PET-CTGanzkoerperprimaermitKM-12812,62.71,3.019,True,portal venous or later
+autoPET,PETCT_d626611daf_11-12-2004-NA-PET-CTGanzkoerperprimaermitKM-09149,76.29,2.045,True,portal venous or later
+autoPET,PETCT_dac5cd2a4d_12-02-2001-NA-PET-CTGanzkoerperprimaermitKM-27614,84.04,4.209,True,portal venous or later
+autoPET,PETCT_e0a7ccecad_01-28-2006-NA-PET-CTGanzkoerperprimaermitKM-43859,75.74,1.777,True,portal venous or later
+autoPET,PETCT_e664932bbc_06-09-2007-NA-PET-CTGanzkoerperprimaermitKM-68140,74.87,0.659,True,portal venous or later
+autoPET,PETCT_ec581d49ef_01-23-2003-NA-PET-CTGanzkoerperprimaermitKM-07785,70.68,0.804,True,portal venous or later
+autoPET,PETCT_f1ca0f7c4c_12-22-2001-NA-PET-CTGanzkoerperprimaermitKM-21488,71.48,1.662,True,portal venous or later
+autoPET,PETCT_f8314eb3f7_09-20-2003-NA-PET-CTGanzkoerpernativ-98309,0.23,0.108,True,unenhanced
+AMOS,amos_0009,54.42,3.838,False,late arterial
+AMOS,amos_0033,66.81,4.67,False,portal venous or later
+AMOS,amos_0057,-0.09,0.486,False,unenhanced
+AMOS,amos_0082,-0.01,0.524,False,unenhanced
+AMOS,amos_0106,-0.14,0.25,False,unenhanced
+AMOS,amos_0131,-0.24,0.399,False,unenhanced
+AMOS,amos_0156,0.71,0.748,False,unenhanced
+AMOS,amos_0180,-0.31,0.485,False,unenhanced
+AMOS,amos_0204,-0.04,0.141,False,unenhanced
+AMOS,amos_0228,34.6,1.032,False,late arterial
+AMOS,amos_0252,1.45,0.563,False,unenhanced
+AMOS,amos_0277,72.65,1.17,False,portal venous or later
+AMOS,amos_0302,72.37,1.17,False,portal venous or later
+AMOS,amos_0326,48.44,3.659,False,late arterial
+AMOS,amos_0350,31.99,1.15,False,late arterial
+AMOS,amos_0374,-0.37,0.281,False,unenhanced
+AMOS,amos_0398,0.27,0.316,False,unenhanced
+AMOS,amos_0422,-0.32,0.386,False,unenhanced
+AMOS,amos_0447,73.29,2.138,False,portal venous or later
+AMOS,amos_0472,69.07,0.6,False,portal venous or later
+AMOS,amos_0496,40.33,4.324,False,late arterial
+SAROS,case_020,76.69,4.231,False,portal venous or later
+SAROS,case_045,68.49,3.093,False,portal venous or later
+SAROS,case_070,74.95,2.103,False,portal venous or later
+SAROS,case_095,69.92,0.777,False,portal venous or later
+SAROS,case_121,46.45,13.486,False,late arterial
+SAROS,case_149,81.34,1.349,False,portal venous or later
+SAROS,case_180,30.13,0.952,False,late arterial
+SAROS,case_209,56.51,3.399,False,late arterial
+SAROS,case_234,32.18,4.114,False,late arterial
+SAROS,case_262,80.79,2.836,False,portal venous or later
+SAROS,case_289,53.06,8.443,False,late arterial
+SAROS,case_623,-0.15,0.191,True,unenhanced
+SAROS,case_669,1.13,0.843,True,unenhanced
+SAROS,case_719,-0.35,0.337,True,unenhanced
+SAROS,case_791,0.01,0.299,True,unenhanced
+SAROS,case_860,68.31,2.316,False,portal venous or later
+autoPET,PETCT_04606080a0_02-20-2003-NA-PET-CTGanzkoerperprimaermitKM-22538,78.36,0.558,True,portal venous or later
+autoPET,PETCT_0b57b247b6_05-02-2002-NA-PET-CTGanzkoerperprimaermitKM-42966,68.93,0.84,True,portal venous or later
+autoPET,PETCT_13f476b02b_11-19-2001-NA-PET-CTGanzkoerperprimaermitKM-03903,70.98,1.001,True,portal venous or later
+autoPET,PETCT_1928952a0f_06-20-2003-NA-PET-CTGanzkoerperprimaermitKM-40834,71.67,2.938,True,portal venous or later
+autoPET,PETCT_1fa22c576e_10-17-2004-NA-PET-CTGanzkoerperprimaermitKM-16838,62.31,4.067,True,portal venous or later
+autoPET,PETCT_265c26907a_11-10-2005-NA-PET-CTGanzkoerperprimaermitKM-06968,73.3,1.183,True,portal venous or later
+autoPET,PETCT_2d70838805_04-30-2007-NA-PET-CTGanzkoerperprimaermitKM-77347,77.27,1.973,True,portal venous or later
+autoPET,PETCT_32aa845af1_06-15-2007-NA-PET-CTGanzkoerperprimaermitKM-95846,62.64,2.606,True,portal venous or later
+autoPET,PETCT_389c968170_08-19-2005-NA-PET-CTGanzkoerperprimaermitKM-57236,69.34,0.832,True,portal venous or later
+autoPET,PETCT_3f2ee0274d_09-16-2002-NA-PET-CTGanzkoerperprimaermitKM-19611,74.38,1.276,True,portal venous or later
+autoPET,PETCT_43c9c71b31_05-14-2007-NA-PET-CTGanzkoerperprimaermitKM-86948,74.03,1.099,True,portal venous or later
+autoPET,PETCT_48c70dc4a3_10-20-2006-NA-PET-CTGanzkoerperprimaermitKM-96001,67.5,0.799,True,portal venous or later
+autoPET,PETCT_4fb1817df3_06-06-2005-NA-PET-CTGanzkoerperprimaermitKM-07366,76.87,3.484,True,portal venous or later
+autoPET,PETCT_55d55902c6_05-11-2006-NA-PET-CTGanzkoerperprimaermitKM-26216,69.7,1.109,True,portal venous or later
+autoPET,PETCT_5c57a98a43_02-24-2005-NA-PET-CTGanzkoerperprimaermitKM-15963,68.26,0.561,True,portal venous or later
+autoPET,PETCT_60baa6979c_08-16-2003-NA-PET-CTGanzkoerperprimaermitKM-94215,76.04,1.093,True,portal venous or later
+autoPET,PETCT_64aff75516_10-16-2005-NA-PET-CTGanzkoerperprimaermitKM-66236,77.19,1.022,True,portal venous or later
+autoPET,PETCT_6c660140ca_08-06-2006-NA-PET-CTGanzkoerperprimaermitKM-39365,62.84,1.088,True,portal venous or later
+autoPET,PETCT_73fda3a382_08-12-2005-NA-PET-CTGanzkoerperprimaermitKM-37318,77.91,1.875,True,portal venous or later
+autoPET,PETCT_7a262070a9_11-25-2005-NA-PET-CTGanzkoerperprimaermitKM-58120,77.04,0.619,True,portal venous or later
+autoPET,PETCT_7faf36a152_11-27-2005-NA-PET-CTGanzkoerperprimaermitKM-26480,73.83,2.892,True,portal venous or later
+autoPET,PETCT_86153b2974_10-06-2006-NA-PET-CTGanzkoerperprimaermitKM-83783,70.71,2.376,True,portal venous or later
+autoPET,PETCT_8e905366fe_04-27-2001-NA-PET-CTGanzkoerperprimaermitKM-77912,78.27,1.852,True,portal venous or later
+autoPET,PETCT_963a71819a_10-29-2001-NA-PET-CTGanzkoerperprimaermitKM-09823,71.01,3.419,True,portal venous or later
+autoPET,PETCT_9a66a81ad1_10-21-2005-NA-PET-CTGanzkoerperprimaermitKM-71418,72.36,2.237,True,portal venous or later
+autoPET,PETCT_9f7c68f5ca_12-21-2001-NA-PET-CTGanzkoerperprimaermitKM-99932,69.4,2.294,True,portal venous or later
+autoPET,PETCT_a4a66c4fa7_07-07-2006-NA-PET-CTGanzkoerperprimaermitKM-13569,64.02,3.504,True,portal venous or later
+autoPET,PETCT_ac11b344b6_11-03-2002-NA-PET-CTGanzkoerperprimaermitKM-98064,73.82,1.6,True,portal venous or later
+autoPET,PETCT_af73b85f2c_06-19-2003-NA-PET-CTGanzkoerperprimaermitKM-19562,80.06,1.141,True,portal venous or later
+autoPET,PETCT_b509ace2a2_05-27-2002-NA-PET-CTGanzkoerperprimaermitKM-84477,71.8,1.601,True,portal venous or later
+autoPET,PETCT_bb45bfcffd_01-03-2003-NA-PET-CTGanzkoerperprimaermitKM-50107,86.09,3.248,True,portal venous or later
+autoPET,PETCT_c16d325d12_02-15-2003-NA-PET-CTGanzkoerperprimaermitKM-77095,74.53,0.555,True,portal venous or later
+autoPET,PETCT_c7fd7e3e30_11-13-2003-NA-PET-CTGanzkoerpernativu.mitKM-28525,72.88,1.175,True,portal venous or later
+autoPET,PETCT_cc7cb73213_12-18-2004-NA-PET-CTGanzkoerpernativ-86314,-0.38,0.651,True,unenhanced
+autoPET,PETCT_d325897ff4_11-12-2005-NA-PET-CTGanzkoerperprimaermitKM-60657,67.83,1.506,True,portal venous or later
+autoPET,PETCT_d626611daf_11-29-2002-NA-PET-CTGanzkoerperprimaermitKM-88747,74.64,0.494,True,portal venous or later
+autoPET,PETCT_dadcd69ba9_05-19-2005-NA-PET-CTGanzkoerperprimaermitKM-61889,74.62,3.201,True,portal venous or later
+autoPET,PETCT_e0aa99fa04_08-29-2003-NA-PET-CTGanzkoerperprimaermitKM-05827,70.98,2.951,True,portal venous or later
+autoPET,PETCT_e68c4577d8_05-25-2007-NA-PET-CTGanzkoerpernativ-04338,-0.08,0.166,True,unenhanced
+autoPET,PETCT_ec581d49ef_03-25-2002-NA-PET-CTGanzkoerperprimaermitKM-41627,76.22,1.703,True,portal venous or later
+autoPET,PETCT_f21755a99b_05-05-2005-NA-PET-CTGanzkoerperprimaermitKM-44651,72.56,1.684,True,portal venous or later
+autoPET,PETCT_f8aac0e202_02-26-2006-NA-PET-CTGanzkoerperprimaermitKM-41484,71.28,1.251,True,portal venous or later
+AMOS,amos_0010,37.21,2.228,False,late arterial
+AMOS,amos_0034,46.07,2.659,False,late arterial
+AMOS,amos_0058,6.9,2.814,False,unenhanced
+AMOS,amos_0083,75.9,1.43,False,portal venous or later
+AMOS,amos_0107,54.78,12.729,False,late arterial
+AMOS,amos_0132,36.32,3.408,False,late arterial
+AMOS,amos_0157,47.6,1.908,False,late arterial
+AMOS,amos_0181,31.85,1.543,False,late arterial
+AMOS,amos_0205,63.91,5.046,False,portal venous or later
+AMOS,amos_0229,71.25,3.395,False,portal venous or later
+AMOS,amos_0253,12.36,8.124,False,early arterial
+AMOS,amos_0278,68.15,1.017,False,portal venous or later
+AMOS,amos_0303,0.16,0.179,False,unenhanced
+AMOS,amos_0327,13.54,8.652,False,early arterial
+AMOS,amos_0351,0.03,0.447,False,unenhanced
+AMOS,amos_0375,0.11,0.114,False,unenhanced
+AMOS,amos_0399,-0.92,1.432,False,unenhanced
+AMOS,amos_0423,80.0,2.632,False,portal venous or later
+AMOS,amos_0448,-0.74,0.78,False,unenhanced
+AMOS,amos_0473,42.56,3.47,False,late arterial
+AMOS,amos_0497,49.65,4.727,False,late arterial
+SAROS,case_021,74.34,1.542,False,portal venous or later
+SAROS,case_046,29.02,1.234,False,early arterial
+SAROS,case_071,74.75,3.461,False,portal venous or later
+SAROS,case_096,76.35,1.787,False,portal venous or later
+SAROS,case_122,69.8,3.423,False,portal venous or later
+SAROS,case_150,85.99,1.4,False,portal venous or later
+SAROS,case_181,74.8,1.952,False,portal venous or later
+SAROS,case_210,56.96,12.171,False,late arterial
+SAROS,case_235,59.01,4.856,False,late arterial
+SAROS,case_263,61.29,10.332,False,portal venous or later
+SAROS,case_290,46.23,2.093,False,late arterial
+SAROS,case_624,-0.23,0.23,True,unenhanced
+SAROS,case_671,0.01,0.353,True,unenhanced
+SAROS,case_720,1.21,1.513,True,unenhanced
+SAROS,case_794,69.57,2.96,True,portal venous or later
+SAROS,case_865,8.58,2.132,True,unenhanced
+autoPET,PETCT_048981112f_07-31-2005-NA-UnspecifiedCTABDOMEN-50330,68.7,0.856,True,portal venous or later
+autoPET,PETCT_0b98dbe00d_08-11-2002-NA-PET-CTGanzkoerperprimaermitKM-83616,74.85,2.136,True,portal venous or later
+autoPET,PETCT_141fffa2a9_03-01-2003-NA-PET-CTGanzkoerpernativ-74292,5.73,3.842,True,unenhanced
+autoPET,PETCT_193dea6ac7_04-10-2003-NA-PET-CTTeilkoerpernativ-95894,0.09,0.145,False,unenhanced
+autoPET,PETCT_1fc35d02da_08-09-2003-NA-PET-CTGanzkoerperprimaermitKM-36800,82.7,2.183,True,portal venous or later
+autoPET,PETCT_2716c9bfff_10-04-2003-NA-PET-CTGanzkoerperprimaermitKM-17239,76.63,3.814,True,portal venous or later
+autoPET,PETCT_2d9638360e_09-09-2005-NA-PET-CTGanzkoerperprimaermitKM-19870,79.37,2.147,True,portal venous or later
+autoPET,PETCT_335a00191d_02-16-2001-NA-PET-CTGanzkoerperprimaermitKM-25682,75.58,0.916,True,portal venous or later
+autoPET,PETCT_38a374d01a_05-24-2007-NA-PET-CTGanzkoerperprimaermitKM-60625,78.75,3.037,True,portal venous or later
+autoPET,PETCT_3f3df20439_05-09-2005-NA-PET-CTGanzkoerperprimaermitKM-26210,70.74,1.714,True,portal venous or later
+autoPET,PETCT_4404466919_09-10-2005-NA-PET-CTGanzkoerperprimaermitKM-28076,76.24,2.309,True,portal venous or later
+autoPET,PETCT_48cb8662f7_03-07-2003-NA-PET-CTGanzkoerperprimaermitKM-71496,73.87,0.59,True,portal venous or later
+autoPET,PETCT_5001354a69_11-28-2002-NA-PET-CTGanzkoerperprimaermitKM-67929,70.92,2.277,True,portal venous or later
+autoPET,PETCT_55e3e62722_03-03-2007-NA-PET-CTGanzkoerperprimaermitKM-09791,73.93,1.066,True,portal venous or later
+autoPET,PETCT_5cf118ac06_02-28-2004-NA-PET-CTGanzkoerperprimaermitKM-95778,71.77,1.868,True,portal venous or later
+autoPET,PETCT_61348439bf_07-24-2005-NA-PET-CTGanzkoerperprimaermitKM-57273,79.76,1.0,True,portal venous or later
+autoPET,PETCT_64c0cba177_08-07-2006-NA-PET-CTTeilkoerperprimaermitKM-88504,79.52,1.062,False,portal venous or later
+autoPET,PETCT_6d62e15c29_02-23-2007-NA-PET-CTGanzkoerperprimaermitKM-49711,60.69,3.478,True,portal venous or later
+autoPET,PETCT_741f6130ed_11-28-2004-NA-PET-CTTeilkoerperprimaermitKM-17962,81.83,4.787,False,portal venous or later
+autoPET,PETCT_7a3a27371a_04-13-2006-NA-PET-CTGanzkoerperprimaermitKM-47449,68.66,0.978,True,portal venous or later
+autoPET,PETCT_7fbb39290e_08-15-2002-NA-PET-CTGanzkoerperprimaermitKM-01459,76.08,1.42,True,portal venous or later
+autoPET,PETCT_86e54ea60a_03-18-2002-NA-PET-CTGanzkoerperprimaermitKM-34788,69.61,0.715,True,portal venous or later
+autoPET,PETCT_8eb3998417_07-03-2004-NA-PET-CTGanzkoerperprimaermitKM-37591,74.93,0.615,True,portal venous or later
+autoPET,PETCT_96e7a3ab28_06-14-2007-NA-PET-CTGanzkoerpernativ-34864,-0.58,0.336,True,unenhanced
+autoPET,PETCT_9a66a81ad1_10-31-2004-NA-PET-CTGanzkoerpernativ-04122,0.21,0.095,True,unenhanced
+autoPET,PETCT_9ffd8409b3_07-15-2005-NA-PET-CTGanzkoerperprimaermitKM-58670,77.54,1.561,True,portal venous or later
+autoPET,PETCT_a4cb97ffc7_07-11-2005-NA-PET-CTGanzkoerperprimaermitKM-47854,77.37,3.941,True,portal venous or later
+autoPET,PETCT_ac700ab4db_12-04-2004-NA-PET-CTGanzkoerperprimaermitKM-73358,70.99,1.124,True,portal venous or later
+autoPET,PETCT_b04be2846e_11-15-2004-NA-PET-CTGanzkoerperprimaermitKM-99019,76.91,1.201,True,portal venous or later
+autoPET,PETCT_b510436d83_11-10-2002-NA-PET-CTGanzkoerperprimaermitKM-03941,67.11,2.701,True,portal venous or later
+autoPET,PETCT_bb564e29d2_05-05-2006-NA-PET-CTGanzkoerperprimaermitKM-41169,73.66,0.871,True,portal venous or later
+autoPET,PETCT_c1c9e78e0e_05-14-2007-NA-PET-CTGanzkoerperprimaermitKM-27207,79.7,1.509,True,portal venous or later
+autoPET,PETCT_c852dfc0a5_07-26-2002-NA-PET-CTGanzkoerperprimaermitKM-15871,73.51,1.112,True,portal venous or later
+autoPET,PETCT_ccb9c375b2_10-01-2005-NA-PET-CTGanzkoerperprimaermitKM-48947,74.58,1.263,True,portal venous or later
+autoPET,PETCT_d32cf972af_03-13-2003-NA-PET-CTGanzkoerperprimaermitKM-81075,72.98,2.336,True,portal venous or later
+autoPET,PETCT_d63f6162a6_07-08-2005-NA-PET-CTGanzkoerperprimaermitKM-80353,67.47,1.908,True,portal venous or later
+autoPET,PETCT_dae86b88e2_06-21-2003-NA-PET-CTGanzkoerperprimaermitKM-48447,74.51,0.715,True,portal venous or later
+autoPET,PETCT_e0fdc6212a_05-29-2003-NA-PET-CTGanzkoerperprimaermitKM-28262,73.77,1.473,True,portal venous or later
+autoPET,PETCT_e69152b6b4_01-26-2004-NA-PET-CTGanzkoerperprimaermitKM-31607,76.58,1.519,True,portal venous or later
+autoPET,PETCT_ec6b934720_10-25-2002-NA-PET-CTGanzkoerperprimaermitKM-66107,71.36,1.267,True,portal venous or later
+autoPET,PETCT_f24f3ce1da_09-14-2001-NA-PET-CTGanzkoerperprimaermitKM-27130,75.5,1.105,True,portal venous or later
+autoPET,PETCT_f8aac0e202_07-30-2006-NA-PET-CTGanzkoerperprimaermitKM-85987,74.03,1.224,True,portal venous or later
+AMOS,amos_0011,78.97,1.581,False,portal venous or later
+AMOS,amos_0035,-0.52,0.666,False,unenhanced
+AMOS,amos_0059,60.53,2.846,False,portal venous or later
+AMOS,amos_0084,8.53,2.383,False,unenhanced
+AMOS,amos_0108,48.01,0.73,False,late arterial
+AMOS,amos_0133,-0.05,0.397,False,unenhanced
+AMOS,amos_0158,84.72,1.516,False,portal venous or later
+AMOS,amos_0182,33.61,2.183,False,late arterial
+AMOS,amos_0206,35.39,2.754,False,late arterial
+AMOS,amos_0230,-0.44,1.034,False,unenhanced
+AMOS,amos_0254,33.37,0.806,False,late arterial
+AMOS,amos_0279,-0.89,0.539,False,unenhanced
+AMOS,amos_0304,70.44,1.32,False,portal venous or later
+AMOS,amos_0328,71.42,2.647,False,portal venous or later
+AMOS,amos_0352,32.21,3.729,False,late arterial
+AMOS,amos_0376,9.06,2.623,False,unenhanced
+AMOS,amos_0400,0.32,0.619,False,unenhanced
+AMOS,amos_0424,73.34,0.686,False,portal venous or later
+AMOS,amos_0449,2.96,2.728,False,unenhanced
+AMOS,amos_0474,3.09,4.844,False,unenhanced
+AMOS,amos_0498,30.55,3.765,False,late arterial
+SAROS,case_022,71.49,5.789,False,portal venous or later
+SAROS,case_047,79.93,1.949,False,portal venous or later
+SAROS,case_072,68.56,1.681,False,portal venous or later
+SAROS,case_098,65.33,2.459,False,portal venous or later
+SAROS,case_124,69.57,1.021,False,portal venous or later
+SAROS,case_151,77.75,1.948,False,portal venous or later
+SAROS,case_182,74.5,1.063,False,portal venous or later
+SAROS,case_212,80.95,2.874,False,portal venous or later
+SAROS,case_236,78.16,0.455,False,portal venous or later
+SAROS,case_264,69.36,2.242,False,portal venous or later
+SAROS,case_291,69.41,1.122,False,portal venous or later
+SAROS,case_625,-0.02,0.347,True,unenhanced
+SAROS,case_674,-0.4,0.513,True,unenhanced
+SAROS,case_723,0.27,0.132,True,unenhanced
+SAROS,case_797,5.78,4.162,True,unenhanced
+SAROS,case_869,0.39,0.727,True,unenhanced
+autoPET,PETCT_04a4e1c874_11-18-2001-NA-PET-CTGanzkoerperprimaermitKM-96019,69.43,1.34,True,portal venous or later
+autoPET,PETCT_0beb67c923_07-25-1999-NA-PET-CTGanzkoerperprimaermitKM-37911,71.45,0.943,True,portal venous or later
+autoPET,PETCT_1472967bef_12-21-2002-NA-PET-CTGanzkoerperprimaermitKM-48645,77.68,2.192,True,portal venous or later
+autoPET,PETCT_1956667fce_02-10-2006-NA-PET-CTGanzkoerperprimaermitKM-90464,66.46,1.34,True,portal venous or later
+autoPET,PETCT_1fcfa34d10_09-19-2003-NA-PET-CTGanzkoerperprimaermitKM-71511,74.64,2.272,True,portal venous or later
+autoPET,PETCT_2716c9bfff_10-31-2002-NA-PET-CTGanzkoerperprimaermitKM-60667,69.34,1.468,True,portal venous or later
+autoPET,PETCT_2dac5ef654_11-04-2000-NA-PET-CTGanzkoerpernativu.mitKM-72375,75.41,0.637,True,portal venous or later
+autoPET,PETCT_345b11778a_10-14-2005-NA-PET-CTGanzkoerperprimaermitKM-16793,67.22,1.705,True,portal venous or later
+autoPET,PETCT_390129c0d2_04-27-2007-NA-PET-CTGanzkoerperprimaermitKM-28147,73.68,4.376,True,portal venous or later
+autoPET,PETCT_3f5a9f616f_06-03-2007-NA-PET-CTGanzkoerperprimaermitKM-90087,72.35,0.993,True,portal venous or later
+autoPET,PETCT_442a09f90e_03-16-2002-NA-PET-CTGanzkoerperprimaermitKM-24290,76.25,1.589,True,portal venous or later
+autoPET,PETCT_48d5467561_01-27-2006-NA-PET-CTGanzkoerperprimaermitKM-13285,74.6,1.617,True,portal venous or later
+autoPET,PETCT_5060603ba4_09-19-2003-NA-PET-CTGanzkoerpernativ-36416,-0.68,0.471,True,unenhanced
+autoPET,PETCT_562294be56_04-28-2003-NA-PET-CTGanzkoerperprimaermitKM-92374,81.26,2.534,True,portal venous or later
+autoPET,PETCT_5d10be5b89_05-30-2005-NA-PET-CTGanzkoerperprimaermitKM-53829,74.77,0.816,True,portal venous or later
+autoPET,PETCT_61663450f8_08-16-2003-NA-PET-CTGanzkoerperprimaermitKM-08282,70.88,1.013,True,portal venous or later
+autoPET,PETCT_65346b03b8_03-14-2004-NA-PET-CTGanzkoerperprimaermitKM-22236,69.26,3.961,True,portal venous or later
+autoPET,PETCT_6d62e15c29_08-24-2006-NA-PET-CTGanzkoerperprimaermitKM-72408,63.44,1.117,True,portal venous or later
+autoPET,PETCT_742a9413db_11-10-2001-NA-PET-CTGanzkoerperprimaermitKM-67094,72.48,2.188,True,portal venous or later
+autoPET,PETCT_7a77b26403_10-20-2000-NA-PET-CTGanzkoerperprimaermitKM-54468,75.04,2.162,True,portal venous or later
+autoPET,PETCT_802f19931c_06-30-2002-NA-PET-CTGanzkoerperprimaermitKM-43581,73.92,1.829,True,portal venous or later
+autoPET,PETCT_870181d7fd_10-31-2004-NA-PET-CTGanzkoerperprimaermitKM-80978,80.03,1.176,True,portal venous or later
+autoPET,PETCT_8ec13728df_10-14-1999-NA-PET-CTGanzkoerperprimaermitKM-64354,72.05,0.721,True,portal venous or later
+autoPET,PETCT_97320b0b58_04-17-2005-NA-PET-CTGanzkoerperprimaermitKM-10200,73.85,0.666,True,portal venous or later
+autoPET,PETCT_9a83943958_08-03-2003-NA-PET-CTGanzkoerperprimaermitKM-73758,69.35,3.052,True,portal venous or later
+autoPET,PETCT_a09210d96b_12-11-2005-NA-PET-CTGanzkoerperprimaermitKM-41079,75.42,0.736,True,portal venous or later
+autoPET,PETCT_a4ccc397a9_11-30-2002-NA-PET-CTGanzkoerperprimaermitKM-22361,71.25,1.468,True,portal venous or later
+autoPET,PETCT_ac75e49284_11-13-2004-NA-PET-CTGanzkoerperprimaermitKM-83508,73.35,1.095,True,portal venous or later
+autoPET,PETCT_b0e002e974_03-11-2007-NA-PET-CTGanzkoerperprimaermitKM-27242,75.0,1.916,True,portal venous or later
+autoPET,PETCT_b510436d83_11-14-2003-NA-PET-CTGanzkoerperprimaermitKM-35292,63.48,0.46,True,portal venous or later
+autoPET,PETCT_bbb2df1e31_01-29-2005-NA-PET-CTGanzkoerperprimaermitKM-90674,73.58,1.897,True,portal venous or later
+autoPET,PETCT_c227131152_10-26-2003-NA-PET-CTGanzkoerperprimaermitKM-44758,66.22,2.035,True,portal venous or later
+autoPET,PETCT_c898e2abcb_12-10-2004-NA-PET-CTGanzkoerperprimaermitKM-38964,74.65,2.786,True,portal venous or later
+autoPET,PETCT_ccd8f5ff71_10-29-2006-NA-PET-CTGanzkoerperprimaermitKM-53232,68.36,1.357,True,portal venous or later
+autoPET,PETCT_d393ab6c7b_09-22-2002-NA-PET-CTGanzkoerperprimaermitKM-58352,73.51,1.481,True,portal venous or later
+autoPET,PETCT_d64d6a87c8_12-18-2004-NA-PET-CTTeilkoerperprimaermitKM-81875,77.59,1.051,False,portal venous or later
+autoPET,PETCT_db3bac356a_08-21-2005-NA-PET-CTGanzkoerperprimaermitKM-65965,75.68,0.683,True,portal venous or later
+autoPET,PETCT_e1a4145b63_03-05-2006-NA-PET-CTGanzkoerperprimaermitKM-08969,65.81,0.583,True,portal venous or later
+autoPET,PETCT_e6a91fef70_03-02-2006-NA-PET-CTGanzkoerperprimaermitKM-65080,72.67,1.018,True,portal venous or later
+autoPET,PETCT_eca59074b9_07-20-2002-NA-PET-CTGanzkoerperprimaermitKM-73521,74.24,0.836,True,portal venous or later
+autoPET,PETCT_f2f28337ba_05-03-2001-NA-PET-CTGanzkoerperprimaermitKM-27577,63.31,5.414,True,portal venous or later
+autoPET,PETCT_f8de0cde56_12-05-2005-NA-PET-CTGanzkoerperprimaermitKM-01576,77.65,2.132,True,portal venous or later
+AMOS,amos_0012,44.48,2.991,False,late arterial
+AMOS,amos_0036,32.91,1.925,False,late arterial
+AMOS,amos_0060,1.89,2.887,False,unenhanced
+AMOS,amos_0085,51.44,5.171,False,late arterial
+AMOS,amos_0110,72.3,0.992,False,portal venous or later
+AMOS,amos_0134,45.65,1.876,False,late arterial
+AMOS,amos_0159,76.91,1.467,False,portal venous or later
+AMOS,amos_0183,-0.37,0.323,False,unenhanced
+AMOS,amos_0207,0.07,0.684,False,unenhanced
+AMOS,amos_0231,0.78,0.432,False,unenhanced
+AMOS,amos_0255,34.58,3.077,False,late arterial
+AMOS,amos_0280,7.98,3.131,False,unenhanced
+AMOS,amos_0305,-0.24,0.216,False,unenhanced
+AMOS,amos_0329,38.7,3.087,False,late arterial
+AMOS,amos_0353,74.29,3.814,False,portal venous or later
+AMOS,amos_0377,0.1,0.223,False,unenhanced
+AMOS,amos_0401,-0.06,0.453,False,unenhanced
+AMOS,amos_0425,74.35,1.035,False,portal venous or later
+AMOS,amos_0450,-0.39,0.299,False,unenhanced
+AMOS,amos_0475,0.11,0.358,False,unenhanced
+AMOS,amos_0499,74.44,1.914,False,portal venous or later
+SAROS,case_023,62.54,2.852,False,portal venous or later
+SAROS,case_048,72.15,4.008,False,portal venous or later
+SAROS,case_073,69.68,1.012,False,portal venous or later
+SAROS,case_099,81.73,1.944,False,portal venous or later
+SAROS,case_125,68.96,1.506,False,portal venous or later
+SAROS,case_152,78.95,3.583,False,portal venous or later
+SAROS,case_183,53.7,3.847,False,late arterial
+SAROS,case_213,78.31,0.818,False,portal venous or later
+SAROS,case_237,45.87,27.465,False,late arterial
+SAROS,case_265,80.16,2.009,False,portal venous or later
+SAROS,case_292,69.08,0.345,False,portal venous or later
+SAROS,case_626,8.01,6.277,True,unenhanced
+SAROS,case_675,-0.01,0.159,True,unenhanced
+SAROS,case_724,0.82,0.919,True,unenhanced
+SAROS,case_798,-0.65,0.796,True,unenhanced
+SAROS,case_874,8.7,9.361,True,unenhanced
+autoPET,PETCT_04ab5c61c9_11-22-2002-NA-PET-CTGanzkoerperprimaermitKM-42241,64.37,1.601,True,portal venous or later
+autoPET,PETCT_0c13e4df10_10-11-2003-NA-PET-CTGanzkoerperprimaermitKM-89759,78.1,2.042,True,portal venous or later
+autoPET,PETCT_147a9fcff3_08-16-2001-NA-PET-CTGanzkoerperprimaermitKM-80653,71.69,0.93,True,portal venous or later
+autoPET,PETCT_1956667fce_07-28-2005-NA-PET-CTGanzkoerperprimaermitKM-69901,68.36,5.208,True,portal venous or later
+autoPET,PETCT_1fe6e48293_06-26-2003-NA-PET-CTGanzkoerperprimaermitKM-45853,78.69,1.144,True,portal venous or later
+autoPET,PETCT_2716c9bfff_11-20-2004-NA-PET-CTGanzkoerperprimaermitKM-02459,71.74,4.027,True,portal venous or later
+autoPET,PETCT_2dc17aaeaf_07-01-2005-NA-PET-CTGanzkoerperprimaermitKM-40778,75.8,1.287,True,portal venous or later
+autoPET,PETCT_3481507253_06-17-2007-NA-PET-CTGanzkoerperprimaermitKM-41462,73.77,2.365,True,portal venous or later
+autoPET,PETCT_39159c05c2_02-23-2001-NA-PET-CTGanzkoerperprimaermitKM-64318,84.63,3.614,True,portal venous or later
+autoPET,PETCT_3fd361ec14_10-24-2004-NA-PET-CTGanzkoerperprimaermitKM-79985,70.83,2.655,True,portal venous or later
+autoPET,PETCT_4481687483_10-17-2003-NA-PET-CTGanzkoerperprimaermitKM-68961,74.04,3.342,True,portal venous or later
+autoPET,PETCT_48d5467561_10-28-2005-NA-PET-CTGanzkoerperprimaermitKM-70383,75.93,0.923,True,portal venous or later
+autoPET,PETCT_5109748328_08-03-2002-NA-PET-CTGanzkoerperprimaermitKM-85229,81.78,2.404,True,portal venous or later
+autoPET,PETCT_562294be56_10-21-2002-NA-PET-CTGanzkoerperprimaermitKM-66544,79.73,1.333,True,portal venous or later
+autoPET,PETCT_5d553bf6b4_09-16-2001-NA-PET-CTGanzkoerperprimaermitKM-78907,68.38,0.871,True,portal venous or later
+autoPET,PETCT_6170317f2e_02-18-2000-NA-PET-CTGanzkoerperprimaermitKM-94274,70.87,1.263,True,portal venous or later
+autoPET,PETCT_6543c58e13_02-25-2001-NA-PET-CTGanzkoerperprimaermitKM-72383,75.72,1.48,True,portal venous or later
+autoPET,PETCT_6d6a193655_11-17-2002-NA-PET-CTGanzkoerperprimaermitKM-45963,77.2,0.507,True,portal venous or later
+autoPET,PETCT_74bbceaeeb_06-03-2005-NA-PET-CTGanzkoerperprimaermitKM-94697,74.24,1.711,True,portal venous or later
+autoPET,PETCT_7a8a062ed5_03-12-2005-NA-PET-CTGanzkoerperprimaermitKM-27527,75.31,2.594,True,portal venous or later
+autoPET,PETCT_80b8393c44_07-22-2002-NA-PET-CTTeilkoerperprimaermitKM-92543,65.64,1.93,False,portal venous or later
+autoPET,PETCT_87afc291ec_01-26-2006-NA-PET-CTGanzkoerperprimaermitKM-76998,71.24,0.583,True,portal venous or later
+autoPET,PETCT_8f2878df50_02-21-2003-NA-PET-CTGanzkoerperprimaermitKM-89268,80.09,1.443,True,portal venous or later
+autoPET,PETCT_97320b0b58_07-28-2005-NA-PET-CTGanzkoerperprimaermitKM-33245,69.04,1.787,True,portal venous or later
+autoPET,PETCT_9aa97cf103_07-18-2004-NA-PET-CTGanzkoerperprimaermitKM-81345,71.7,0.899,True,portal venous or later
+autoPET,PETCT_a0c4dc1ef1_01-19-2003-NA-PET-CTGanzkoerperprimaermitKM-11708,71.93,1.047,True,portal venous or later
+autoPET,PETCT_a4cd2b10de_10-15-2005-NA-PET-CTGanzkoerperprimaermitKM-78514,61.85,2.799,True,portal venous or later
+autoPET,PETCT_ad7c6a4a58_03-28-2003-NA-UnspecifiedCTABDOMEN-00777,70.85,2.565,True,portal venous or later
+autoPET,PETCT_b0e002e974_04-02-2005-NA-PET-CTGanzkoerperprimaermitKM-74530,74.15,1.1,True,portal venous or later
+autoPET,PETCT_b52920038c_06-07-2003-NA-PET-CTGanzkoerperprimaermitKM-50621,77.01,1.034,True,portal venous or later
+autoPET,PETCT_bbb83facb4_08-23-2001-NA-PET-CTGanzkoerperprimaermitKM-09278,74.89,1.062,True,portal venous or later
+autoPET,PETCT_c252d734a0_08-09-2003-NA-PET-CTGanzkoerpernativ-85011,-0.33,0.386,True,unenhanced
+autoPET,PETCT_c9f1b9980f_09-15-2003-NA-PET-CTGanzkoerperprimaermitKM-57516,70.04,1.446,True,portal venous or later
+autoPET,PETCT_cd2ef932b5_04-27-2003-NA-PET-CTGanzkoerperprimaermitKM-12737,75.7,1.902,True,portal venous or later
+autoPET,PETCT_d3d3b7d4ff_08-31-2006-NA-PET-CTGanzkoerperprimaermitKM-95335,67.75,3.738,True,portal venous or later
+autoPET,PETCT_d65cf203be_04-28-2007-NA-PET-CTGanzkoerperprimaermitKM-61450,80.36,1.357,True,portal venous or later
+autoPET,PETCT_db3daf78d2_10-30-2000-NA-PET-CTGanzkoerperprimaermitKM-67998,73.36,1.889,True,portal venous or later
+autoPET,PETCT_e1a5b05186_02-27-2005-NA-PET-CTGanzkoerperprimaermitKM-36173,71.78,1.332,True,portal venous or later
+autoPET,PETCT_e6b8b963b2_12-22-2006-NA-PET-CTGanzkoerperprimaermitKM-63791,72.45,0.988,True,portal venous or later
+autoPET,PETCT_ed7abf4433_12-06-2002-NA-PET-CTGanzkoerperprimaermitKM-58502,71.43,1.502,True,portal venous or later
+autoPET,PETCT_f37014ec85_01-14-2007-NA-PET-CTGanzkoerperprimaermitKM-74079,81.96,2.344,True,portal venous or later
+autoPET,PETCT_f9c4d4f9ab_03-22-2007-NA-PET-CTGanzkoerpernativ-27135,0.21,0.125,True,unenhanced
+AMOS,amos_0013,50.57,3.136,False,late arterial
+AMOS,amos_0037,-0.03,0.295,False,unenhanced
+AMOS,amos_0061,48.5,3.797,False,late arterial
+AMOS,amos_0086,57.97,5.485,False,late arterial
+AMOS,amos_0111,74.85,1.213,False,portal venous or later
+AMOS,amos_0135,83.44,3.391,False,portal venous or later
+AMOS,amos_0160,8.1,5.336,False,unenhanced
+AMOS,amos_0184,54.25,1.915,False,late arterial
+AMOS,amos_0208,-0.31,0.29,False,unenhanced
+AMOS,amos_0232,70.3,0.83,False,portal venous or later
+AMOS,amos_0256,2.75,2.498,False,unenhanced
+AMOS,amos_0281,0.06,0.411,False,unenhanced
+AMOS,amos_0306,32.09,1.362,False,late arterial
+AMOS,amos_0330,74.42,2.355,False,portal venous or later
+AMOS,amos_0354,-0.44,0.491,False,unenhanced
+AMOS,amos_0378,-0.34,0.532,False,unenhanced
+AMOS,amos_0402,0.24,0.111,False,unenhanced
+AMOS,amos_0426,78.34,1.666,False,portal venous or later
+AMOS,amos_0451,7.52,3.534,False,unenhanced
+AMOS,amos_0476,8.03,6.317,False,unenhanced
+AMOS,amos_0500,68.3,1.879,False,portal venous or later
+SAROS,case_024,81.92,3.485,False,portal venous or later
+SAROS,case_049,31.97,1.109,False,late arterial
+SAROS,case_074,51.12,21.743,False,late arterial
+SAROS,case_100,78.08,3.017,False,portal venous or later
+SAROS,case_126,75.37,1.486,False,portal venous or later
+SAROS,case_154,74.9,0.983,False,portal venous or later
+SAROS,case_184,38.03,3.179,False,late arterial
+SAROS,case_214,77.16,1.862,False,portal venous or later
+SAROS,case_238,80.12,3.08,False,portal venous or later
+SAROS,case_266,69.69,1.754,False,portal venous or later
+SAROS,case_293,74.01,4.454,False,portal venous or later
+SAROS,case_633,-0.69,0.459,True,unenhanced
+SAROS,case_678,-1.34,0.737,True,unenhanced
+SAROS,case_726,-0.06,0.156,True,unenhanced
+SAROS,case_803,-0.18,0.199,False,unenhanced
+SAROS,case_876,8.83,8.618,True,unenhanced
+autoPET,PETCT_05808cf24e_03-18-2006-NA-PET-CTGanzkoerperprimaermitKM-91344,71.63,1.84,True,portal venous or later
+autoPET,PETCT_0cda25453b_10-12-2003-NA-PET-CTGanzkoerperprimaermitKM-47333,70.42,1.295,True,portal venous or later
+autoPET,PETCT_14929994cf_04-30-2005-NA-PET-CTGanzkoerperprimaermitKM-47251,74.28,2.237,True,portal venous or later
+autoPET,PETCT_19838cb8e5_07-29-2002-NA-PET-CTGanzkoerperprimaermitKM-25383,84.33,2.571,True,portal venous or later
+autoPET,PETCT_20995a0fe1_12-02-2005-NA-PET-CTGanzkoerpernativ-92555,0.2,0.169,True,unenhanced
+autoPET,PETCT_2745fb1adb_12-21-2002-NA-PET-CTGanzkoerperprimaermitKM-90513,67.47,0.625,True,portal venous or later
+autoPET,PETCT_2e44706eaf_05-06-2005-NA-PET-CTGanzkoerperprimaermitKM-03974,71.11,1.419,True,portal venous or later
+autoPET,PETCT_34aa521b46_03-30-2007-NA-PET-CTGanzkoerperprimaermitKM-44072,80.02,1.865,True,portal venous or later
+autoPET,PETCT_39eca178a1_06-08-2003-NA-PET-CTGanzkoerperprimaermitKM-91097,69.27,1.282,True,portal venous or later
+autoPET,PETCT_4011ffe8ae_02-07-2005-NA-PET-CTGanzkoerperprimaermitKM-03025,74.62,2.862,True,portal venous or later
+autoPET,PETCT_448225c237_01-16-2006-NA-PET-CTGanzkoerperprimaermitKM-96439,68.19,0.532,True,portal venous or later
+autoPET,PETCT_49479d6e64_06-07-2002-NA-PET-CTGanzkoerperprimaermitKM-40984,74.81,1.27,True,portal venous or later
+autoPET,PETCT_510fb36781_02-06-2003-NA-PET-CTGanzkoerperprimaermitKM-07563,74.65,1.739,True,portal venous or later
+autoPET,PETCT_562294be56_11-15-2003-NA-PET-CTGanzkoerperprimaermitKM-29285,78.66,2.464,True,portal venous or later
+autoPET,PETCT_5d6bf1e75f_12-10-2000-NA-PET-CTGanzkoerperprimaermitKM-70028,76.01,2.355,True,portal venous or later
+autoPET,PETCT_61d5bc58fc_06-15-2007-NA-PET-CTGanzkoerperprimaermitKM-90966,73.9,1.097,True,portal venous or later
+autoPET,PETCT_65a1330e90_06-16-2001-NA-PET-CTGanzkoerperprimaermitKM-34748,71.04,0.703,True,portal venous or later
+autoPET,PETCT_6dd36a2c19_11-28-2003-NA-PET-CTGanzkoerpernativ-34848,0.05,0.194,True,unenhanced
+autoPET,PETCT_75046e0c12_10-29-2004-NA-PET-CTGanzkoerperprimaermitKM-48249,76.3,2.02,True,portal venous or later
+autoPET,PETCT_7abe274c10_09-21-2006-NA-PET-CTGanzkoerperprimaermitKM-21377,73.7,0.692,True,portal venous or later
+autoPET,PETCT_80ccbdadf9_05-06-2002-NA-PET-CTGanzkoerperprimaermitKM-73465,74.98,5.131,True,portal venous or later
+autoPET,PETCT_87afc291ec_07-20-2003-NA-PET-CTGanzkoerpernativ-60370,0.13,0.143,True,unenhanced
+autoPET,PETCT_8f2878df50_08-22-2002-NA-PET-CTGanzkoerperprimaermitKM-45456,60.7,1.608,True,portal venous or later
+autoPET,PETCT_9775598501_05-04-2001-NA-PET-CTGanzkoerperprimaermitKM-41170,72.84,1.521,True,portal venous or later
+autoPET,PETCT_9abb9583ec_05-30-2002-NA-PET-CTGanzkoerperprimaermitKM-94034,65.53,1.314,True,portal venous or later
+autoPET,PETCT_a19c2a0c65_03-05-2006-NA-PET-CTGanzkoerperprimaermitKM-55038,69.23,0.64,True,portal venous or later
+autoPET,PETCT_a4cd2b10de_10-15-2006-NA-PET-CTGanzkoerperprimaermitKM-15665,49.86,2.433,True,late arterial
+autoPET,PETCT_ad7cd4a9d2_10-02-2003-NA-UnspecifiedCTABDOMEN-67897,80.84,2.558,True,portal venous or later
+autoPET,PETCT_b0e002e974_09-23-2005-NA-PET-CTGanzkoerperprimaermitKM-06465,73.79,1.974,True,portal venous or later
+autoPET,PETCT_b53ba7c6bf_11-21-2003-NA-PET-CTGanzkoerperprimaermitKM-57637,76.26,1.086,True,portal venous or later
+autoPET,PETCT_bc80d06f97_02-18-2002-NA-PET-CTGanzkoerperprimaermitKM-82151,68.45,0.527,True,portal venous or later
+autoPET,PETCT_c29aba73da_08-23-2002-NA-PET-CTGanzkoerperprimaermitKM-89538,69.45,0.724,True,portal venous or later
+autoPET,PETCT_ca16242e89_09-13-2002-NA-PET-CTGanzkoerperprimaermitKM-92869,73.34,1.308,True,portal venous or later
+autoPET,PETCT_cd50f3fec4_12-01-2002-NA-PET-CTGanzkoerperprimaermitKM-23292,74.97,3.861,True,portal venous or later
+autoPET,PETCT_d3d61785e6_10-19-2001-NA-PET-CTGanzkoerperprimaermitKM-35929,81.62,1.206,True,portal venous or later
+autoPET,PETCT_d674a028b1_12-03-2001-NA-PET-CTGanzkoerperprimaermitKM-18993,75.7,2.493,True,portal venous or later
+autoPET,PETCT_dc15c1d9bb_06-03-2005-NA-PET-CTGanzkoerperprimaermitKM-22192,72.94,2.248,True,portal venous or later
+autoPET,PETCT_e207c7a1a4_12-23-2005-NA-PET-CTTeilkoerperprimaermitKM-37422,79.7,0.722,False,portal venous or later
+autoPET,PETCT_e6f6c84ec5_11-05-2005-NA-PET-CTGanzkoerperprimaermitKM-82117,70.68,0.692,True,portal venous or later
+autoPET,PETCT_ed9dca00d2_09-25-2004-NA-PET-CTGanzkoerperprimaermitKM-44626,70.74,1.106,True,portal venous or later
+autoPET,PETCT_f4668d2bdc_09-04-2000-NA-PET-CTGanzkoerperprimaermitKM-84583,75.19,3.377,True,portal venous or later
+autoPET,PETCT_f9e0c504af_06-29-2003-NA-PET-CTGanzkoerperprimaermitKM-14170,70.31,1.629,True,portal venous or later
+AMOS,amos_0014,0.01,1.263,False,unenhanced
+AMOS,amos_0038,73.42,1.255,False,portal venous or later
+AMOS,amos_0062,78.37,1.663,False,portal venous or later
+AMOS,amos_0087,9.57,2.69,False,unenhanced
+AMOS,amos_0112,0.08,0.487,False,unenhanced
+AMOS,amos_0136,68.67,0.722,False,portal venous or later
+AMOS,amos_0161,60.26,1.558,False,portal venous or later
+AMOS,amos_0185,77.37,6.501,False,portal venous or later
+AMOS,amos_0209,6.53,3.105,False,unenhanced
+AMOS,amos_0233,42.72,4.791,False,late arterial
+AMOS,amos_0257,-0.52,0.35,False,unenhanced
+AMOS,amos_0282,6.7,6.99,False,unenhanced
+AMOS,amos_0307,66.16,0.689,False,portal venous or later
+AMOS,amos_0331,78.7,2.387,False,portal venous or later
+AMOS,amos_0355,41.4,3.835,False,late arterial
+AMOS,amos_0379,0.36,0.386,False,unenhanced
+AMOS,amos_0403,0.16,0.091,False,unenhanced
+AMOS,amos_0427,13.43,8.787,False,early arterial
+AMOS,amos_0453,71.12,0.795,False,portal venous or later
+AMOS,amos_0477,3.97,6.068,False,unenhanced
+SAROS,case_000,79.58,1.214,False,portal venous or later
+SAROS,case_025,78.18,1.696,False,portal venous or later
+SAROS,case_051,77.72,0.595,False,portal venous or later
+SAROS,case_075,76.48,0.898,False,portal venous or later
+SAROS,case_101,67.46,2.113,False,portal venous or later
+SAROS,case_127,53.06,17.035,False,late arterial
+SAROS,case_155,64.72,4.507,False,portal venous or later
+SAROS,case_187,50.53,14.166,False,late arterial
+SAROS,case_215,80.97,3.081,False,portal venous or later
+SAROS,case_239,52.59,21.658,False,late arterial
+SAROS,case_267,76.13,1.022,False,portal venous or later
+SAROS,case_294,65.04,10.044,False,portal venous or later
+SAROS,case_635,-0.4,0.405,True,unenhanced
+SAROS,case_681,-0.3,0.396,True,unenhanced
+SAROS,case_727,0.0,0.335,True,unenhanced
+SAROS,case_807,0.07,0.183,True,unenhanced
+SAROS,case_879,-0.79,0.741,True,unenhanced
+autoPET,PETCT_05808cf24e_07-29-1999-NA-PET-CTGanzkoerpernativ-42289,0.08,0.054,True,unenhanced
+autoPET,PETCT_0dbf2c2731_10-27-2005-NA-PET-CTGanzkoerperprimaermitKM-07954,71.93,0.876,True,portal venous or later
+autoPET,PETCT_14c4d2c208_09-22-2002-NA-PET-CTGanzkoerperprimaermitKM-60478,73.23,1.279,True,portal venous or later
+autoPET,PETCT_19b68a666b_04-14-2005-NA-PET-CTGanzkoerperprimaermitKM-01313,76.92,2.075,True,portal venous or later
+autoPET,PETCT_20a607649d_01-27-2007-NA-PET-CTGanzkoerperprimaermitKM-84908,66.16,0.399,True,portal venous or later
+autoPET,PETCT_274688d0a8_03-24-2007-NA-PET-CTGanzkoerperprimaermitKM-59557,69.31,1.916,True,portal venous or later
+autoPET,PETCT_2e97a9e5c2_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-00442,75.43,2.258,True,portal venous or later
+autoPET,PETCT_34d3efa936_10-22-2004-NA-PET-CTGanzkoerperprimaermitKM-73875,71.01,2.029,True,portal venous or later
+autoPET,PETCT_3a40a26443_10-02-2005-NA-PET-CTGanzkoerperprimaermitKM-43565,72.91,1.191,True,portal venous or later
+autoPET,PETCT_402c061122_02-22-2003-NA-PET-CTGanzkoerpernativ-88656,0.27,0.127,True,unenhanced
+autoPET,PETCT_44b08f570e_02-10-2001-NA-PET-CTGanzkoerperprimaermitKM-98707,71.31,1.422,True,portal venous or later
+autoPET,PETCT_49f3d297b0_07-24-2003-NA-PET-CTGanzkoerperprimaermitKM-42325,74.39,1.417,True,portal venous or later
+autoPET,PETCT_515c40c4a6_07-24-2006-NA-PET-CTGanzkoerperprimaermitKM-06231,68.06,0.879,True,portal venous or later
+autoPET,PETCT_572fca6b44_05-23-2005-NA-PET-CTGanzkoerperprimaermitKM-19541,82.81,3.173,True,portal venous or later
+autoPET,PETCT_5d994c3f44_03-05-2006-NA-PET-CTGanzkoerperprimaermitKM-80237,73.13,1.023,True,portal venous or later
+autoPET,PETCT_61d5bc58fc_06-18-2005-NA-PET-CTGanzkoerperprimaermitKM-13784,77.44,2.704,True,portal venous or later
+autoPET,PETCT_65bd1a4c38_09-30-2005-NA-PET-CTGanzkoerperprimaermitKM-59426,72.8,1.012,True,portal venous or later
+autoPET,PETCT_6e1dba94e8_11-15-2002-NA-PET-CTGanzkoerperprimaermitKM-36676,73.19,0.954,True,portal venous or later
+autoPET,PETCT_75210090cd_07-02-2005-NA-PET-CTGanzkoerperprimaermitKM-41469,73.7,2.394,True,portal venous or later
+autoPET,PETCT_7b42056ee3_10-13-2002-NA-PET-CTGanzkoerperprimaermitKM-73138,76.83,1.135,True,portal venous or later
+autoPET,PETCT_80d7e682f7_02-11-2005-NA-PET-CTGanzkoerperprimaermitKM-04329,74.33,0.719,True,portal venous or later
+autoPET,PETCT_8838c53a63_05-22-2005-NA-PET-CTGanzkoerperprimaermitKM-35455,73.62,1.648,True,portal venous or later
+autoPET,PETCT_8fea5f0537_09-26-2005-NA-PET-CTTeilkoerperprimaermitKM-33574,72.06,1.013,False,portal venous or later
+autoPET,PETCT_978c395243_01-13-2005-NA-PET-CTGanzkoerperprimaermitKM-90116,74.16,0.888,True,portal venous or later
+autoPET,PETCT_9ad7dffae6_05-22-2003-NA-PET-CTGanzkoerperprimaermitKM-96349,78.28,3.162,True,portal venous or later
+autoPET,PETCT_a19ef8e0d2_12-26-1999-NA-PET-CTGanzkoerperprimaermitKM-80792,72.21,3.531,True,portal venous or later
+autoPET,PETCT_a4cd2b10de_12-29-2001-NA-PET-CTGanzkoerperprimaermitKM-14955,57.09,2.043,True,late arterial
+autoPET,PETCT_ad99263bec_01-29-2006-NA-PET-CTGanzkoerperprimaermitKM-06189,61.65,3.613,True,portal venous or later
+autoPET,PETCT_b1219c408b_10-04-2002-NA-PET-CTGanzkoerperprimaermitKM-34572,74.04,3.057,True,portal venous or later
+autoPET,PETCT_b57e1c1f5f_06-25-2006-NA-PET-CTGanzkoerperprimaermitKM-85239,65.3,2.202,True,portal venous or later
+autoPET,PETCT_bca97006e4_05-06-2001-NA-PET-CTGanzkoerperprimaermitKM-16083,70.35,3.082,True,portal venous or later
+autoPET,PETCT_c2a51a65c6_09-15-2002-NA-PET-CTGanzkoerperprimaermitKM-57232,76.07,1.128,True,portal venous or later
+autoPET,PETCT_ca16242e89_09-18-2003-NA-PET-CTGanzkoerperprimaermitKM-61834,71.94,1.426,True,portal venous or later
+autoPET,PETCT_cd9bdca46b_10-05-2006-NA-PET-CTGanzkoerperprimaermitKM-37268,75.7,2.397,True,portal venous or later
+autoPET,PETCT_d3dac0d1cd_08-09-2003-NA-PET-CTGanzkoerperprimaermitKM-88904,70.05,0.621,True,portal venous or later
+autoPET,PETCT_d69c3fceba_04-05-2003-NA-PET-CTGanzkoerperprimaermitKM-13415,71.51,1.478,True,portal venous or later
+autoPET,PETCT_dc3437c9b9_11-21-2002-NA-PET-CTGanzkoerperprimaermitKM-60759,83.4,5.141,True,portal venous or later
+autoPET,PETCT_e2309b8f92_06-03-2007-NA-PET-CTGanzkoerperprimaermitKM-14588,69.5,0.828,True,portal venous or later
+autoPET,PETCT_e77124b7f4_09-29-2005-NA-PET-CTGanzkoerperprimaermitKM-55351,71.19,0.977,True,portal venous or later
+autoPET,PETCT_ed9fa4eff1_05-11-2001-NA-PET-CTGanzkoerperprimaermitKM-00631,72.17,0.545,True,portal venous or later
+autoPET,PETCT_f47e31ceb5_07-26-2003-NA-PET-CTGanzkoerperprimaermitKM-36586,70.31,2.399,True,portal venous or later
+autoPET,PETCT_fa45f610c4_10-07-2004-NA-PET-CTGanzkoerperprimaermitKM-25192,73.32,3.51,True,portal venous or later
+AMOS,amos_0015,0.01,0.155,False,unenhanced
+AMOS,amos_0039,-0.08,0.479,False,unenhanced
+AMOS,amos_0063,67.93,4.125,False,portal venous or later
+AMOS,amos_0088,77.56,3.389,False,portal venous or later
+AMOS,amos_0113,0.24,2.374,False,unenhanced
+AMOS,amos_0137,35.9,1.547,False,late arterial
+AMOS,amos_0162,2.18,3.077,False,unenhanced
+AMOS,amos_0186,0.19,0.377,False,unenhanced
+AMOS,amos_0210,74.03,5.663,False,portal venous or later
+AMOS,amos_0234,6.77,5.999,False,unenhanced
+AMOS,amos_0258,72.13,1.883,False,portal venous or later
+AMOS,amos_0283,70.49,1.012,False,portal venous or later
+AMOS,amos_0308,73.59,0.852,False,portal venous or later
+AMOS,amos_0332,-0.29,0.393,False,unenhanced
+AMOS,amos_0356,1.36,1.068,False,unenhanced
+AMOS,amos_0380,0.35,0.257,False,unenhanced
+AMOS,amos_0404,0.21,0.414,False,unenhanced
+AMOS,amos_0428,79.06,2.164,False,portal venous or later
+AMOS,amos_0454,4.1,7.109,False,unenhanced
+AMOS,amos_0478,76.8,1.494,False,portal venous or later
+SAROS,case_002,77.42,2.093,False,portal venous or later
+SAROS,case_026,80.82,7.056,False,portal venous or later
+SAROS,case_052,74.14,1.696,False,portal venous or later
+SAROS,case_077,75.4,2.99,False,portal venous or later
+SAROS,case_102,74.79,0.973,False,portal venous or later
+SAROS,case_128,72.43,0.994,False,portal venous or later
+SAROS,case_156,65.51,5.217,False,portal venous or later
+SAROS,case_188,69.46,0.926,False,portal venous or later
+SAROS,case_216,81.24,1.184,False,portal venous or later
+SAROS,case_240,70.42,7.433,False,portal venous or later
+SAROS,case_268,79.84,3.512,False,portal venous or later
+SAROS,case_295,37.06,2.505,False,late arterial
+SAROS,case_636,1.41,0.832,True,unenhanced
+SAROS,case_685,-0.62,0.484,True,unenhanced
+SAROS,case_728,0.23,0.187,True,unenhanced
+SAROS,case_808,0.01,0.339,True,unenhanced
+SAROS,case_880,-0.01,0.328,True,unenhanced
+autoPET,PETCT_05bed31780_11-24-2003-NA-PET-CTGanzkoerperprimaermitKM-09401,68.92,1.28,True,portal venous or later
+autoPET,PETCT_0e2034240b_01-31-2003-NA-PET-CTGanzkoerperprimaermitKM-08517,72.22,0.755,True,portal venous or later
+autoPET,PETCT_14f931f634_06-09-2005-NA-PET-CTGanzkoerperprimaermitKM-87681,71.18,1.569,True,portal venous or later
+autoPET,PETCT_1a1712f7d0_02-14-2005-NA-PET-CTGanzkoerperprimaermitKM-78148,64.95,1.593,True,portal venous or later
+autoPET,PETCT_20f4a3aa02_03-17-2005-NA-PET-CTGanzkoerperprimaermitKM-72010,65.66,0.496,True,portal venous or later
+autoPET,PETCT_275fb00a66_05-04-2001-NA-UnspecifiedCTABDOMEN-27095,74.02,0.608,True,portal venous or later
+autoPET,PETCT_2f2ee78c89_05-01-2003-NA-PET-CTGanzkoerperprimaermitKM-09129,73.94,1.469,True,portal venous or later
+autoPET,PETCT_350e91119a_10-23-2005-NA-PET-CTGanzkoerperprimaermitKM-47863,71.72,1.067,True,portal venous or later
+autoPET,PETCT_3a4be713a1_11-14-2002-NA-PET-CTGanzkoerperprimaermitKM-08041,76.61,1.43,True,portal venous or later
+autoPET,PETCT_402c061122_08-25-2003-NA-PET-CTGanzkoerpernativ-22953,0.07,0.302,True,unenhanced
+autoPET,PETCT_44b95650c3_10-02-2003-NA-PET-CTGanzkoerperprimaermitKM-37785,72.33,7.891,True,portal venous or later
+autoPET,PETCT_4a0d2e5166_11-24-2006-NA-PET-CTTeilkoerperprimaermitKM-72298,71.27,1.605,False,portal venous or later
+autoPET,PETCT_5255c79083_10-20-2001-NA-PET-CTGanzkoerperprimaermitKM-36339,71.91,1.062,True,portal venous or later
+autoPET,PETCT_57c05962c1_09-30-2005-NA-PET-CTGanzkoerperprimaermitKM-07341,72.19,1.933,True,portal venous or later
+autoPET,PETCT_5de3ac617a_11-13-2005-NA-PET-CTGanzkoerperprimaermitKM-12499,77.72,1.705,True,portal venous or later
+autoPET,PETCT_61d5bc58fc_06-23-2006-NA-PET-CTGanzkoerperprimaermitKM-82410,73.91,1.878,True,portal venous or later
+autoPET,PETCT_6604b228c6_10-23-2004-NA-PET-CTGanzkoerperprimaermitKM-29934,78.65,1.595,True,portal venous or later
+autoPET,PETCT_6e7c7f8087_03-23-2003-NA-PET-CTGanzkoerperprimaermitKM-20555,70.68,1.053,True,portal venous or later
+autoPET,PETCT_75d1080946_07-28-2003-NA-PET-CTGanzkoerperprimaermitKM-72389,77.08,0.855,True,portal venous or later
+autoPET,PETCT_7b477e7e0d_06-19-2003-NA-PET-CTGanzkoerperprimaermitKM-32373,70.34,0.517,True,portal venous or later
+autoPET,PETCT_80f21e1ed0_11-12-2006-NA-PET-CTGanzkoerperprimaermitKM-60752,68.6,1.425,True,portal venous or later
+autoPET,PETCT_88bcc970b3_02-28-2002-NA-PET-CTGanzkoerperprimaermitKM-41395,82.88,2.023,True,portal venous or later
+autoPET,PETCT_901573a747_05-13-2005-NA-PET-CTGanzkoerperprimaermitKM-32417,77.15,1.572,True,portal venous or later
+autoPET,PETCT_979f9c3dba_06-22-2006-NA-PET-CTGanzkoerperprimaermitKM-59545,71.94,1.489,True,portal venous or later
+autoPET,PETCT_9afd440677_03-17-2003-NA-PET-CTGanzkoerperprimaermitKM-70730,83.89,2.226,True,portal venous or later
+autoPET,PETCT_a1bc00ad60_03-06-2003-NA-PET-CTGanzkoerpernativ-67040,0.01,0.16,True,unenhanced
+autoPET,PETCT_a4ff5d0d9d_05-30-2005-NA-PET-CTGanzkoerperprimaermitKM-03082,74.83,1.824,True,portal venous or later
+autoPET,PETCT_adc49adb3d_09-22-2002-NA-PET-CTGanzkoerperprimaermitKM-59119,72.22,1.654,True,portal venous or later
+autoPET,PETCT_b1aa7ce13e_03-09-2003-NA-PET-CTGanzkoerperprimaermitKM-97882,70.46,0.549,True,portal venous or later
+autoPET,PETCT_b5923963ac_02-17-2007-NA-PET-CTGanzkoerperprimaermitKM-32609,67.88,6.043,True,portal venous or later
+autoPET,PETCT_bd52fdf529_12-03-2000-NA-PET-CTGanzkoerperprimaermitKM-96150,71.65,1.164,True,portal venous or later
+autoPET,PETCT_c2b776974a_05-09-2005-NA-PET-CTGanzkoerperprimaermitKM-17516,66.84,1.081,True,portal venous or later
+autoPET,PETCT_ca29501275_11-04-2004-NA-PET-CTGanzkoerperprimaermitKM-05940,68.28,0.952,True,portal venous or later
+autoPET,PETCT_cdd237e9b3_04-16-2005-NA-PET-CTGanzkoerperprimaermitKM-15813,76.44,2.007,True,portal venous or later
+autoPET,PETCT_d3f13dff4b_08-24-2003-NA-UnspecifiedCTABDOMEN-55333,74.51,1.685,True,portal venous or later
+autoPET,PETCT_d69eabbb20_02-01-2001-NA-PET-CTGanzkoerperprimaermitKM-78093,73.64,1.62,True,portal venous or later
+autoPET,PETCT_dc6174cb5d_03-29-2003-NA-PET-CTGanzkoerperprimaermitKM-09363,72.44,1.03,True,portal venous or later
+autoPET,PETCT_e252be4334_07-09-2004-NA-PET-CTGanzkoerperprimaermitKM-45425,70.46,0.784,True,portal venous or later
+autoPET,PETCT_e77c5fca12_10-28-2002-NA-PET-CTGanzkoerperprimaermitKM-85839,78.5,2.421,True,portal venous or later
+autoPET,PETCT_eda00de6b0_06-24-2006-NA-PET-CTGanzkoerperprimaermitKM-48362,65.89,1.23,True,portal venous or later
+autoPET,PETCT_f4813007a0_11-25-2000-NA-PET-CTGanzkoerperprimaermitKM-79113,79.51,2.036,True,portal venous or later
+autoPET,PETCT_faf4a6dbaa_01-10-2003-NA-PET-CTGanzkoerperprimaermitKM-49516,76.65,4.013,True,portal venous or later
+AMOS,amos_0016,6.22,2.613,False,unenhanced
+AMOS,amos_0040,0.07,1.233,False,unenhanced
+AMOS,amos_0064,33.85,2.855,False,late arterial
+AMOS,amos_0089,76.78,0.946,False,portal venous or later
+AMOS,amos_0114,34.51,2.855,False,late arterial
+AMOS,amos_0138,8.46,2.857,False,unenhanced
+AMOS,amos_0163,-0.07,0.16,False,unenhanced
+AMOS,amos_0187,53.55,2.341,False,late arterial
+AMOS,amos_0211,73.32,0.325,False,portal venous or later
+AMOS,amos_0235,40.95,7.13,False,late arterial
+AMOS,amos_0259,-0.13,0.541,False,unenhanced
+AMOS,amos_0284,0.09,0.245,False,unenhanced
+AMOS,amos_0309,34.85,6.963,False,late arterial
+AMOS,amos_0333,78.63,2.698,False,portal venous or later
+AMOS,amos_0357,70.16,0.889,False,portal venous or later
+AMOS,amos_0381,0.64,0.655,False,unenhanced
+AMOS,amos_0405,-0.07,0.149,False,unenhanced
+AMOS,amos_0429,63.08,3.501,False,portal venous or later
+AMOS,amos_0455,67.91,1.459,False,portal venous or later
+AMOS,amos_0479,75.45,1.425,False,portal venous or later
+SAROS,case_003,40.12,4.48,False,late arterial
+SAROS,case_027,49.19,22.716,False,late arterial
+SAROS,case_053,68.51,1.688,False,portal venous or later
+SAROS,case_078,55.82,2.78,False,late arterial
+SAROS,case_103,80.9,1.972,False,portal venous or later
+SAROS,case_129,77.1,0.783,False,portal venous or later
+SAROS,case_158,67.58,3.727,False,portal venous or later
+SAROS,case_190,69.84,4.423,False,portal venous or later
+SAROS,case_217,44.4,8.35,False,late arterial
+SAROS,case_241,73.9,7.211,False,portal venous or later
+SAROS,case_269,73.29,6.043,False,portal venous or later
+SAROS,case_296,57.93,20.351,False,late arterial
+SAROS,case_638,1.28,0.896,True,unenhanced
+SAROS,case_690,0.17,0.136,True,unenhanced
+SAROS,case_729,0.8,0.619,True,unenhanced
+SAROS,case_810,0.01,0.277,True,unenhanced
+SAROS,case_882,4.79,3.77,True,unenhanced
+autoPET,PETCT_05d5a79faf_02-25-2005-NA-PET-CTGanzkoerperprimaermitKM-20586,72.89,1.363,True,portal venous or later
+autoPET,PETCT_0e9a98ecda_02-20-2003-NA-PET-CTGanzkoerperprimaermitKM-36915,77.03,1.354,True,portal venous or later
+autoPET,PETCT_154e94256c_11-25-2000-NA-PET-CTGanzkoerperprimaermitKM-83128,67.81,1.187,True,portal venous or later
+autoPET,PETCT_1a1712f7d0_02-16-2007-NA-PET-CTGanzkoerperprimaermitKM-50630,74.59,0.833,True,portal venous or later
+autoPET,PETCT_2122b88719_09-09-2006-NA-UnspecifiedCT-98490,72.32,0.64,True,portal venous or later
+autoPET,PETCT_277fc3c67c_11-15-2003-NA-PET-CTGanzkoerperprimaermitKM-80269,69.67,0.724,True,portal venous or later
+autoPET,PETCT_2f587d00b1_09-27-2004-NA-UnspecifiedCT-22169,78.99,1.272,True,portal venous or later
+autoPET,PETCT_35c9c85a96_04-08-2005-NA-PET-CTGanzkoerperprimaermitKM-92929,67.59,1.258,True,portal venous or later
+autoPET,PETCT_3b14690fce_09-07-2002-NA-PET-CTGanzkoerperprimaermitKM-38312,76.25,1.343,True,portal venous or later
+autoPET,PETCT_404f8c732f_06-14-2007-NA-PET-CTGanzkoerperprimaermitKM-44688,65.77,1.459,True,portal venous or later
+autoPET,PETCT_44bf7dc508_07-25-2002-NA-PET-CTGanzkoerperprimaermitKM-41879,70.51,0.711,True,portal venous or later
+autoPET,PETCT_4a255db7bd_05-24-2003-NA-PET-CTGanzkoerperprimaermitKM-52913,72.43,1.118,True,portal venous or later
+autoPET,PETCT_527c5afc5d_07-18-2003-NA-PET-CTGanzkoerperprimaermitKM-02474,72.99,0.878,True,portal venous or later
+autoPET,PETCT_581fa95eb0_03-24-2003-NA-PET-CTGanzkoerpernativ-73563,0.25,0.074,True,unenhanced
+autoPET,PETCT_5e0bc6cdda_10-27-2001-NA-PET-CTGanzkoerperprimaermitKM-75350,76.48,1.806,True,portal venous or later
+autoPET,PETCT_61d5bc58fc_12-15-2005-NA-PET-CTGanzkoerperprimaermitKM-78550,73.63,2.888,True,portal venous or later
+autoPET,PETCT_661ddc60e0_03-08-2002-NA-PET-CTGanzkoerperprimaermitKM-11572,73.45,0.999,True,portal venous or later
+autoPET,PETCT_6efefcb92a_03-26-2005-NA-PET-CTGanzkoerperprimaermitKM-24165,73.23,0.829,True,portal venous or later
+autoPET,PETCT_75d5e740f0_07-11-2002-NA-PET-CTTeilkoerperprimaermitKM-73333,74.39,1.031,False,portal venous or later
+autoPET,PETCT_7b477e7e0d_07-26-2002-NA-PET-CTGanzkoerperprimaermitKM-97314,70.11,0.25,True,portal venous or later
+autoPET,PETCT_80f7760f65_05-02-2005-NA-UnspecifiedCTABDOMEN-33448,75.15,1.29,True,portal venous or later
+autoPET,PETCT_89065bc4ab_02-20-2004-NA-PET-CTGanzkoerperprimaermitKM-11843,68.06,1.638,True,portal venous or later
+autoPET,PETCT_90d668ed29_06-07-2003-NA-PET-CTGanzkoerperprimaermitKM-12980,70.43,0.792,True,portal venous or later
+autoPET,PETCT_9837205b34_09-01-2002-NA-PET-CTGanzkoerperprimaermitKM-19630,75.3,1.004,True,portal venous or later
+autoPET,PETCT_9b1bb2165a_10-13-2002-NA-PET-CTGanzkoerperprimaermitKM-15297,76.15,1.448,True,portal venous or later
+autoPET,PETCT_a1bc00ad60_08-10-2006-NA-PET-CTGanzkoerpernativ-94184,0.07,0.287,True,unenhanced
+autoPET,PETCT_a57bd6b006_11-09-2002-NA-PET-CTGanzkoerperprimaermitKM-13048,75.65,1.247,True,portal venous or later
+autoPET,PETCT_ae3074834a_07-26-2003-NA-PET-CTGanzkoerperprimaermitKM-46217,73.98,4.809,True,portal venous or later
+autoPET,PETCT_b1d6679284_05-28-2007-NA-PET-CTGanzkoerperprimaermitKM-34541,76.8,2.344,True,portal venous or later
+autoPET,PETCT_b5923963ac_06-02-2007-NA-PET-CTGanzkoerperprimaermitKM-59935,75.89,0.914,True,portal venous or later
+autoPET,PETCT_bd7603e9df_05-06-2005-NA-PET-CTGanzkoerperprimaermitKM-26867,74.24,1.065,True,portal venous or later
+autoPET,PETCT_c2ffda4725_04-11-2003-NA-PET-CTTeilkoerperprimaermitKM-94251,74.25,0.856,False,portal venous or later
+autoPET,PETCT_ca47fe5e7d_09-01-2003-NA-PET-CTGanzkoerperprimaermitKM-30672,74.0,1.753,True,portal venous or later
+autoPET,PETCT_ce0ffef966_05-11-2003-NA-PET-CTGanzkoerperprimaermitKM-69667,82.94,2.327,True,portal venous or later
+autoPET,PETCT_d40a16781a_09-13-2003-NA-PET-CTGanzkoerperprimaermitKM-42002,78.42,1.291,True,portal venous or later
+autoPET,PETCT_d6a48a629d_03-06-2003-NA-PET-CTGanzkoerperprimaermitKM-61967,72.93,2.15,True,portal venous or later
+autoPET,PETCT_dc6174cb5d_12-15-2002-NA-PET-CTGanzkoerperprimaermitKM-78881,71.14,2.687,True,portal venous or later
+autoPET,PETCT_e2834e6f5c_06-14-2002-NA-PET-CTGanzkoerperprimaermitKM-51062,73.03,1.854,True,portal venous or later
+autoPET,PETCT_e79291780d_05-14-2007-NA-PET-CTGanzkoerperprimaermitKM-72066,74.25,1.846,True,portal venous or later
+autoPET,PETCT_ede28cc3c2_01-04-2001-NA-PET-CTGanzkoerperprimaermitKM-27819,70.91,1.349,True,portal venous or later
+autoPET,PETCT_f4a5ebd915_10-03-2003-NA-PET-CTGanzkoerperprimaermitKM-06836,73.03,1.458,True,portal venous or later
+autoPET,PETCT_fb014a1ea0_12-01-2005-NA-PET-CTGanzkoerperprimaermitKM-85859,72.07,1.896,True,portal venous or later
+AMOS,amos_0017,68.6,4.689,False,portal venous or later
+AMOS,amos_0041,76.59,2.292,False,portal venous or later
+AMOS,amos_0065,9.61,2.914,False,unenhanced
+AMOS,amos_0090,76.31,1.189,False,portal venous or later
+AMOS,amos_0115,-0.36,0.411,False,unenhanced
+AMOS,amos_0139,0.24,0.907,False,unenhanced
+AMOS,amos_0164,3.14,2.86,False,unenhanced
+AMOS,amos_0188,74.66,1.172,False,portal venous or later
+AMOS,amos_0212,7.39,2.925,False,unenhanced
+AMOS,amos_0236,0.31,0.088,False,unenhanced
+AMOS,amos_0260,30.52,0.895,False,late arterial
+AMOS,amos_0285,73.15,1.762,False,portal venous or later
+AMOS,amos_0310,30.17,1.899,False,late arterial
+AMOS,amos_0334,32.78,4.633,False,late arterial
+AMOS,amos_0358,-0.32,0.484,False,unenhanced
+AMOS,amos_0382,-0.1,0.58,False,unenhanced
+AMOS,amos_0406,-0.97,0.558,False,unenhanced
+AMOS,amos_0430,0.14,0.182,False,unenhanced
+AMOS,amos_0456,69.83,1.846,False,portal venous or later
+AMOS,amos_0480,6.49,2.71,False,unenhanced
+SAROS,case_004,77.99,2.555,False,portal venous or later
+SAROS,case_028,71.2,12.353,False,portal venous or later
+SAROS,case_054,70.56,1.02,False,portal venous or later
+SAROS,case_079,78.89,2.956,False,portal venous or later
+SAROS,case_104,74.53,5.1,False,portal venous or later
+SAROS,case_130,77.85,0.904,False,portal venous or later
+SAROS,case_159,40.94,30.356,False,late arterial
+SAROS,case_191,78.6,1.635,False,portal venous or later
+SAROS,case_218,76.78,2.725,False,portal venous or later
+SAROS,case_242,73.69,2.24,False,portal venous or later
+SAROS,case_270,36.77,1.769,False,late arterial
+SAROS,case_297,72.68,2.472,False,portal venous or later
+SAROS,case_639,5.91,4.149,True,unenhanced
+SAROS,case_693,15.49,4.253,True,early arterial
+SAROS,case_730,3.38,1.964,True,unenhanced
+SAROS,case_812,0.41,0.418,True,unenhanced
+SAROS,case_884,-0.04,1.803,True,unenhanced
+autoPET,PETCT_05d8640f52_02-24-2005-NA-PET-CTGanzkoerpernativ-80214,0.15,0.089,True,unenhanced
+autoPET,PETCT_0ea07b421b_10-27-2001-NA-PET-CTGanzkoerperprimaermitKM-81811,72.84,1.112,True,portal venous or later
+autoPET,PETCT_1553bd8c8f_06-14-2007-NA-PET-CTGanzkoerperprimaermitKM-72421,67.46,0.976,True,portal venous or later
+autoPET,PETCT_1a1712f7d0_07-05-2001-NA-PET-CTGanzkoerperprimaermitKM-51804,77.68,1.369,True,portal venous or later
+autoPET,PETCT_2140db0ca5_04-13-2007-NA-PET-CTGanzkoerperprimaermitKM-11314,70.6,1.765,True,portal venous or later
+autoPET,PETCT_2791a0b3c2_08-29-2005-NA-PET-CTGanzkoerperprimaermitKM-72347,72.93,0.776,True,portal venous or later
+autoPET,PETCT_2f7200f771_11-05-2005-NA-PET-CTGanzkoerperprimaermitKM-68738,72.12,0.65,True,portal venous or later
+autoPET,PETCT_35c9c85a96_09-23-2005-NA-PET-CTGanzkoerperprimaermitKM-90618,67.98,0.633,True,portal venous or later
+autoPET,PETCT_3b1c9155f5_01-31-2003-NA-PET-CTGanzkoerperprimaermitKM-94971,77.39,5.258,True,portal venous or later
+autoPET,PETCT_4076ea9a15_04-29-2005-NA-PET-CTGanzkoerperprimaermitKM-17567,70.89,0.76,True,portal venous or later
+autoPET,PETCT_44c04dcf65_10-03-2003-NA-PET-CTGanzkoerperprimaermitKM-99925,75.89,1.691,True,portal venous or later
+autoPET,PETCT_4a72eeb991_12-23-2005-NA-PET-CTGanzkoerperprimaermitKM-76289,70.61,0.528,True,portal venous or later
+autoPET,PETCT_52f84711a5_04-01-2006-NA-PET-CTTeilkoerperprimaermitKM-59163,72.28,1.244,False,portal venous or later
+autoPET,PETCT_58f276897e_06-19-2005-NA-PET-CTGanzkoerperprimaermitKM-96129,66.74,1.184,True,portal venous or later
+autoPET,PETCT_5e2da717db_06-28-2002-NA-PET-CTGanzkoerperprimaermitKM-20485,71.23,1.106,True,portal venous or later
+autoPET,PETCT_62011ff15b_05-05-2005-NA-PET-CTGanzkoerperprimaermitKM-31211,73.98,0.942,True,portal venous or later
+autoPET,PETCT_674c49778c_12-22-2002-NA-PET-CTGanzkoerperprimaermitKM-47501,71.93,1.801,True,portal venous or later
+autoPET,PETCT_6f46454a8d_09-03-2005-NA-PET-CTGanzkoerperprimaermitKM-10900,73.93,0.875,True,portal venous or later
+autoPET,PETCT_75e42ff05f_09-21-2002-NA-PET-CTGanzkoerperprimaermitKM-21375,76.24,0.854,True,portal venous or later
+autoPET,PETCT_7b9d625330_11-17-2002-NA-PET-CTGanzkoerperprimaermitKM-75418,77.67,3.567,True,portal venous or later
+autoPET,PETCT_80f7760f65_11-14-2005-NA-PET-CTGanzkoerpernativu.mitKM-03423,73.17,1.811,True,portal venous or later
+autoPET,PETCT_89fb723947_09-03-2000-NA-PET-CTGanzkoerperprimaermitKM-88227,75.26,2.16,True,portal venous or later
+autoPET,PETCT_90ea6a6aaf_07-27-2001-NA-PET-CTGanzkoerperprimaermitKM-53945,65.19,4.168,True,portal venous or later
+autoPET,PETCT_983a76fd43_11-01-2001-NA-PET-CTGanzkoerperprimaermitKM-70379,77.09,3.378,True,portal venous or later
+autoPET,PETCT_9b53627d23_02-11-2006-NA-PET-CTGanzkoerperprimaermitKM-98837,68.61,0.729,True,portal venous or later
+autoPET,PETCT_a1d93ebc74_09-01-2003-NA-PET-CTTeilkoerpernativ-67659,7.68,2.9,True,unenhanced
+autoPET,PETCT_a61d8768d0_03-26-2004-NA-PET-CTGanzkoerperprimaermitKM-57711,72.4,1.151,True,portal venous or later
+autoPET,PETCT_ae46202abb_02-28-2003-NA-PET-CTGanzkoerperprimaermitKM-77748,76.34,1.875,True,portal venous or later
+autoPET,PETCT_b1de3d4248_11-20-2003-NA-PET-CTGanzkoerperprimaermitKM-61599,72.68,0.543,True,portal venous or later
+autoPET,PETCT_b621742469_11-04-2004-NA-PET-CTGanzkoerperprimaermitKM-74522,76.84,0.341,False,portal venous or later
+autoPET,PETCT_bd76c8d299_10-25-2002-NA-PET-CTGanzkoerperprimaermitKM-51077,73.4,1.311,True,portal venous or later
+autoPET,PETCT_c2ffda4725_09-19-2003-NA-PET-CTTeilkoerperprimaermitKM-27018,71.84,0.668,False,portal venous or later
+autoPET,PETCT_ca5406d339_12-09-2004-NA-PET-CTTeilkoerperprimaermitKM-57041,66.95,1.294,False,portal venous or later
+autoPET,PETCT_ce629e2993_01-13-2005-NA-PET-CTGanzkoerperprimaermitKM-38727,73.85,1.412,True,portal venous or later
+autoPET,PETCT_d4112bc7ba_01-29-2001-NA-PET-CTGanzkoerperprimaermitKM-06795,70.53,1.424,True,portal venous or later
+autoPET,PETCT_d6a48a629d_07-27-2002-NA-PET-CTGanzkoerperprimaermitKM-74240,60.38,2.813,True,portal venous or later
+autoPET,PETCT_dd6165ae36_06-01-2006-NA-PET-CTGanzkoerperprimaermitKM-08084,72.6,0.879,True,portal venous or later
+autoPET,PETCT_e2a729e21f_12-23-2002-NA-UnspecifiedCT-78127,73.01,2.339,True,portal venous or later
+autoPET,PETCT_e8624bab41_07-07-2007-NA-PET-CTGanzkoerperprimaermitKM-38521,74.99,1.04,True,portal venous or later
+autoPET,PETCT_ee97822c60_03-03-2003-NA-PET-CTGanzkoerperprimaermitKM-78725,78.1,1.432,True,portal venous or later
+autoPET,PETCT_f5c2c09846_10-28-2002-NA-PET-CTGanzkoerperprimaermitKM-57257,78.56,1.171,True,portal venous or later
+autoPET,PETCT_fbd907a179_10-04-2003-NA-PET-CTGanzkoerperprimaermitKM-52084,70.98,0.597,True,portal venous or later
+AMOS,amos_0018,76.68,0.795,False,portal venous or later
+AMOS,amos_0042,77.97,1.753,False,portal venous or later
+AMOS,amos_0066,8.16,2.233,False,unenhanced
+AMOS,amos_0091,74.98,1.203,False,portal venous or later
+AMOS,amos_0116,30.88,2.319,False,late arterial
+AMOS,amos_0140,-0.81,0.459,False,unenhanced
+AMOS,amos_0165,0.29,0.453,False,unenhanced
+AMOS,amos_0189,70.21,5.362,False,portal venous or later
+AMOS,amos_0213,-0.34,0.263,False,unenhanced
+AMOS,amos_0237,34.12,2.145,False,late arterial
+AMOS,amos_0261,-0.01,0.38,False,unenhanced
+AMOS,amos_0286,0.12,0.599,False,unenhanced
+AMOS,amos_0311,69.26,1.578,False,portal venous or later
+AMOS,amos_0335,71.42,3.543,False,portal venous or later
+AMOS,amos_0359,32.24,2.871,False,late arterial
+AMOS,amos_0383,-0.16,0.421,False,unenhanced
+AMOS,amos_0407,6.82,3.785,False,unenhanced
+AMOS,amos_0431,66.24,0.824,False,portal venous or later
+AMOS,amos_0457,-0.13,0.599,False,unenhanced
+AMOS,amos_0481,37.44,2.909,False,late arterial
+SAROS,case_005,79.11,0.887,False,portal venous or later
+SAROS,case_029,74.68,1.129,False,portal venous or later
+SAROS,case_055,62.05,10.209,False,portal venous or later
+SAROS,case_080,71.95,2.31,False,portal venous or later
+SAROS,case_105,78.02,1.933,False,portal venous or later
+SAROS,case_131,47.22,3.848,False,late arterial
+SAROS,case_160,85.55,2.072,False,portal venous or later
+SAROS,case_192,76.23,2.425,False,portal venous or later
+SAROS,case_219,78.02,2.708,False,portal venous or later
+SAROS,case_243,73.27,2.36,False,portal venous or later
+SAROS,case_272,76.68,6.237,False,portal venous or later
+SAROS,case_298,68.32,0.875,False,portal venous or later
+SAROS,case_644,0.41,0.124,True,unenhanced
+SAROS,case_696,75.2,2.944,True,portal venous or later
+SAROS,case_733,0.18,0.12,True,unenhanced
+SAROS,case_813,-0.84,0.949,True,unenhanced
+SAROS,case_891,5.96,3.031,True,unenhanced
+autoPET,PETCT_06a46414eb_03-12-2006-NA-PET-CTGanzkoerperprimaermitKM-38502,75.91,0.653,True,portal venous or later
+autoPET,PETCT_0f44cec2e6_09-07-2003-NA-PET-CTGanzkoerperprimaermitKM-99224,68.81,1.576,True,portal venous or later
+autoPET,PETCT_15a205ffcc_08-19-2005-NA-PET-CTGanzkoerperprimaermitKM-93089,76.21,1.363,True,portal venous or later
+autoPET,PETCT_1a3d4e63ee_07-03-2004-NA-PET-CTGanzkoerperprimaermitKM-34298,71.58,1.339,True,portal venous or later
+autoPET,PETCT_21853fc15b_10-12-2002-NA-PET-CTGanzkoerperprimaermitKM-55807,77.63,1.788,True,portal venous or later
+autoPET,PETCT_27ad42f8a9_07-14-2002-NA-PET-CTGanzkoerperprimaermitKM-67664,77.57,1.308,True,portal venous or later
+autoPET,PETCT_2f9aec0275_05-31-2003-NA-PET-CTGanzkoerperprimaermitKM-55211,70.13,0.775,True,portal venous or later
+autoPET,PETCT_35de69968e_10-27-2006-NA-PET-CTGanzkoerperprimaermitKM-24640,76.63,1.512,True,portal venous or later
+autoPET,PETCT_3b26172779_11-10-2001-NA-PET-CTGanzkoerperprimaermitKM-21405,75.83,2.972,True,portal venous or later
+autoPET,PETCT_4095c12e2d_11-30-2006-NA-PET-CTGanzkoerperprimaermitKM-93702,71.24,2.23,True,portal venous or later
+autoPET,PETCT_44cfacfd6e_04-15-2007-NA-PET-CTGanzkoerperprimaermitKM-69456,68.62,0.687,True,portal venous or later
+autoPET,PETCT_4b688f46b0_02-18-2005-NA-PET-CTGanzkoerperprimaermitKM-34892,78.68,1.483,True,portal venous or later
+autoPET,PETCT_53a0610615_07-14-2001-NA-PET-CTGanzkoerperprimaermitKM-95772,75.32,1.147,True,portal venous or later
+autoPET,PETCT_591b3025ff_11-13-2004-NA-PET-CTGanzkoerperprimaermitKM-80221,83.92,3.25,True,portal venous or later
+autoPET,PETCT_5e339b2ecf_04-03-2003-NA-PET-CTGanzkoerperprimaermitKM-97964,71.74,1.022,True,portal venous or later
+autoPET,PETCT_62405d117c_03-11-2001-NA-PET-CTGanzkoerperprimaermitKM-26235,72.6,1.254,True,portal venous or later
+autoPET,PETCT_685d7c09b5_12-23-2000-NA-PET-CTGanzkoerperprimaermitKM-22883,77.0,3.134,True,portal venous or later
+autoPET,PETCT_6f46454a8d_09-07-2003-NA-PET-CTGanzkoerperprimaermitKM-17255,75.2,0.867,True,portal venous or later
+autoPET,PETCT_760c77b289_01-20-2002-NA-PET-CTGanzkoerperprimaermitKM-00579,73.65,2.509,True,portal venous or later
+autoPET,PETCT_7c1e6175e0_01-30-2005-NA-PET-CTGanzkoerperprimaermitKM-42498,75.84,1.42,True,portal venous or later
+autoPET,PETCT_816732638d_08-18-2000-NA-PET-CTGanzkoerperprimaermitKM-40823,72.93,3.295,True,portal venous or later
+autoPET,PETCT_8a52353a72_02-17-2003-NA-PET-CTGanzkoerperprimaermitKM-13495,75.34,1.401,True,portal venous or later
+autoPET,PETCT_912a25778f_05-17-2007-NA-PET-CTGanzkoerpernativ-39637,-0.28,0.146,True,unenhanced
+autoPET,PETCT_9860ffe82d_11-19-2004-NA-PET-CTGanzkoerperprimaermitKM-95403,72.39,2.49,True,portal venous or later
+autoPET,PETCT_9b982e72cb_09-15-2001-NA-UnspecifiedCTABDOMEN-89934,69.61,0.849,True,portal venous or later
+autoPET,PETCT_a1db71e797_03-25-2005-NA-PET-CTGanzkoerperprimaermitKM-62987,74.07,1.588,True,portal venous or later
+autoPET,PETCT_a627fc68a1_02-14-2003-NA-PET-CTGanzkoerperprimaermitKM-74771,87.67,2.962,True,portal venous or later
+autoPET,PETCT_ae4dcc5dd3_10-08-2004-NA-PET-CTTeilkoerperprimaermitKM-60181,69.34,0.508,False,portal venous or later
+autoPET,PETCT_b2244b5591_05-15-2003-NA-PET-CTGanzkoerperprimaermitKM-34904,80.27,0.657,True,portal venous or later
+autoPET,PETCT_b62864161e_07-28-2002-NA-PET-CTGanzkoerperprimaermitKM-41034,84.3,3.335,True,portal venous or later
+autoPET,PETCT_bd7c02faa9_05-04-2002-NA-PET-CTGanzkoerperprimaermitKM-25841,73.95,3.674,True,portal venous or later
+autoPET,PETCT_c32e1daf9b_02-02-2003-NA-PET-CTGanzkoerperprimaermitKM-73090,71.59,0.401,True,portal venous or later
+autoPET,PETCT_ca58410fad_05-23-2003-NA-PET-CTGanzkoerperprimaermitKM-00731,71.52,1.383,True,portal venous or later
+autoPET,PETCT_cf20ad1656_02-18-2005-NA-PET-CTGanzkoerperprimaermitKM-03383,71.17,2.217,True,portal venous or later
+autoPET,PETCT_d46f0109f8_09-09-2000-NA-PET-CTGanzkoerperprimaermitKM-77305,79.49,3.446,True,portal venous or later
+autoPET,PETCT_d6a491e16d_05-30-2003-NA-PET-CTGanzkoerperprimaermitKM-95819,71.41,0.809,True,portal venous or later
+autoPET,PETCT_dd68a71e0a_11-20-2004-NA-PET-CTGanzkoerperprimaermitKM-85107,66.46,1.183,True,portal venous or later
+autoPET,PETCT_e344879c2e_03-08-2007-NA-PET-CTGanzkoerperprimaermitKM-74906,72.14,1.527,True,portal venous or later
+autoPET,PETCT_e90a287d09_02-24-2003-NA-PET-CTGanzkoerpernativ-91559,0.06,0.121,True,unenhanced
+autoPET,PETCT_eee2ede9ad_11-24-2006-NA-PET-CTGanzkoerperprimaermitKM-07089,76.87,1.864,True,portal venous or later
+autoPET,PETCT_f5c9b0de6c_04-02-2004-NA-PET-CTGanzkoerperprimaermitKM-04984,70.41,0.388,True,portal venous or later
+autoPET,PETCT_fc0389a486_05-30-2005-NA-PET-CTGanzkoerperprimaermitKM-25868,65.67,2.895,True,portal venous or later
+AMOS,amos_0019,78.15,2.042,False,portal venous or later
+AMOS,amos_0043,7.84,2.485,False,unenhanced
+AMOS,amos_0067,32.67,1.953,False,late arterial
+AMOS,amos_0092,36.79,2.706,False,late arterial
+AMOS,amos_0117,32.32,3.714,False,late arterial
+AMOS,amos_0141,8.39,1.56,False,unenhanced
+AMOS,amos_0166,62.79,18.992,False,portal venous or later
+AMOS,amos_0190,35.38,1.255,False,late arterial
+AMOS,amos_0214,29.11,1.738,False,early arterial
+AMOS,amos_0238,0.12,0.33,False,unenhanced
+AMOS,amos_0262,0.14,0.758,False,unenhanced
+AMOS,amos_0287,0.21,0.135,False,unenhanced
+AMOS,amos_0312,3.18,2.668,False,unenhanced
+AMOS,amos_0336,39.95,4.1,False,late arterial
+AMOS,amos_0360,26.78,1.72,False,early arterial
+AMOS,amos_0384,-0.11,0.381,False,unenhanced
+AMOS,amos_0408,0.17,0.432,False,unenhanced
+AMOS,amos_0432,74.34,1.108,False,portal venous or later
+AMOS,amos_0458,71.08,1.367,False,portal venous or later
+AMOS,amos_0482,34.45,1.02,False,late arterial
+SAROS,case_006,76.93,1.586,False,portal venous or later
+SAROS,case_030,59.49,4.857,False,late arterial
+SAROS,case_056,80.92,3.313,False,portal venous or later
+SAROS,case_081,76.99,2.28,False,portal venous or later
+SAROS,case_106,72.45,1.211,False,portal venous or later
+SAROS,case_132,72.47,1.144,False,portal venous or later
+SAROS,case_161,60.78,10.902,False,portal venous or later
+SAROS,case_193,70.88,3.038,False,portal venous or later
+SAROS,case_220,67.91,4.839,False,portal venous or later
+SAROS,case_245,63.43,1.359,False,portal venous or later
+SAROS,case_273,53.87,20.682,False,late arterial
+SAROS,case_299,63.92,10.518,False,portal venous or later
+SAROS,case_645,-0.25,0.203,True,unenhanced
+SAROS,case_697,0.2,0.108,True,unenhanced
+SAROS,case_737,-0.05,0.127,False,unenhanced
+SAROS,case_814,-0.08,0.493,True,unenhanced
+SAROS,case_892,8.65,6.189,True,unenhanced
+autoPET,PETCT_06d55e8295_04-17-2003-NA-PET-CTTeilkoerperprimaermitKM-01782,69.85,0.782,False,portal venous or later
+autoPET,PETCT_0f4ee9e078_02-10-2005-NA-PET-CTGanzkoerperprimaermitKM-08757,70.45,0.833,True,portal venous or later
+autoPET,PETCT_15cfa01130_02-24-2001-NA-PET-CTGanzkoerperprimaermitKM-49873,63.16,1.708,True,portal venous or later
+autoPET,PETCT_1a8bd52f71_05-05-2006-NA-PET-CTGanzkoerperprimaermitKM-99815,74.22,1.354,True,portal venous or later
+autoPET,PETCT_21e4ffcb52_05-06-2002-NA-PET-CTGanzkoerperprimaermitKM-72081,71.77,0.808,True,portal venous or later
+autoPET,PETCT_27d69a8466_12-16-2001-NA-PET-CTGanzkoerperprimaermitKM-68630,79.74,1.472,True,portal venous or later
+autoPET,PETCT_2f9aec0275_10-17-2003-NA-PET-CTGanzkoerperprimaermitKM-89491,68.47,0.907,True,portal venous or later
+autoPET,PETCT_36870de2f2_05-14-2006-NA-PET-CTGanzkoerperprimaermitKM-20980,75.19,0.439,True,portal venous or later
+autoPET,PETCT_3b2a4af482_01-26-2003-NA-PET-CTGanzkoerperprimaermitKM-86609,69.1,0.623,True,portal venous or later
+autoPET,PETCT_40a125468a_07-03-2004-NA-PET-CTGanzkoerperprimaermitKM-99283,75.51,0.679,True,portal venous or later
+autoPET,PETCT_44d6ba6772_07-13-2003-NA-PET-CTTeilkoerperprimaermitKM-66477,76.89,1.135,False,portal venous or later
+autoPET,PETCT_4bab91dccd_01-05-2006-NA-PET-CTGanzkoerperprimaermitKM-29572,73.66,0.694,True,portal venous or later
+autoPET,PETCT_53ccb9efbb_12-15-2005-NA-PET-CTGanzkoerperprimaermitKM-33641,68.09,0.497,True,portal venous or later
+autoPET,PETCT_59309d6625_03-03-2006-NA-PET-CTGanzkoerperprimaermitKM-38456,69.74,2.342,True,portal venous or later
+autoPET,PETCT_5e339b2ecf_05-27-2006-NA-PET-CTGanzkoerperprimaermitKM-41089,72.38,3.244,True,portal venous or later
+autoPET,PETCT_62a78a061f_08-29-2005-NA-PET-CTGanzkoerperprimaermitKM-87956,74.16,1.792,True,portal venous or later
+autoPET,PETCT_68a7ade33c_07-08-2001-NA-PET-CTGanzkoerperprimaermitKM-05114,75.34,1.598,True,portal venous or later
+autoPET,PETCT_6f46454a8d_09-12-2002-NA-PET-CTGanzkoerperprimaermitKM-14772,69.74,2.215,True,portal venous or later
+autoPET,PETCT_76ebd5c736_12-29-2005-NA-PET-CTGanzkoerperprimaermitKM-09310,80.89,2.987,True,portal venous or later
+autoPET,PETCT_7c96c4626d_06-30-2003-NA-PET-CTGanzkoerperprimaermitKM-22056,73.07,1.863,True,portal venous or later
+autoPET,PETCT_81debf13a1_03-09-2006-NA-PET-CTGanzkoerperprimaermitKM-10303,71.8,2.633,True,portal venous or later
+autoPET,PETCT_8aa48809ea_04-16-2001-NA-PET-CTGanzkoerperprimaermitKM-27681,71.61,2.529,True,portal venous or later
+autoPET,PETCT_91cfa804b0_09-22-2006-NA-PET-CTGanzkoerperprimaermitKM-30574,66.26,0.912,True,portal venous or later
+autoPET,PETCT_987c8a1160_01-22-2005-NA-PET-CTGanzkoerperprimaermitKM-13761,72.83,1.34,True,portal venous or later
+autoPET,PETCT_9b9d67b3ff_07-12-2003-NA-PET-CTTeilkoerperprimaermitKM-95263,78.72,0.561,False,portal venous or later
+autoPET,PETCT_a21200dcba_03-10-2005-NA-PET-CTGanzkoerperprimaermitKM-40542,70.56,1.181,True,portal venous or later
+autoPET,PETCT_a7b323b3fd_04-01-2005-NA-PET-CTGanzkoerperprimaermitKM-97322,70.93,3.143,True,portal venous or later
+autoPET,PETCT_ae6a37a9d6_02-10-2005-NA-PET-CTGanzkoerpernativ-52902,0.51,0.742,True,unenhanced
+autoPET,PETCT_b258dfa7c2_12-15-2002-NA-PET-CTGanzkoerperprimaermitKM-07654,80.38,3.329,True,portal venous or later
+autoPET,PETCT_b663adb148_06-21-2007-NA-PET-CTGanzkoerperprimaermitKM-71959,75.74,1.425,True,portal venous or later
+autoPET,PETCT_bdd21f5590_09-14-2003-NA-PET-CTGanzkoerperprimaermitKM-30401,74.15,1.529,True,portal venous or later
+autoPET,PETCT_c38b168f1a_04-15-2006-NA-PET-CTGanzkoerperprimaermitKM-47644,69.74,0.952,True,portal venous or later
+autoPET,PETCT_ca62984a81_08-07-2003-NA-PET-CTGanzkoerperprimaermitKM-24067,75.59,3.339,True,portal venous or later
+autoPET,PETCT_cf3725edf0_10-07-2005-NA-PET-CTGanzkoerperprimaermitKM-00765,75.27,0.861,True,portal venous or later
+autoPET,PETCT_d472033d3b_09-28-2002-NA-PET-CTGanzkoerpernativ-51450,-0.54,0.43,True,unenhanced
+autoPET,PETCT_d6b2218bf3_12-18-2004-NA-PET-CTGanzkoerperprimaermitKM-87440,70.93,1.109,True,portal venous or later
+autoPET,PETCT_dd887591a9_05-06-2006-NA-PET-CTGanzkoerperprimaermitKM-16620,70.17,2.197,True,portal venous or later
+autoPET,PETCT_e344879c2e_11-17-2006-NA-PET-CTGanzkoerperprimaermitKM-33234,73.31,1.182,True,portal venous or later
+autoPET,PETCT_e90a287d09_08-22-2002-NA-PET-CTGanzkoerpernativ-44603,-0.03,0.096,True,unenhanced
+autoPET,PETCT_eeeda112bb_06-07-2003-NA-PET-CTGanzkoerperprimaermitKM-99935,80.06,2.62,True,portal venous or later
+autoPET,PETCT_f5cff2e59d_05-10-2007-NA-PET-CTGanzkoerperprimaermitKM-18997,67.53,2.415,True,portal venous or later
+autoPET,PETCT_fcdbe15200_12-14-2003-NA-PET-CTGanzkoerperprimaermitKM-11682,83.25,2.585,True,portal venous or later
+AMOS,amos_0020,53.23,3.993,False,late arterial
+AMOS,amos_0044,77.93,0.93,False,portal venous or later
+AMOS,amos_0068,7.94,2.953,False,unenhanced
+AMOS,amos_0093,-0.1,0.344,False,unenhanced
+AMOS,amos_0118,-0.4,0.168,False,unenhanced
+AMOS,amos_0142,2.06,2.489,False,unenhanced
+AMOS,amos_0167,-0.38,0.605,False,unenhanced
+AMOS,amos_0191,0.11,0.153,False,unenhanced
+AMOS,amos_0215,41.83,7.898,False,late arterial
+AMOS,amos_0239,72.62,0.469,False,portal venous or later
+AMOS,amos_0263,72.29,1.005,False,portal venous or later
+AMOS,amos_0288,75.22,1.116,False,portal venous or later
+AMOS,amos_0313,75.82,1.433,False,portal venous or later
+AMOS,amos_0337,77.48,3.027,False,portal venous or later
+AMOS,amos_0361,-0.32,0.188,False,unenhanced
+AMOS,amos_0385,-0.02,0.224,False,unenhanced
+AMOS,amos_0409,0.01,0.217,False,unenhanced
+AMOS,amos_0433,88.85,2.86,False,portal venous or later
+AMOS,amos_0459,7.8,2.615,False,unenhanced
+AMOS,amos_0483,41.39,4.606,False,late arterial
+SAROS,case_007,66.0,1.1,False,portal venous or later
+SAROS,case_032,52.88,25.362,False,late arterial
+SAROS,case_057,78.58,1.602,False,portal venous or later
+SAROS,case_082,63.34,1.398,False,portal venous or later
+SAROS,case_107,67.45,1.321,False,portal venous or later
+SAROS,case_133,68.7,3.162,False,portal venous or later
+SAROS,case_162,58.29,13.206,False,late arterial
+SAROS,case_194,74.59,3.821,False,portal venous or later
+SAROS,case_221,84.01,1.786,False,portal venous or later
+SAROS,case_246,71.67,11.523,False,portal venous or later
+SAROS,case_274,64.97,1.859,False,portal venous or later
+SAROS,case_603,0.13,0.299,True,unenhanced
+SAROS,case_647,-1.08,1.24,True,unenhanced
+SAROS,case_698,1.72,2.987,True,unenhanced
+SAROS,case_740,-0.6,0.242,True,unenhanced
+SAROS,case_815,1.14,0.719,True,unenhanced
+SAROS,case_895,0.2,0.356,True,unenhanced
+autoPET,PETCT_06e7c24059_04-22-2005-NA-PET-CTGanzkoerperprimaermitKM-97021,71.75,0.314,True,portal venous or later
+autoPET,PETCT_0fa313309d_04-23-2005-NA-UnspecifiedCT-29055,73.59,1.432,True,portal venous or later
+autoPET,PETCT_15f4b7254f_07-18-2003-NA-PET-CTGanzkoerperprimaermitKM-44296,75.86,1.28,True,portal venous or later
+autoPET,PETCT_1a90052cb2_06-22-2001-NA-PET-CTGanzkoerperprimaermitKM-47169,81.32,1.862,True,portal venous or later
+autoPET,PETCT_2202a936e0_05-31-2002-NA-PET-CTGanzkoerperprimaermitKM-73351,69.84,0.876,True,portal venous or later
+autoPET,PETCT_28a0a0a163_10-22-2004-NA-PET-CTGanzkoerperprimaermitKM-34619,70.71,1.813,True,portal venous or later
+autoPET,PETCT_30001118d0_04-03-1999-NA-PET-CTGanzkoerperprimaermitKM-62786,72.85,1.163,True,portal venous or later
+autoPET,PETCT_36bb0257fc_08-03-2003-NA-PET-CTGanzkoerperprimaermitKM-17917,72.71,0.848,True,portal venous or later
+autoPET,PETCT_3b73c2480a_10-19-2001-NA-PET-CTGanzkoerperprimaermitKM-00650,71.86,0.818,True,portal venous or later
+autoPET,PETCT_40f0749cb7_10-06-2001-NA-PET-CTGanzkoerperprimaermitKM-84242,71.49,1.066,True,portal venous or later
+autoPET,PETCT_456d14846b_09-01-2003-NA-PET-CTGanzkoerperprimaermitKM-55189,79.36,2.957,True,portal venous or later
+autoPET,PETCT_4be28f9cd7_02-03-2002-NA-UnspecifiedCTABDOMEN-10797,71.45,1.248,True,portal venous or later
+autoPET,PETCT_53dad1785b_12-11-2005-NA-PET-CTGanzkoerperprimaermitKM-08525,76.82,1.206,True,portal venous or later
+autoPET,PETCT_5951afb86e_03-17-2006-NA-PET-CTGanzkoerpernativ-68179,0.32,0.116,True,unenhanced
+autoPET,PETCT_5e339b2ecf_11-11-2005-NA-PET-CTGanzkoerperprimaermitKM-39829,70.79,1.52,True,portal venous or later
+autoPET,PETCT_62b114e09b_03-27-2003-NA-PET-CTGanzkoerperprimaermitKM-71302,71.02,1.584,True,portal venous or later
+autoPET,PETCT_68b75093c5_11-12-2000-NA-PET-CTGanzkoerperprimaermitKM-72515,76.12,2.085,True,portal venous or later
+autoPET,PETCT_6fe855c937_12-29-2001-NA-PET-CTGanzkoerperprimaermitKM-74146,74.08,3.303,True,portal venous or later
+autoPET,PETCT_770ee48d09_07-15-2005-NA-PET-CTGanzkoerperprimaermitKM-58868,80.53,1.46,True,portal venous or later
+autoPET,PETCT_7ce196485f_01-19-2006-NA-PET-CTTeilkoerperprimaermitKM-67152,73.03,1.535,False,portal venous or later
+autoPET,PETCT_82137245b0_01-26-2002-NA-PET-CTGanzkoerperprimaermitKM-20547,71.63,1.977,True,portal venous or later
+autoPET,PETCT_8af3757198_12-03-2006-NA-PET-CTTeilkoerperprimaermitKM-86910,67.13,0.763,False,portal venous or later
+autoPET,PETCT_92c3de23f5_10-08-2005-NA-PET-CTGanzkoerperprimaermitKM-07499,76.26,2.875,True,portal venous or later
+autoPET,PETCT_98c6af8b90_05-26-2003-NA-PET-CTGanzkoerperprimaermitKM-21188,78.92,2.296,True,portal venous or later
+autoPET,PETCT_9c36b318e8_11-04-2006-NA-PET-CTGanzkoerperprimaermitKM-91815,72.7,0.588,True,portal venous or later
+autoPET,PETCT_a22ec7f62b_06-30-2007-NA-PET-CTGanzkoerperprimaermitKM-42389,72.97,1.487,True,portal venous or later
+autoPET,PETCT_a82f03863a_03-19-2007-NA-PET-CTGanzkoerperprimaermitKM-75117,76.08,1.062,True,portal venous or later
+autoPET,PETCT_ae6a37a9d6_02-18-2006-NA-PET-CTGanzkoerpernativ-18818,0.46,0.488,True,unenhanced
+autoPET,PETCT_b2f82ed4b9_04-17-2003-NA-PET-CTGanzkoerperprimaermitKM-26753,68.79,0.588,True,portal venous or later
+autoPET,PETCT_b66ba83594_03-13-2003-NA-PET-CTGanzkoerperprimaermitKM-23908,72.82,1.032,True,portal venous or later
+autoPET,PETCT_be0d3c767e_05-29-2006-NA-PET-CTGanzkoerpernativ-57783,0.37,0.201,True,unenhanced
+autoPET,PETCT_c395306306_08-24-2002-NA-PET-CTGanzkoerperprimaermitKM-04652,75.83,2.568,True,portal venous or later
+autoPET,PETCT_ca89066e44_08-11-2005-NA-PET-CTGanzkoerperprimaermitKM-64009,69.31,1.261,True,portal venous or later
+autoPET,PETCT_d0086487f4_04-10-2003-NA-PET-CTTeilkoerperprimaermitKM-03424,76.71,1.185,False,portal venous or later
+autoPET,PETCT_d4a08e4bde_03-16-2006-NA-PET-CTGanzkoerperprimaermitKM-65529,66.05,1.132,True,portal venous or later
+autoPET,PETCT_d6de1252d9_05-13-2007-NA-PET-CTGanzkoerperprimaermitKM-37054,72.39,2.521,True,portal venous or later
+autoPET,PETCT_dd8f9f217c_02-15-2004-NA-PET-CTGanzkoerperprimaermitKM-50103,73.94,1.192,True,portal venous or later
+autoPET,PETCT_e37d5b9bc2_12-10-2004-NA-PET-CTGanzkoerperprimaermitKM-00773,70.92,1.327,True,portal venous or later
+autoPET,PETCT_e9be8ec30f_12-12-2002-NA-PET-CTGanzkoerperprimaermitKM-29714,75.63,1.669,True,portal venous or later
+autoPET,PETCT_ef9d41b836_05-21-2001-NA-PET-CTGanzkoerperprimaermitKM-39055,73.53,1.296,True,portal venous or later
+autoPET,PETCT_f603eeceba_03-17-2003-NA-PET-CTGanzkoerperprimaermitKM-29929,69.99,0.655,True,portal venous or later
+autoPET,PETCT_fde66dd53a_12-22-2005-NA-PET-CTGanzkoerperprimaermitKM-79975,64.94,0.941,True,portal venous or later
+AMOS,amos_0021,73.17,1.446,False,portal venous or later
+AMOS,amos_0045,0.11,0.319,False,unenhanced
+AMOS,amos_0069,43.22,1.999,False,late arterial
+AMOS,amos_0094,8.2,3.459,False,unenhanced
+AMOS,amos_0119,33.99,2.396,False,late arterial
+AMOS,amos_0144,48.59,4.125,False,late arterial
+AMOS,amos_0168,77.27,1.059,False,portal venous or later
+AMOS,amos_0192,27.74,1.552,False,early arterial
+AMOS,amos_0216,42.79,3.669,False,late arterial
+AMOS,amos_0240,0.59,0.643,False,unenhanced
+AMOS,amos_0264,-0.44,0.485,False,unenhanced
+AMOS,amos_0289,74.48,0.938,False,portal venous or later
+AMOS,amos_0314,68.37,0.617,False,portal venous or later
+AMOS,amos_0338,8.38,2.472,False,unenhanced
+AMOS,amos_0362,7.23,7.696,False,unenhanced
+AMOS,amos_0386,2.51,2.957,False,unenhanced
+AMOS,amos_0410,-0.22,0.267,False,unenhanced
+AMOS,amos_0434,0.11,0.426,False,unenhanced
+AMOS,amos_0460,76.38,0.19,False,portal venous or later
+AMOS,amos_0484,28.95,1.115,False,early arterial
+SAROS,case_008,56.96,16.697,False,late arterial
+SAROS,case_033,77.86,2.374,False,portal venous or later
+SAROS,case_058,71.84,1.046,False,portal venous or later
+SAROS,case_083,74.21,2.895,False,portal venous or later
+SAROS,case_108,83.58,2.163,False,portal venous or later
+SAROS,case_134,54.69,17.173,False,late arterial
+SAROS,case_163,85.74,1.988,False,portal venous or later
+SAROS,case_195,59.89,13.258,False,late arterial
+SAROS,case_222,77.62,2.07,False,portal venous or later
+SAROS,case_247,66.68,0.8,False,portal venous or later
+SAROS,case_275,68.36,4.562,False,portal venous or later
+SAROS,case_605,5.7,2.925,True,unenhanced
+SAROS,case_648,-0.36,0.174,True,unenhanced
+SAROS,case_700,-0.38,0.518,True,unenhanced
+SAROS,case_741,-0.13,0.271,True,unenhanced
+SAROS,case_816,0.27,0.137,True,unenhanced
+SAROS,case_897,0.19,0.29,True,unenhanced
+autoPET,PETCT_072833774e_07-23-2006-NA-PET-CTTeilkoerperprimaermitKM-84430,73.63,0.963,False,portal venous or later
+autoPET,PETCT_0fa313309d_10-03-2005-NA-PET-CTGanzkoerperprimaermitKM-74496,72.89,1.169,True,portal venous or later
+autoPET,PETCT_15f4b7254f_10-11-2003-NA-PET-CTGanzkoerperprimaermitKM-99526,73.16,0.635,True,portal venous or later
+autoPET,PETCT_1a90052cb2_09-06-2003-NA-PET-CTGanzkoerperprimaermitKM-80674,71.98,3.291,True,portal venous or later
+autoPET,PETCT_223f70f0b0_11-29-2003-NA-PET-CTGanzkoerperprimaermitKM-10527,73.21,1.238,True,portal venous or later
+autoPET,PETCT_2922971d0f_07-19-2003-NA-PET-CTGanzkoerperprimaermitKM-78645,71.36,0.693,True,portal venous or later
+autoPET,PETCT_302613f9a5_04-06-2007-NA-PET-CTGanzkoerpernativ-59045,0.52,0.476,True,unenhanced
+autoPET,PETCT_36d8219e3f_02-09-2006-NA-PET-CTGanzkoerperprimaermitKM-44599,86.12,2.055,True,portal venous or later
+autoPET,PETCT_3ba0277c0c_04-26-2007-NA-PET-CTGanzkoerperprimaermitKM-46623,73.19,0.891,True,portal venous or later
+autoPET,PETCT_411801de5a_08-25-2002-NA-PET-CTGanzkoerperprimaermitKM-89775,73.44,2.038,True,portal venous or later
+autoPET,PETCT_456e6f9dc2_07-28-2005-NA-PET-CTGanzkoerperprimaermitKM-82544,68.92,0.77,True,portal venous or later
+autoPET,PETCT_4c670a5445_06-22-2001-NA-PET-CTGanzkoerperprimaermitKM-19705,77.75,4.591,True,portal venous or later
+autoPET,PETCT_5420205a5f_12-07-2006-NA-PET-CTGanzkoerperprimaermitKM-99033,76.84,1.796,True,portal venous or later
+autoPET,PETCT_595975bc57_03-10-2006-NA-PET-CTGanzkoerperprimaermitKM-47727,72.48,3.422,True,portal venous or later
+autoPET,PETCT_5e81863014_10-18-2002-NA-PET-CTGanzkoerperprimaermitKM-56073,74.22,3.233,True,portal venous or later
+autoPET,PETCT_62b114e09b_06-09-2003-NA-PET-CTGanzkoerperprimaermitKM-80184,70.07,0.952,True,portal venous or later
+autoPET,PETCT_68ef307665_05-16-2003-NA-PET-CTGanzkoerperprimaermitKM-38550,72.65,2.842,True,portal venous or later
+autoPET,PETCT_7094acd4c0_08-23-2001-NA-PET-CTGanzkoerperprimaermitKM-28070,71.29,1.812,True,portal venous or later
+autoPET,PETCT_777fa0ba88_04-07-2003-NA-PET-CTTeilkoerperprimaermitKM-31863,74.69,0.755,True,portal venous or later
+autoPET,PETCT_7cfaf65584_10-28-2006-NA-PET-CTGanzkoerperprimaermitKM-65508,76.44,1.286,True,portal venous or later
+autoPET,PETCT_824c6a0014_12-18-2005-NA-PET-CTGanzkoerperprimaermitKM-51928,76.76,0.945,True,portal venous or later
+autoPET,PETCT_8b14e6a819_01-29-2006-NA-PET-CTGanzkoerperprimaermitKM-76427,65.54,1.169,True,portal venous or later
+autoPET,PETCT_92c5c944a5_07-15-2002-NA-PET-CTGanzkoerperprimaermitKM-02737,76.38,0.561,True,portal venous or later
+autoPET,PETCT_98cd91d44e_09-06-2003-NA-PET-CTGanzkoerperprimaermitKM-87006,73.38,1.467,True,portal venous or later
+autoPET,PETCT_9c68e484a7_08-14-2003-NA-PET-CTGanzkoerperprimaermitKM-11439,70.43,0.423,True,portal venous or later
+autoPET,PETCT_a25083ff81_08-28-2003-NA-PET-CTGanzkoerperprimaermitKM-20379,74.41,0.986,True,portal venous or later
+autoPET,PETCT_a86b2dc6ce_10-14-2002-NA-PET-CTGanzkoerperprimaermitKM-74189,69.13,0.988,True,portal venous or later
+autoPET,PETCT_ae6a37a9d6_08-18-2005-NA-PET-CTGanzkoerpernativ-80520,1.83,2.628,True,unenhanced
+autoPET,PETCT_b2f82ed4b9_11-11-2002-NA-UnspecifiedCTABDOMEN-06609,69.05,0.677,True,portal venous or later
+autoPET,PETCT_b6a1ee33ef_10-24-2005-NA-PET-CTGanzkoerperprimaermitKM-43915,70.52,1.084,True,portal venous or later
+autoPET,PETCT_be3e55a32f_04-05-2001-NA-PET-CTGanzkoerperprimaermitKM-98009,79.8,3.012,True,portal venous or later
+autoPET,PETCT_c3cc732d95_07-21-2005-NA-PET-CTGanzkoerperprimaermitKM-95170,75.59,2.308,True,portal venous or later
+autoPET,PETCT_ca9570a0eb_09-28-2002-NA-PET-CTGanzkoerperprimaermitKM-61774,71.19,0.703,True,portal venous or later
+autoPET,PETCT_d098458d29_08-01-2003-NA-PET-CTGanzkoerperprimaermitKM-08899,83.52,2.567,True,portal venous or later
+autoPET,PETCT_d4b2ff9721_12-16-2001-NA-PET-CTGanzkoerperprimaermitKM-64899,81.49,1.003,True,portal venous or later
+autoPET,PETCT_d7ca3d4aaa_07-05-2003-NA-PET-CTGanzkoerpernativ-84250,0.25,0.076,True,unenhanced
+autoPET,PETCT_dd975744e7_09-23-2001-NA-PET-CTGanzkoerpernativu.mitKM-63221,70.44,1.671,True,portal venous or later
+autoPET,PETCT_e44480b9b8_05-26-2002-NA-PET-CTGanzkoerperprimaermitKM-00331,72.16,0.905,True,portal venous or later
+autoPET,PETCT_e9e1a391b5_10-11-2001-NA-PET-CTGanzkoerperprimaermitKM-59356,75.46,0.981,True,portal venous or later
+autoPET,PETCT_efd619ecbf_02-23-2003-NA-PET-CTGanzkoerperprimaermitKM-27081,73.55,0.999,True,portal venous or later
+autoPET,PETCT_f60ea3abc5_05-03-2003-NA-PET-CTGanzkoerperprimaermitKM-12218,69.57,1.276,True,portal venous or later
+autoPET,PETCT_fde79b6aa9_02-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88403,69.41,0.913,True,portal venous or later
+AMOS,amos_0022,0.17,0.133,False,unenhanced
+AMOS,amos_0046,-0.03,0.32,False,unenhanced
+AMOS,amos_0070,-0.04,0.21,False,unenhanced
+AMOS,amos_0095,14.89,9.31,False,early arterial
+AMOS,amos_0120,6.79,2.993,False,unenhanced
+AMOS,amos_0145,-0.15,0.306,False,unenhanced
+AMOS,amos_0169,31.36,2.198,False,late arterial
+AMOS,amos_0193,72.03,1.104,False,portal venous or later
+AMOS,amos_0217,28.9,2.066,False,early arterial
+AMOS,amos_0241,70.65,0.523,False,portal venous or later
+AMOS,amos_0265,-0.0,0.165,False,unenhanced
+AMOS,amos_0290,50.63,1.875,False,late arterial
+AMOS,amos_0315,67.96,1.352,False,portal venous or later
+AMOS,amos_0339,-0.41,0.465,False,unenhanced
+AMOS,amos_0363,5.77,2.876,False,unenhanced
+AMOS,amos_0387,0.16,0.148,False,unenhanced
+AMOS,amos_0411,42.89,3.385,False,late arterial
+AMOS,amos_0435,0.54,0.781,False,unenhanced
+AMOS,amos_0461,29.74,1.868,False,early arterial
+AMOS,amos_0485,5.94,2.521,False,unenhanced
+SAROS,case_009,43.7,2.796,False,late arterial
+SAROS,case_034,61.53,10.295,False,portal venous or later
+SAROS,case_059,75.52,0.948,False,portal venous or later
+SAROS,case_084,79.6,1.093,False,portal venous or later
+SAROS,case_109,62.72,5.181,False,portal venous or later
+SAROS,case_135,77.92,8.445,False,portal venous or later
+SAROS,case_165,70.11,1.221,False,portal venous or later
+SAROS,case_196,56.21,2.389,False,late arterial
+SAROS,case_223,36.27,2.192,False,late arterial
+SAROS,case_248,77.46,1.247,False,portal venous or later
+SAROS,case_278,67.56,5.09,False,portal venous or later
+SAROS,case_607,8.28,2.696,True,unenhanced
+SAROS,case_651,-0.43,0.609,True,unenhanced
+SAROS,case_703,0.05,0.627,True,unenhanced
+SAROS,case_742,0.24,0.674,True,unenhanced
+SAROS,case_820,71.36,0.705,True,portal venous or later
+autoPET,PETCT_0011f3deaf_03-23-2003-NA-PET-CTGanzkoerperprimaermitKM-10445,69.55,1.007,True,portal venous or later
+autoPET,PETCT_07574bfa00_04-20-2003-NA-PET-CTGanzkoerperprimaermitKM-91235,75.73,0.645,True,portal venous or later
+autoPET,PETCT_1019ae8551_04-06-2007-NA-PET-CTGanzkoerperprimaermitKM-62131,79.37,1.526,True,portal venous or later
+autoPET,PETCT_16cdbc8689_07-15-2005-NA-PET-CTGanzkoerperprimaermitKM-33251,73.34,0.653,True,portal venous or later
+autoPET,PETCT_1ac497ed9d_10-28-2004-NA-PET-CTGanzkoerperprimaermitKM-22078,70.43,0.222,True,portal venous or later
+autoPET,PETCT_22d07bdc49_01-05-2003-NA-PET-CTGanzkoerperprimaermitKM-77260,67.0,0.906,True,portal venous or later
+autoPET,PETCT_2946d59a94_11-06-2006-NA-PET-CTGanzkoerpernativ-66800,0.23,0.082,True,unenhanced
+autoPET,PETCT_30287f520f_11-23-2003-NA-PET-CTGanzkoerperprimaermitKM-15029,70.3,3.069,True,portal venous or later
+autoPET,PETCT_3708f576ec_03-08-2002-NA-PET-CTGanzkoerperprimaermitKM-02034,75.31,1.056,True,portal venous or later
+autoPET,PETCT_3bce0eb7aa_06-03-2007-NA-PET-CTGanzkoerperprimaermitKM-45104,78.4,2.432,True,portal venous or later
+autoPET,PETCT_41472f5ce9_03-16-2003-NA-PET-CTGanzkoerperprimaermitKM-95962,68.6,0.8,True,portal venous or later
+autoPET,PETCT_465176d213_05-16-2002-NA-PET-CTGanzkoerperprimaermitKM-77090,69.7,0.845,True,portal venous or later
+autoPET,PETCT_4c75fa4a5d_04-19-2001-NA-PET-CTGanzkoerperprimaermitKM-33664,75.94,0.512,True,portal venous or later
+autoPET,PETCT_544676de40_03-23-2007-NA-PET-CTGanzkoerperprimaermitKM-57333,70.82,2.504,True,portal venous or later
+autoPET,PETCT_59e6d1de22_08-06-2005-NA-PET-CTGanzkoerperprimaermitKM-59516,75.8,1.256,True,portal venous or later
+autoPET,PETCT_5e8b013935_12-16-2001-NA-PET-CTGanzkoerperprimaermitKM-57206,75.78,0.777,True,portal venous or later
+autoPET,PETCT_62ced197ca_04-14-2003-NA-PET-CTGanzkoerperprimaermitKM-61481,73.4,1.698,True,portal venous or later
+autoPET,PETCT_68f73c4518_11-13-2004-NA-PET-CTGanzkoerperprimaermitKM-36034,69.85,1.35,True,portal venous or later
+autoPET,PETCT_7147385005_05-09-2002-NA-PET-CTGanzkoerperprimaermitKM-92807,71.06,2.366,True,portal venous or later
+autoPET,PETCT_777fa0ba88_11-04-2002-NA-PET-CTTeilkoerperprimaermitKM-03413,69.03,0.951,False,portal venous or later
+autoPET,PETCT_7cfd708a53_06-17-2005-NA-PET-CTGanzkoerperprimaermitKM-72140,73.32,3.457,True,portal venous or later
+autoPET,PETCT_8311aeddb9_11-13-2003-NA-PET-CTGanzkoerperprimaermitKM-31618,77.18,2.01,True,portal venous or later
+autoPET,PETCT_8b40e356dc_06-18-2007-NA-PET-CTGanzkoerpernativu.mitKM-04076,80.02,1.666,True,portal venous or later
+autoPET,PETCT_93132553f6_08-12-2002-NA-PET-CTGanzkoerperprimaermitKM-51100,63.06,1.493,True,portal venous or later
+autoPET,PETCT_9902caa7ec_08-13-2006-NA-PET-CTGanzkoerperprimaermitKM-17819,74.84,1.308,True,portal venous or later
+autoPET,PETCT_9c8842d12e_01-25-2004-NA-PET-CTGanzkoerperprimaermitKM-69216,69.07,1.553,True,portal venous or later
+autoPET,PETCT_a2676f03c0_05-09-2003-NA-PET-CTGanzkoerperprimaermitKM-90793,69.76,1.559,True,portal venous or later
+autoPET,PETCT_a86b3fad40_07-18-2003-NA-PET-CTGanzkoerperprimaermitKM-17795,68.01,0.637,True,portal venous or later
+autoPET,PETCT_ae6a37a9d6_09-13-2003-NA-PET-CTGanzkoerpernativ-87760,1.77,2.742,True,unenhanced
+autoPET,PETCT_b327726c24_08-27-2000-NA-PET-CTGanzkoerperprimaermitKM-56109,66.67,1.171,True,portal venous or later
+autoPET,PETCT_b6a3c72db6_07-13-2002-NA-PET-CTGanzkoerperprimaermitKM-50469,71.95,0.825,True,portal venous or later
+autoPET,PETCT_bef465b4ad_05-04-2007-NA-PET-CTGanzkoerperprimaermitKM-73031,70.85,0.783,True,portal venous or later
+autoPET,PETCT_c4a686881e_04-23-1999-NA-PET-CTGanzkoerperprimaermitKM-83878,73.79,1.932,True,portal venous or later
+autoPET,PETCT_caae8d63f0_01-26-2004-NA-PET-CTGanzkoerperprimaermitKM-22032,71.93,3.783,True,portal venous or later
+autoPET,PETCT_d0ea6c975f_10-11-2002-NA-PET-CTGanzkoerperprimaermitKM-09558,69.45,1.009,True,portal venous or later
+autoPET,PETCT_d4d3d7dfc1_09-12-2005-NA-PET-CTGanzkoerperprimaermitKM-74897,69.43,0.725,True,portal venous or later
+autoPET,PETCT_d8a92bafe3_03-18-2007-NA-PET-CTGanzkoerperprimaermitKM-39181,72.87,1.35,True,portal venous or later
+autoPET,PETCT_ddbb3c69f0_08-11-2003-NA-PET-CTGanzkoerperprimaermitKM-00479,74.25,0.598,True,portal venous or later
+autoPET,PETCT_e4712dc58c_02-12-1999-NA-PET-CTGanzkoerperprimaermitKM-56899,78.31,1.266,True,portal venous or later
+autoPET,PETCT_e9feb1135e_07-01-2005-NA-PET-CTGanzkoerperprimaermitKM-42484,73.06,1.125,True,portal venous or later
+autoPET,PETCT_f01e83894d_03-24-2005-NA-PET-CTGanzkoerperprimaermitKM-61290,73.01,0.957,True,portal venous or later
+autoPET,PETCT_f6295a93a6_10-09-2006-NA-PET-CTGanzkoerperprimaermitKM-47400,72.91,1.5,True,portal venous or later
+autoPET,PETCT_fde79b6aa9_05-09-2005-NA-PET-CTGanzkoerperprimaermitKM-13154,66.65,1.085,True,portal venous or later
+AMOS,amos_0023,50.39,4.526,False,late arterial
+AMOS,amos_0047,-0.03,0.496,False,unenhanced
+AMOS,amos_0071,47.5,4.877,False,late arterial
+AMOS,amos_0096,43.3,2.594,False,late arterial
+AMOS,amos_0121,32.75,0.695,False,late arterial
+AMOS,amos_0146,63.38,4.323,False,portal venous or later
+AMOS,amos_0170,38.1,1.955,False,late arterial
+AMOS,amos_0194,0.15,1.158,False,unenhanced
+AMOS,amos_0218,0.33,0.452,False,unenhanced
+AMOS,amos_0242,31.34,0.935,False,late arterial
+AMOS,amos_0266,-0.13,0.303,False,unenhanced
+AMOS,amos_0291,0.02,1.295,False,unenhanced
+AMOS,amos_0316,0.96,0.701,False,unenhanced
+AMOS,amos_0340,30.24,1.217,False,late arterial
+AMOS,amos_0364,-0.35,0.249,False,unenhanced
+AMOS,amos_0388,0.03,0.153,False,unenhanced
+AMOS,amos_0412,69.87,1.417,False,portal venous or later
+AMOS,amos_0436,73.64,2.207,False,portal venous or later
+AMOS,amos_0462,35.75,2.239,False,late arterial
+AMOS,amos_0486,80.76,1.486,False,portal venous or later
+SAROS,case_010,45.84,8.105,False,late arterial
+SAROS,case_035,64.2,1.853,False,portal venous or later
+SAROS,case_060,74.8,1.64,False,portal venous or later
+SAROS,case_085,66.15,1.194,False,portal venous or later
+SAROS,case_110,44.95,1.7,False,late arterial
+SAROS,case_137,74.13,1.62,False,portal venous or later
+SAROS,case_166,65.96,10.063,False,portal venous or later
+SAROS,case_198,73.19,3.01,False,portal venous or later
+SAROS,case_224,53.92,6.252,False,late arterial
+SAROS,case_251,77.96,1.147,False,portal venous or later
+SAROS,case_279,79.64,3.504,False,portal venous or later
+SAROS,case_608,-0.14,0.42,True,unenhanced
+SAROS,case_652,0.04,0.063,True,unenhanced
+SAROS,case_704,0.27,0.173,True,unenhanced
+SAROS,case_743,-1.81,1.654,True,unenhanced
+SAROS,case_827,1.28,0.68,True,unenhanced
+autoPET,PETCT_01140d52d8_08-13-2005-NA-PET-CTGanzkoerperprimaermitKM-56839,77.49,0.803,True,portal venous or later
+autoPET,PETCT_07b7e9abfc_02-10-2003-NA-PET-CTGanzkoerpernativ-08717,6.1,3.905,True,unenhanced
+autoPET,PETCT_108c1763d4_09-30-2004-NA-PET-CTGanzkoerperprimaermitKM-86848,70.47,0.933,True,portal venous or later
+autoPET,PETCT_173b804eda_10-11-2004-NA-PET-CTGanzkoerpernativ-64205,-0.14,0.215,True,unenhanced
+autoPET,PETCT_1b199d094d_03-16-2002-NA-PET-CTGanzkoerperprimaermitKM-32644,71.16,1.47,True,portal venous or later
+autoPET,PETCT_234f8427c0_12-03-2005-NA-PET-CTGanzkoerperprimaermitKM-49172,71.89,1.052,True,portal venous or later
+autoPET,PETCT_29ab45ef17_06-27-2002-NA-PET-CTGanzkoerperprimaermitKM-40288,76.56,2.369,True,portal venous or later
+autoPET,PETCT_3049d4f1a4_02-24-2002-NA-PET-CTGanzkoerperprimaermitKM-94895,80.04,3.097,True,portal venous or later
+autoPET,PETCT_372746cc99_07-15-2006-NA-PET-CTGanzkoerperprimaermitKM-08738,58.21,14.865,True,late arterial
+autoPET,PETCT_3c3050f75e_09-05-2002-NA-PET-CTGanzkoerperprimaermitKM-31873,67.44,1.136,True,portal venous or later
+autoPET,PETCT_416d3b9b78_08-14-2006-NA-PET-CTGanzkoerperprimaermitKM-17835,82.97,1.504,True,portal venous or later
+autoPET,PETCT_46ee4ddd68_03-19-2007-NA-PET-CTGanzkoerperprimaermitKM-86763,76.63,0.92,True,portal venous or later
+autoPET,PETCT_4c9e7be363_09-17-2000-NA-PET-CTGanzkoerperprimaermitKM-90419,65.41,3.061,True,portal venous or later
+autoPET,PETCT_544676de40_07-03-2005-NA-PET-CTGanzkoerperprimaermitKM-95400,73.48,1.13,True,portal venous or later
+autoPET,PETCT_5a274a0f26_11-08-2004-NA-PET-CTGanzkoerperprimaermitKM-16422,68.27,0.609,True,portal venous or later
+autoPET,PETCT_5ef99b0b6b_09-07-2000-NA-PET-CTGanzkoerperprimaermitKM-44649,72.99,0.982,True,portal venous or later
+autoPET,PETCT_631b419cef_11-23-2006-NA-PET-CTGanzkoerperprimaermitKM-73635,64.4,1.928,True,portal venous or later
+autoPET,PETCT_69606f6a25_08-13-2006-NA-PET-CTGanzkoerperprimaermitKM-06412,74.57,1.428,True,portal venous or later
+autoPET,PETCT_71ac560ffe_03-19-2007-NA-PET-CTGanzkoerperprimaermitKM-20185,70.24,0.916,True,portal venous or later
+autoPET,PETCT_7785c10e91_12-15-2006-NA-PET-CTGanzkoerperprimaermitKM-36884,66.77,0.991,True,portal venous or later
+autoPET,PETCT_7d01eb835d_03-31-2002-NA-PET-CTGanzkoerperprimaermitKM-36135,73.44,1.075,True,portal venous or later
+autoPET,PETCT_8311aeddb9_12-16-2005-NA-PET-CTGanzkoerperprimaermitKM-57155,68.13,1.405,True,portal venous or later
+autoPET,PETCT_8b714a64e7_05-17-2007-NA-PET-CTGanzkoerperprimaermitKM-38953,62.9,1.046,True,portal venous or later
+autoPET,PETCT_93bea242d1_07-25-2002-NA-PET-CTGanzkoerperprimaermitKM-35614,75.94,1.854,True,portal venous or later
+autoPET,PETCT_993d40ea7e_12-25-2005-NA-PET-CTGanzkoerperprimaermitKM-79346,68.11,0.432,True,portal venous or later
+autoPET,PETCT_9c9a347388_09-09-2000-NA-PET-CTGanzkoerperprimaermitKM-73640,75.11,0.879,True,portal venous or later
+autoPET,PETCT_a29cae0316_06-29-2006-NA-PET-CTGanzkoerperprimaermitKM-04681,76.82,2.67,True,portal venous or later
+autoPET,PETCT_a87dda9193_01-26-2003-NA-PET-CTGanzkoerperprimaermitKM-56863,71.01,1.561,True,portal venous or later
+autoPET,PETCT_ae6a37a9d6_09-15-2002-NA-PET-CTGanzkoerpernativ-25113,0.23,0.301,True,unenhanced
+autoPET,PETCT_b3d4773f85_11-04-2000-NA-PET-CTGanzkoerperprimaermitKM-03046,73.74,3.819,True,portal venous or later
+autoPET,PETCT_b6fc20942c_12-28-2001-NA-PET-CTGanzkoerperprimaermitKM-65823,75.47,1.55,True,portal venous or later
+autoPET,PETCT_bf178a41b2_06-08-2002-NA-PET-CTGanzkoerperprimaermitKM-45943,74.39,3.472,True,portal venous or later
+autoPET,PETCT_c517c47bed_02-06-2003-NA-PET-CTGanzkoerperprimaermitKM-36150,76.78,1.397,True,portal venous or later
+autoPET,PETCT_cab58c1fee_03-19-2007-NA-PET-CTGanzkoerperprimaermitKM-35336,75.68,1.562,True,portal venous or later
+autoPET,PETCT_d103e57f0e_12-12-2002-NA-PET-CTGanzkoerperprimaermitKM-63742,75.13,2.677,True,portal venous or later
+autoPET,PETCT_d4f3375362_05-27-2005-NA-PET-CTGanzkoerpernativ-17066,0.22,0.102,True,unenhanced
+autoPET,PETCT_d8d9e52cd5_03-13-2005-NA-PET-CTGanzkoerperprimaermitKM-84919,68.22,0.966,True,portal venous or later
+autoPET,PETCT_ddca6cfba6_02-27-2004-NA-PET-CTGanzkoerperprimaermitKM-47148,75.51,1.952,True,portal venous or later
+autoPET,PETCT_e4749cda88_11-03-2005-NA-PET-CTGanzkoerperprimaermitKM-34566,72.45,1.163,True,portal venous or later
+autoPET,PETCT_e9feb1135e_09-09-2005-NA-PET-CTGanzkoerperprimaermitKM-13606,72.38,0.621,True,portal venous or later
+autoPET,PETCT_f068e22258_05-14-2007-NA-PET-CTGanzkoerperprimaermitKM-71238,70.23,3.102,True,portal venous or later
+autoPET,PETCT_f637b5930b_07-27-2003-NA-PET-CTGanzkoerpernativu.mitKM-06338,69.68,0.646,True,portal venous or later
+autoPET,PETCT_fde79b6aa9_08-16-2003-NA-PET-CTGanzkoerperprimaermitKM-88178,68.95,2.895,True,portal venous or later
+AMOS,amos_0024,76.79,0.997,False,portal venous or later
+AMOS,amos_0048,0.24,0.135,False,unenhanced
+AMOS,amos_0072,-0.15,0.485,False,unenhanced
+AMOS,amos_0097,75.17,2.115,False,portal venous or later
+AMOS,amos_0122,8.61,3.59,False,unenhanced
+AMOS,amos_0147,-0.33,0.57,False,unenhanced
+AMOS,amos_0171,-0.19,0.347,False,unenhanced
+AMOS,amos_0195,33.62,2.766,False,late arterial
+AMOS,amos_0219,-0.3,0.21,False,unenhanced
+AMOS,amos_0243,78.15,1.451,False,portal venous or later
+AMOS,amos_0267,67.62,0.906,False,portal venous or later
+AMOS,amos_0292,0.13,0.583,False,unenhanced
+AMOS,amos_0317,69.98,1.327,False,portal venous or later
+AMOS,amos_0341,38.74,2.946,False,late arterial
+AMOS,amos_0365,-0.08,0.654,False,unenhanced
+AMOS,amos_0389,-0.04,0.114,False,unenhanced
+AMOS,amos_0413,30.63,1.172,False,late arterial
+AMOS,amos_0437,69.16,1.262,False,portal venous or later
+AMOS,amos_0463,9.6,6.703,False,unenhanced
+AMOS,amos_0487,51.13,1.23,False,late arterial
+SAROS,case_011,79.44,2.737,False,portal venous or later
+SAROS,case_036,39.05,22.565,False,late arterial
+SAROS,case_061,71.73,0.598,False,portal venous or later
+SAROS,case_086,75.23,1.13,False,portal venous or later
+SAROS,case_112,66.67,2.597,False,portal venous or later
+SAROS,case_138,79.98,2.565,False,portal venous or later
+SAROS,case_167,57.73,3.241,False,late arterial
+SAROS,case_199,52.22,17.593,False,late arterial
+SAROS,case_225,80.23,1.058,False,portal venous or later
+SAROS,case_253,73.41,2.848,False,portal venous or later
+SAROS,case_280,69.45,6.278,False,portal venous or later
+SAROS,case_609,-0.0,0.61,True,unenhanced
+SAROS,case_654,-0.3,0.269,True,unenhanced
+SAROS,case_707,-0.05,0.468,True,unenhanced
+SAROS,case_744,0.14,0.186,True,unenhanced
+SAROS,case_831,3.59,2.288,True,unenhanced
+autoPET,PETCT_0117d7f11f_09-13-2001-NA-PET-CTGanzkoerperprimaermitKM-68547,73.83,1.861,True,portal venous or later
+autoPET,PETCT_07fec0d985_05-04-2006-NA-PET-CTGanzkoerperprimaermitKM-11312,72.58,0.559,True,portal venous or later
+autoPET,PETCT_119165872d_02-12-2005-NA-PET-CTGanzkoerperprimaermitKM-05102,76.25,0.709,True,portal venous or later
+autoPET,PETCT_176bdc5388_06-22-2006-NA-PET-CTGanzkoerperprimaermitKM-71560,68.41,1.16,True,portal venous or later
+autoPET,PETCT_1b1bdfc35b_10-29-2000-NA-PET-CTGanzkoerperprimaermitKM-59300,78.44,1.232,True,portal venous or later
+autoPET,PETCT_234f8427c0_12-09-2004-NA-PET-CTGanzkoerperprimaermitKM-25891,68.39,0.95,True,portal venous or later
+autoPET,PETCT_29b372cb99_11-17-2006-NA-PET-CTGanzkoerperprimaermitKM-23417,67.47,1.395,True,portal venous or later
+autoPET,PETCT_30c4b7062b_01-18-2001-NA-PET-CTGanzkoerperprimaermitKM-73893,74.43,1.852,True,portal venous or later
+autoPET,PETCT_37472e737f_06-20-2003-NA-PET-CTGanzkoerperprimaermitKM-10464,73.31,1.286,True,portal venous or later
+autoPET,PETCT_3c3ee87fc6_06-13-2003-NA-PET-CTGanzkoerpernativ-08758,3.48,2.361,True,unenhanced
+autoPET,PETCT_41bd54f97a_03-25-2007-NA-PET-CTGanzkoerperprimaermitKM-02055,64.44,1.801,True,portal venous or later
+autoPET,PETCT_474d7af918_12-09-2004-NA-PET-CTGanzkoerperprimaermitKM-66154,72.29,0.847,True,portal venous or later
+autoPET,PETCT_4cb875dc0b_01-13-2005-NA-PET-CTGanzkoerperprimaermitKM-53555,71.18,1.616,True,portal venous or later
+autoPET,PETCT_544676de40_12-15-2005-NA-PET-CTGanzkoerperprimaermitKM-44814,72.15,1.138,True,portal venous or later
+autoPET,PETCT_5a58935b68_12-06-2002-NA-PET-CTGanzkoerperprimaermitKM-24073,74.02,1.308,True,portal venous or later
+autoPET,PETCT_5f569fb737_09-12-2002-NA-PET-CTGanzkoerperprimaermitKM-70669,71.06,3.449,True,portal venous or later
+autoPET,PETCT_63464433c8_01-04-2003-NA-PET-CTGanzkoerperprimaermitKM-02056,70.38,1.295,True,portal venous or later
+autoPET,PETCT_69aa8dbfd2_05-24-2003-NA-PET-CTTeilkoerpernativ-05834,-0.33,0.284,False,unenhanced
+autoPET,PETCT_71ae114917_04-13-2003-NA-PET-CTGanzkoerperprimaermitKM-89747,69.51,0.518,True,portal venous or later
+autoPET,PETCT_77bceab232_11-21-2002-NA-PET-CTGanzkoerperprimaermitKM-21240,72.55,1.111,True,portal venous or later
+autoPET,PETCT_7d8aa1e94d_10-04-2002-NA-PET-CTGanzkoerperprimaermitKM-89111,76.29,3.321,True,portal venous or later
+autoPET,PETCT_83e4c5b578_03-11-2006-NA-PET-CTGanzkoerperprimaermitKM-45776,71.07,0.749,True,portal venous or later
+autoPET,PETCT_8b73608326_04-04-2003-NA-PET-CTTeilkoerpernativ-68066,-0.18,0.182,False,unenhanced
+autoPET,PETCT_94962fe878_06-01-2007-NA-PET-CTGanzkoerperprimaermitKM-57422,77.94,0.829,True,portal venous or later
+autoPET,PETCT_997d4ef9a7_07-22-2005-NA-PET-CTGanzkoerperprimaermitKM-14519,68.78,0.463,True,portal venous or later
+autoPET,PETCT_9d6699f215_06-16-2003-NA-PET-CTGanzkoerperprimaermitKM-75688,68.81,0.858,True,portal venous or later
+autoPET,PETCT_a2a68bbe97_08-21-2003-NA-PET-CTGanzkoerpernativu.mitKM-31502,75.74,3.83,True,portal venous or later
+autoPET,PETCT_a8a5e96821_03-11-2005-NA-PET-CTGanzkoerperprimaermitKM-81737,71.13,1.066,True,portal venous or later
+autoPET,PETCT_ae8c77a995_05-18-2007-NA-PET-CTGanzkoerpernativ-79472,0.19,0.497,True,unenhanced
+autoPET,PETCT_b3e923029c_07-19-2003-NA-PET-CTGanzkoerperprimaermitKM-84735,78.38,1.605,True,portal venous or later
+autoPET,PETCT_b79961f3f6_07-07-2007-NA-PET-CTGanzkoerpernativ-20368,0.39,0.205,True,unenhanced
+autoPET,PETCT_bf7652bccc_11-25-2002-NA-PET-CTGanzkoerperprimaermitKM-97622,73.96,2.013,True,portal venous or later
+autoPET,PETCT_c58477f3b4_12-07-2002-NA-PET-CTGanzkoerperprimaermitKM-71683,74.27,1.122,True,portal venous or later
+autoPET,PETCT_cb1f5e74ab_06-14-2001-NA-PET-CTGanzkoerperprimaermitKM-39650,75.09,1.693,True,portal venous or later
+autoPET,PETCT_d1c8141930_06-14-2002-NA-PET-CTGanzkoerperprimaermitKM-89010,83.44,2.187,True,portal venous or later
+autoPET,PETCT_d5103c8fbf_04-14-2006-NA-PET-CTGanzkoerperprimaermitKM-20753,71.98,2.022,True,portal venous or later
+autoPET,PETCT_d8d9e52cd5_05-07-2007-NA-PET-CTGanzkoerperprimaermitKM-13911,67.77,1.509,True,portal venous or later
+autoPET,PETCT_de118d7ab9_06-02-2001-NA-PET-CTGanzkoerperprimaermitKM-18077,77.97,2.778,True,portal venous or later
+autoPET,PETCT_e4e5baf901_02-14-2005-NA-PET-CTGanzkoerperprimaermitKM-75290,70.5,0.549,True,portal venous or later
+autoPET,PETCT_ea051a3e6c_10-22-2004-NA-PET-CTGanzkoerperprimaermitKM-19249,74.3,0.864,True,portal venous or later
+autoPET,PETCT_f082a3d319_11-08-2004-NA-PET-CTGanzkoerperprimaermitKM-31336,72.93,1.404,False,portal venous or later
+autoPET,PETCT_f650c87621_03-11-2005-NA-PET-CTGanzkoerperprimaermitKM-89620,64.99,2.116,True,portal venous or later
+autoPET,PETCT_fe705ea1cc_04-27-2003-NA-UnspecifiedCTABDOMEN-47025,75.49,1.473,True,portal venous or later

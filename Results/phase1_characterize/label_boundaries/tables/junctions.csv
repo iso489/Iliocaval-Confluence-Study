@@ -1,0 +1,56 @@
+junction,grid,events,n,pct,lo,hi,method,gap_mm_median_if_open,before,after,gained,lost,p
+IVC to right iliac vein,native,822,1778,46.23172103,43.84996457,48.60726186,cohort_stratified_participant_percentile,5,,,,,
+IVC to right iliac vein,inference,1050,1778,59.05511811,56.68928847,61.4084507,cohort_stratified_participant_percentile,3,,,,,
+IVC to right iliac vein,inference minus native,228,1778,12.82339708,11.26920888,14.39880107,cohort_stratified_participant_percentile,,46.23172103,59.05511811,229,1,3.722037257e-48
+IVC to left iliac vein minus IVC to right iliac vein,native,26,1778,1.46231721,0.1665695061,2.799591281,cohort_stratified_participant_percentile,,46.23172103,47.69403825,87,61,0.03855605966
+IVC to left iliac vein minus IVC to right iliac vein,inference,-12,1778,-0.6749156355,-1.849879705,0.5099439702,cohort_stratified_participant_percentile,,59.05511811,58.38020247,50,62,0.3783115949
+Superior vena cava to left brachiocephalic vein,native,88,1249,7.045636509,5.590463515,8.612507609,cohort_stratified_participant_percentile,23.70935,,,,,
+Superior vena cava to left brachiocephalic vein,inference,87,1249,6.965572458,5.524419536,8.515853462,cohort_stratified_participant_percentile,23.9061,,,,,
+Superior vena cava to left brachiocephalic vein,inference minus native,-1,1249,-0.08006405124,-0.395256917,0.1620745543,cohort_stratified_participant_percentile,,7.045636509,6.965572458,1,2,0.5637028617
+IVC to left iliac vein minus Superior vena cava to left brachiocephalic vein,native,450,1249,36.02882306,32.79078686,39.29992045,cohort_stratified_participant_percentile,,7.045636509,43.07445957,498,48,9.653096999e-79
+IVC to left iliac vein minus Superior vena cava to left brachiocephalic vein,inference,593,1249,47.47798239,44.12470024,50.73292891,cohort_stratified_participant_percentile,,6.965572458,54.44355484,626,33,4.476144382e-111
+Superior vena cava to right brachiocephalic vein,native,14,1247,1.122694467,0.5640612409,1.744647105,cohort_stratified_participant_percentile,11.28835,,,,,
+Superior vena cava to right brachiocephalic vein,inference,14,1247,1.122694467,0.5640612409,1.744647105,cohort_stratified_participant_percentile,11.2967,,,,,
+Superior vena cava to right brachiocephalic vein,inference minus native,0,1247,0,,,not_estimable,,1.122694467,1.122694467,0,0,
+IVC to left iliac vein minus Superior vena cava to right brachiocephalic vein,native,523,1247,41.94065758,38.9951777,44.77979924,cohort_stratified_participant_percentile,,1.122694467,43.06335204,528,5,1.181614995e-105
+IVC to left iliac vein minus Superior vena cava to right brachiocephalic vein,inference,665,1247,53.32798717,50.32153051,56.2945511,cohort_stratified_participant_percentile,,1.122694467,54.45068164,669,4,5.341796132e-134
+Aorta to left common iliac artery,native,129,1778,7.255343082,6.08992601,8.487914559,cohort_stratified_participant_percentile,72.572,,,,,
+Aorta to left common iliac artery,inference,138,1778,7.761529809,6.557331512,9.014084507,cohort_stratified_participant_percentile,70.47605,,,,,
+Aorta to left common iliac artery,inference minus native,9,1778,0.5061867267,-0.05589793081,1.066816395,cohort_stratified_participant_percentile,,7.255343082,7.761529809,17,8,0.07186063823
+IVC to left iliac vein minus Aorta to left common iliac artery,native,719,1778,40.43869516,37.92909398,42.93785311,cohort_stratified_participant_percentile,,7.255343082,47.69403825,752,33,9.459493174e-138
+IVC to left iliac vein minus Aorta to left common iliac artery,inference,900,1778,50.61867267,48.10054044,53.1496063,cohort_stratified_participant_percentile,,7.761529809,58.38020247,923,23,8.555294816e-178
+Aorta to right common iliac artery,native,113,1774,6.369785795,5.233845173,7.495741056,cohort_stratified_participant_percentile,62.9342,,,,,
+Aorta to right common iliac artery,inference,117,1774,6.595264938,5.464788732,7.744964245,cohort_stratified_participant_percentile,60.1872,,,,,
+Aorta to right common iliac artery,inference minus native,4,1774,0.2254791432,-0.1699716714,0.6253553155,cohort_stratified_participant_percentile,,6.369785795,6.595264938,9,5,0.2850494074
+IVC to left iliac vein minus Aorta to right common iliac artery,native,731,1774,41.20631342,38.74429228,43.69749066,cohort_stratified_participant_percentile,,6.369785795,47.57609921,762,31,9.604728718e-141
+IVC to left iliac vein minus Aorta to right common iliac artery,inference,916,1774,51.63472379,49.15247031,54.14590287,cohort_stratified_participant_percentile,,6.595264938,58.22998873,939,23,6.56650764e-181
+Aorta to brachiocephalic trunk,native,8,1248,0.641025641,0.2390438247,1.116449707,cohort_stratified_participant_percentile,8.93435,,,,,
+Aorta to brachiocephalic trunk,inference,8,1248,0.641025641,0.2390438247,1.116449707,cohort_stratified_participant_percentile,9.23747,,,,,
+Aorta to brachiocephalic trunk,inference minus native,0,1248,0,,,not_estimable,,0.641025641,0.641025641,0,0,
+IVC to left iliac vein minus Aorta to brachiocephalic trunk,native,529,1248,42.38782051,39.5256917,45.26654834,cohort_stratified_participant_percentile,,0.641025641,43.02884615,529,0,5.700291129e-109
+IVC to left iliac vein minus Aorta to brachiocephalic trunk,inference,671,1248,53.76602564,50.84067254,56.70457219,cohort_stratified_participant_percentile,,0.641025641,54.40705128,671,0,6.798277631e-137
+Aorta to left common carotid artery,native,70,1103,6.346328196,4.856094116,7.930720146,cohort_stratified_participant_percentile,3.683965,,,,,
+Aorta to left common carotid artery,inference,78,1103,7.071622847,5.509641873,8.703795133,cohort_stratified_participant_percentile,3.514165,,,,,
+Aorta to left common carotid artery,inference minus native,8,1103,0.725294651,0.2707581227,1.263537906,cohort_stratified_participant_percentile,,6.346328196,7.071622847,8,0,0.004677734981
+IVC to left iliac vein minus Aorta to left common carotid artery,native,385,1103,34.90480508,31.51183971,38.34995467,cohort_stratified_participant_percentile,,6.346328196,41.25113327,423,38,1.775256608e-66
+IVC to left iliac vein minus Aorta to left common carotid artery,inference,504,1103,45.69356301,42.1985172,49.27944015,cohort_stratified_participant_percentile,,7.071622847,52.76518586,543,39,2.111319846e-88
+Aorta to left subclavian artery,native,11,1237,0.8892481811,0.4038772213,1.450472434,cohort_stratified_participant_percentile,16,,,,,
+Aorta to left subclavian artery,inference,12,1237,0.9700889248,0.4811451329,1.542207792,cohort_stratified_participant_percentile,16.777,,,,,
+Aorta to left subclavian artery,inference minus native,1,1237,0.08084074373,0,0.2461033634,cohort_stratified_participant_percentile,,0.8892481811,0.9700889248,1,0,0.3173105079
+IVC to left iliac vein minus Aorta to left subclavian artery,native,519,1237,41.956346,39.10247385,44.78336822,cohort_stratified_participant_percentile,,0.8892481811,42.84559418,523,4,4.757761326e-105
+IVC to left iliac vein minus Aorta to left subclavian artery,inference,660,1237,53.35489086,50.44319098,56.25012776,cohort_stratified_participant_percentile,,0.9700889248,54.32497979,661,1,4.649185552e-134
+"Aorta to left common iliac artery, AMOS",native,74,484,15.2892562,12.35737596,18.767789,Wilson_independent_case_proxies,77.72925,,,,,
+"Aorta to left common iliac artery, AMOS",inference,79,484,16.32231405,13.29732504,19.8776862,Wilson_independent_case_proxies,75.015,,,,,
+"Aorta to left common iliac artery, AMOS",inference minus native,5,484,1.033057851,-0.4132231405,2.685950413,cohort_stratified_participant_percentile,,15.2892562,16.32231405,10,5,0.1967056025
+"IVC to left iliac vein minus Aorta to left common iliac artery, AMOS",native,257,484,53.09917355,48.14049587,57.85123967,cohort_stratified_participant_percentile,,15.2892562,68.38842975,271,14,2.474637696e-52
+"IVC to left iliac vein minus Aorta to left common iliac artery, AMOS",inference,289,484,59.7107438,54.95867769,64.25619835,cohort_stratified_participant_percentile,,16.32231405,76.03305785,297,8,1.652579443e-61
+"Aorta to left common iliac artery, SAROS",native,33,280,11.78571429,8.516322725,16.08947627,Wilson_independent_case_proxies,65.1279,,,,,
+"Aorta to left common iliac artery, SAROS",inference,37,280,13.21428571,9.741168389,17.68310541,Wilson_independent_case_proxies,54.0625,,,,,
+"Aorta to left common iliac artery, SAROS",inference minus native,4,280,1.428571429,-0.3571428571,3.571428571,cohort_stratified_participant_percentile,,11.78571429,13.21428571,6,2,0.1572992071
+"IVC to left iliac vein minus Aorta to left common iliac artery, SAROS",native,103,280,36.78571429,30.71428571,43.21428571,cohort_stratified_participant_percentile,,11.78571429,48.57142857,111,8,3.657499159e-21
+"IVC to left iliac vein minus Aorta to left common iliac artery, SAROS",inference,135,280,48.21428571,41.78571429,54.64285714,cohort_stratified_participant_percentile,,13.21428571,61.42857143,141,6,8.51145257e-29
+"Aorta to left common iliac artery, autoPET",native,22,1014,2.169625247,1.279527559,3.165182987,cohort_stratified_participant_percentile,59.6232,,,,,
+"Aorta to left common iliac artery, autoPET",inference,22,1014,2.169625247,1.279527559,3.165261333,cohort_stratified_participant_percentile,70.48285,,,,,
+"Aorta to left common iliac artery, autoPET",inference minus native,0,1014,0,-0.2944135107,0.2955665025,cohort_stratified_participant_percentile,,2.169625247,2.169625247,1,1,1
+"IVC to left iliac vein minus Aorta to left common iliac artery, autoPET",native,359,1014,35.40433925,32.11813655,38.74501992,cohort_stratified_participant_percentile,,2.169625247,37.5739645,370,11,4.358580867e-68
+"IVC to left iliac vein minus Aorta to left common iliac artery, autoPET",inference,476,1014,46.94280079,43.52575674,50.44337164,cohort_stratified_participant_percentile,,2.169625247,49.11242604,485,9,2.373858539e-91

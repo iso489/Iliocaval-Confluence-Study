@@ -1,0 +1,41 @@
+grid,site,content,examinations,events,n,pct,lo,hi,method
+native,gap,vein-like,167,165,167,98.80239521,96.98795181,100,cohort_stratified_participant_percentile
+native,gap,brighter,167,0,167,0,0,2.22420822,exact_participants
+native,gap,darker,167,2,167,1.19760479,0,3.012048193,cohort_stratified_participant_percentile
+native,gap,fat,167,0,167,0,0,2.22420822,exact_participants
+native,"gap, bridging gap up to 3 mm",vein-like,87,87,87,100,95.8485434,100,exact_participants
+native,"gap, bridging gap up to 3 mm",brighter,87,0,87,0,0,4.151456599,exact_participants
+native,"gap, bridging gap up to 3 mm",darker,87,0,87,0,0,4.151456599,exact_participants
+native,"gap, bridging gap up to 3 mm",fat,87,0,87,0,0,4.151456599,exact_participants
+native,"gap, bridging gap over 3 mm",vein-like,80,78,80,97.5,93.67088608,100,cohort_stratified_participant_percentile
+native,"gap, bridging gap over 3 mm",brighter,80,0,80,0,0,4.619242033,exact_participants
+native,"gap, bridging gap over 3 mm",darker,80,2,80,2.5,0,6.329113924,cohort_stratified_participant_percentile
+native,"gap, bridging gap over 3 mm",fat,80,0,80,0,0,4.619242033,exact_participants
+native,label contact (positive control),vein-like,150,150,150,100,97.43565015,100,exact_participants
+native,label contact (positive control),brighter,150,0,150,0,0,2.564349848,exact_participants
+native,label contact (positive control),darker,150,0,150,0,0,2.564349848,exact_participants
+native,label contact (positive control),fat,150,0,150,0,0,2.564349848,exact_participants
+native,10 mm beside the gap (negative control),vein-like,166,286,540,52.96296296,49.09074259,56.79256702,cohort_stratified_participant_percentile
+native,10 mm beside the gap (negative control),brighter,166,19,540,3.518518519,2.056074766,5.118942724,cohort_stratified_participant_percentile
+native,10 mm beside the gap (negative control),darker,166,185,540,34.25925926,30.2581856,38.40304183,cohort_stratified_participant_percentile
+native,10 mm beside the gap (negative control),fat,166,50,540,9.259259259,7.010982752,11.57327978,cohort_stratified_participant_percentile
+inference,gap,vein-like,210,204,210,97.14285714,94.73684211,99.05660377,cohort_stratified_participant_percentile
+inference,gap,brighter,210,1,210,0.4761904762,0,1.435406699,cohort_stratified_participant_percentile
+inference,gap,darker,210,5,210,2.380952381,0.4784688995,4.7399007,cohort_stratified_participant_percentile
+inference,gap,fat,210,0,210,0,0,1.792023066,exact_participants
+inference,"gap, bridging gap up to 3 mm",vein-like,133,132,133,99.2481203,97.72727273,100,cohort_stratified_participant_percentile
+inference,"gap, bridging gap up to 3 mm",brighter,133,0,133,0,0,2.755917772,exact_participants
+inference,"gap, bridging gap up to 3 mm",darker,133,1,133,0.7518796992,0,2.272727273,cohort_stratified_participant_percentile
+inference,"gap, bridging gap up to 3 mm",fat,133,0,133,0,0,2.755917772,exact_participants
+inference,"gap, bridging gap over 3 mm",vein-like,77,72,77,93.50649351,87.65432099,98.68421053,cohort_stratified_participant_percentile
+inference,"gap, bridging gap over 3 mm",brighter,77,1,77,1.298701299,0,3.846153846,cohort_stratified_participant_percentile
+inference,"gap, bridging gap over 3 mm",darker,77,4,77,5.194805195,1.265822785,10.52631579,cohort_stratified_participant_percentile
+inference,"gap, bridging gap over 3 mm",fat,77,0,77,0,0,4.862761624,exact_participants
+inference,label contact (positive control),vein-like,121,121,121,100,96.86996393,100,exact_participants
+inference,label contact (positive control),brighter,121,0,121,0,0,3.130036074,exact_participants
+inference,label contact (positive control),darker,121,0,121,0,0,3.130036074,exact_participants
+inference,label contact (positive control),fat,121,0,121,0,0,3.130036074,exact_participants
+inference,10 mm beside the gap (negative control),vein-like,209,367,658,55.77507599,52.47376312,59.16804187,cohort_stratified_participant_percentile
+inference,10 mm beside the gap (negative control),brighter,209,35,658,5.319148936,3.731343284,7.022900763,cohort_stratified_participant_percentile
+inference,10 mm beside the gap (negative control),darker,209,198,658,30.09118541,26.64670659,33.49160293,cohort_stratified_participant_percentile
+inference,10 mm beside the gap (negative control),fat,209,58,658,8.814589666,6.886646363,10.82317073,cohort_stratified_participant_percentile

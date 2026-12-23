@@ -1,0 +1,9 @@
+evidence,events,n,pct,lo,hi,method
+inside the reference vena cava,90,892,10.0896861,8.305274972,11.91024374,cohort_stratified_participant_percentile
+attenuation of the neighboring veins,160,892,17.93721973,15.53072626,20.4494382,cohort_stratified_participant_percentile
+other attenuation,2,892,0.2242152466,0,0.5636978579,cohort_stratified_participant_percentile
+"cannot be judged, vein below 55 HU",322,892,36.09865471,33.18485523,39.03803132,cohort_stratified_participant_percentile
+"cannot be judged, vein not distinct from muscle",318,892,35.65022422,32.69001459,38.61626343,cohort_stratified_participant_percentile
+vein by either test,250,892,28.02690583,25.08436445,31.01143098,cohort_stratified_participant_percentile
+"inside the reference vena cava, of AMOS examinations below 55 HU",74,154,48.05194805,40.30490438,55.89381296,Wilson_independent_case_proxies
+"inside the reference vena cava, of AMOS examinations 55 HU or more",16,46,34.7826087,22.68099337,49.22994116,Wilson_independent_case_proxies

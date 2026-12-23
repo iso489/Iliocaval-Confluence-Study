@@ -1,0 +1,33 @@
+subset,quantity,events,n,pct,lo,hi,method,before,after,gained,lost,p
+All,inference grid,1096,1873,58.51575013,56.25654525,60.76966293,cohort_stratified_participant_percentile,,,,,
+All,labels copied (export),893,1873,47.67752269,45.42553191,49.97324844,cohort_stratified_participant_percentile,,,,,
+All,scores interpolated,1073,1873,57.28777363,54.99726018,59.62468997,cohort_stratified_participant_percentile,,,,,
+All,scores averaged over the slice,1118,1873,59.69033636,57.4355934,61.98927791,cohort_stratified_participant_percentile,,,,,
+All,scores interpolated minus labels copied (export),180,1873,9.610250934,8.094949502,11.14073212,cohort_stratified_participant_percentile,47.67752269,57.28777363,206,26,3.502527071e-31
+All,scores interpolated minus inference grid,-23,1873,-1.227976508,-2.941215812,0.4810261892,cohort_stratified_participant_percentile,58.51575013,57.28777363,119,142,0.2335998543
+All,scores averaged over the slice minus labels copied (export),225,1873,12.01281367,10.4222341,13.61459023,cohort_stratified_participant_percentile,47.67752269,59.69033636,244,19,5.320402377e-42
+All,scores averaged over the slice minus inference grid,22,1873,1.174586225,-0.4754420984,2.779299582,cohort_stratified_participant_percentile,58.51575013,59.69033636,129,107,0.1276044796
+interval <=1.5 mm,inference grid,149,276,53.98550725,48.1884058,59.42028986,cohort_stratified_participant_percentile,,,,,
+interval <=1.5 mm,labels copied (export),149,276,53.98550725,48.1884058,59.42028986,cohort_stratified_participant_percentile,,,,,
+interval <=1.5 mm,scores interpolated,215,276,77.89855072,72.82608696,82.60869565,cohort_stratified_participant_percentile,,,,,
+interval <=1.5 mm,scores averaged over the slice,215,276,77.89855072,72.82608696,82.60869565,cohort_stratified_participant_percentile,,,,,
+interval <=1.5 mm,scores interpolated minus labels copied (export),66,276,23.91304348,19.20289855,28.98550725,cohort_stratified_participant_percentile,53.98550725,77.89855072,66,0,4.509229802e-16
+interval <=1.5 mm,scores interpolated minus inference grid,66,276,23.91304348,19.20289855,28.98550725,cohort_stratified_participant_percentile,53.98550725,77.89855072,66,0,4.509229802e-16
+interval <=1.5 mm,scores averaged over the slice minus labels copied (export),66,276,23.91304348,19.20289855,28.98550725,cohort_stratified_participant_percentile,53.98550725,77.89855072,66,0,4.509229802e-16
+interval <=1.5 mm,scores averaged over the slice minus inference grid,66,276,23.91304348,19.20289855,28.98550725,cohort_stratified_participant_percentile,53.98550725,77.89855072,66,0,4.509229802e-16
+interval >1.5 to 3 mm,inference grid,625,1145,54.58515284,51.49906536,57.58651287,cohort_stratified_participant_percentile,,,,,
+interval >1.5 to 3 mm,labels copied (export),484,1145,42.27074236,39.31691265,45.21284478,cohort_stratified_participant_percentile,,,,,
+interval >1.5 to 3 mm,scores interpolated,577,1145,50.3930131,47.38242543,53.46191836,cohort_stratified_participant_percentile,,,,,
+interval >1.5 to 3 mm,scores averaged over the slice,607,1145,53.01310044,50,56.069869,cohort_stratified_participant_percentile,,,,,
+interval >1.5 to 3 mm,scores interpolated minus labels copied (export),93,1145,8.122270742,6.25,10.04329004,cohort_stratified_participant_percentile,42.27074236,50.3930131,113,20,4.105233491e-15
+interval >1.5 to 3 mm,scores interpolated minus inference grid,-48,1145,-4.192139738,-6.19559775,-2.118130229,cohort_stratified_participant_percentile,54.58515284,50.3930131,44,92,0.00016720856
+interval >1.5 to 3 mm,scores averaged over the slice minus labels copied (export),123,1145,10.74235808,8.726609571,12.76962899,cohort_stratified_participant_percentile,42.27074236,53.01310044,139,16,1.566024184e-21
+interval >1.5 to 3 mm,scores averaged over the slice minus inference grid,-18,1145,-1.572052402,-3.493449782,0.3518029903,cohort_stratified_participant_percentile,54.58515284,53.01310044,54,72,0.1359762126
+interval >3 mm,inference grid,322,452,71.23893805,67.03539823,75.22123894,cohort_stratified_participant_percentile,,,,,
+interval >3 mm,labels copied (export),260,452,57.52212389,53.09734513,61.94690265,cohort_stratified_participant_percentile,,,,,
+interval >3 mm,scores interpolated,281,452,62.16814159,57.74336283,66.59292035,cohort_stratified_participant_percentile,,,,,
+interval >3 mm,scores averaged over the slice,296,452,65.48672566,61.0619469,69.69026549,cohort_stratified_participant_percentile,,,,,
+interval >3 mm,scores interpolated minus labels copied (export),21,452,4.646017699,2.212389381,7.079646018,cohort_stratified_participant_percentile,57.52212389,62.16814159,27,6,0.0002565503831
+interval >3 mm,scores interpolated minus inference grid,-41,452,-9.07079646,-12.38938053,-5.973451327,cohort_stratified_participant_percentile,71.23893805,62.16814159,9,50,9.410950718e-08
+interval >3 mm,scores averaged over the slice minus labels copied (export),36,452,7.96460177,5.309734513,10.61946903,cohort_stratified_participant_percentile,57.52212389,65.48672566,39,3,2.777379811e-08
+interval >3 mm,scores averaged over the slice minus inference grid,-26,452,-5.752212389,-8.628318584,-2.876106195,cohort_stratified_participant_percentile,71.23893805,65.48672566,9,35,8.8678583e-05

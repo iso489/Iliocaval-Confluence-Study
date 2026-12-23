@@ -1,0 +1,109 @@
+quantity,grid,group,n,median,q1,q3,lo,hi,events,pct,method
+apparent narrowing,native,All,957,70.8566,54.9124,84.1948,69.685445,72.7436,,,
+narrowing above 50 percent,native,All,957,,,,78.82830663,83.79508882,779,81.40020899,cohort_stratified_participant_percentile
+cross-sectional area more than halved,native,All,957,,,,93.76320804,96.53775827,911,95.19331243,cohort_stratified_participant_percentile
+apparent narrowing,native,1.5 mm or less,123,84.9571,74.3935,91.9697,81.9912,87.877,,,
+narrowing above 50 percent,native,1.5 mm or less,123,,,,90.24390244,98.37398374,116,94.30894309,cohort_stratified_participant_percentile
+cross-sectional area more than halved,native,1.5 mm or less,123,,,,97.56097561,100,122,99.18699187,cohort_stratified_participant_percentile
+apparent narrowing,native,more than 1.5 to 3 mm,649,70.4437,55.4939,82.5177,68.7122,72.4928,,,
+narrowing above 50 percent,native,more than 1.5 to 3 mm,649,,,,79.59175601,85.53654743,536,82.58859784,cohort_stratified_participant_percentile
+cross-sectional area more than halved,native,more than 1.5 to 3 mm,649,,,,94.03669725,97.19188768,621,95.68567026,cohort_stratified_participant_percentile
+apparent narrowing,native,more than 3 mm,185,60.1016,46.3824,76.2477,58.2067,64.9262125,,,
+narrowing above 50 percent,native,more than 3 mm,185,,,,62.16216216,75.13513514,127,68.64864865,cohort_stratified_participant_percentile
+cross-sectional area more than halved,native,more than 3 mm,185,,,,86.48648649,94.59459459,168,90.81081081,cohort_stratified_participant_percentile
+apparent narrowing,native,directly connected,376,70.5904,52.89805,82.7012,68.25096,73.4487625,,,
+narrowing above 50 percent,native,directly connected,376,,,,75.60321716,83.87997359,300,79.78723404,cohort_stratified_participant_percentile
+cross-sectional area more than halved,native,directly connected,376,,,,92,96.56992084,355,94.41489362,cohort_stratified_participant_percentile
+apparent narrowing,native,right-iliac-mediated,581,70.9102,55.6015,85.0937,69.2902,73.13671375,,,
+narrowing above 50 percent,native,right-iliac-mediated,581,,,,79.15254237,85.59176672,479,82.44406196,cohort_stratified_participant_percentile
+cross-sectional area more than halved,native,right-iliac-mediated,581,,,,93.96551724,97.26962457,556,95.69707401,cohort_stratified_participant_percentile
+"path, adequately opacified",native,All,467,,,,60.94420601,69.57446809,305,65.31049251,cohort_stratified_participant_percentile
+path without a diameter farther along,native,All,1873,,,,0.800416222,1.820152852,24,1.281366791,cohort_stratified_participant_percentile
+"narrowing above 50 percent, of all measurable examinations",native,All,1873,,,,39.33547696,43.77013374,779,41.59103043,cohort_stratified_participant_percentile
+"narrowing of 50 percent or less, of all measurable examinations",native,All,1873,,,,8.186172056,10.89746146,178,9.503470368,cohort_stratified_participant_percentile
+apparent narrowing,native,joined on both grids,759,69.2735,52.6532,81.4558,66.8191,70.5821125,,,
+narrowing above 50 percent,native,joined on both grids,759,,,,75.93072794,81.84272724,599,78.91963109,cohort_stratified_participant_percentile
+bridging gap of 5 mm or less,native,disconnected,892,,,,52.11099409,58.62078684,494,55.38116592,cohort_stratified_participant_percentile
+bridging gap above 10 mm,native,disconnected,892,,,,20.57504525,26.12612613,208,23.31838565,cohort_stratified_participant_percentile
+trunks more than 20 mm apart,native,disconnected,892,,,,21.12359551,26.71173113,213,23.87892377,cohort_stratified_participant_percentile
+joined through edges or corners only,native,connected,981,,,,19.65195115,24.84909457,218,22.22222222,cohort_stratified_participant_percentile
+disconnected,native,80 HU or more,899,,,,31.67761679,37.98882682,313,34.81646274,cohort_stratified_participant_percentile
+centerline enters the right iliac label,native,directly connected,385,,,,44.32989691,54.52196382,190,49.35064935,cohort_stratified_participant_percentile
+apparent narrowing,inference,All,760,86.1578,74.325325,94.61325,84.1334,87.4824,,,
+narrowing above 50 percent,inference,All,760,,,,91.59001314,95.09677419,710,93.42105263,cohort_stratified_participant_percentile
+cross-sectional area more than halved,inference,All,760,,,,98.31606218,99.7329773,753,99.07894737,cohort_stratified_participant_percentile
+apparent narrowing,inference,1.5 mm or less,123,83.9855,74.3171,93.68515,81.3199,88.9027,,,
+narrowing above 50 percent,inference,1.5 mm or less,123,,,,86.17886179,95.93495935,112,91.05691057,cohort_stratified_participant_percentile
+cross-sectional area more than halved,inference,1.5 mm or less,123,,,,95.93495935,100,121,98.37398374,cohort_stratified_participant_percentile
+apparent narrowing,inference,more than 1.5 to 3 mm,510,86.5255,73.94685,94.5866,84.3683,87.98835,,,
+narrowing above 50 percent,inference,more than 1.5 to 3 mm,510,,,,91.12426036,95.39347409,476,93.33333333,cohort_stratified_participant_percentile
+cross-sectional area more than halved,inference,more than 1.5 to 3 mm,510,,,,98.0620155,99.80159712,505,99.01960784,cohort_stratified_participant_percentile
+apparent narrowing,inference,more than 3 mm,127,86.3765,74.4831,95.3816,82.2724,88.9902,,,
+narrowing above 50 percent,inference,more than 3 mm,127,,,,92.12598425,99.21259843,122,96.06299213,cohort_stratified_participant_percentile
+cross-sectional area more than halved,inference,more than 3 mm,127,,,,97.13714939,100,127,100,exact_participants
+apparent narrowing,inference,directly connected,246,89.299,79.185725,95.2672,87.1414,90.8061,,,
+narrowing above 50 percent,inference,directly connected,246,,,,95.951417,99.59183673,241,97.96747967,cohort_stratified_participant_percentile
+cross-sectional area more than halved,inference,directly connected,246,,,,97.1659919,100,243,98.7804878,cohort_stratified_participant_percentile
+apparent narrowing,inference,right-iliac-mediated,514,84.12275,71.939675,93.7121,82.2348,86.1503,,,
+narrowing above 50 percent,inference,right-iliac-mediated,514,,,,88.74039317,93.59223301,469,91.24513619,cohort_stratified_participant_percentile
+cross-sectional area more than halved,inference,right-iliac-mediated,514,,,,98.43444227,99.80733104,510,99.22178988,cohort_stratified_participant_percentile
+"path, adequately opacified",inference,All,467,,,,51.47058824,60.34482759,261,55.88865096,cohort_stratified_participant_percentile
+path without a diameter farther along,inference,All,1873,,,,0.5356186395,1.436170213,18,0.9610250934,cohort_stratified_participant_percentile
+"narrowing above 50 percent, of all measurable examinations",inference,All,1873,,,,35.71428571,40.15957447,710,37.90710091,cohort_stratified_participant_percentile
+"narrowing of 50 percent or less, of all measurable examinations",inference,All,1873,,,,1.936472984,3.431635389,50,2.669514148,cohort_stratified_participant_percentile
+apparent narrowing,inference,joined on both grids,758,86.1109,74.306575,94.594975,84.1491,87.4902,,,
+narrowing above 50 percent,inference,joined on both grids,758,,,,91.56785244,95.12532505,708,93.40369393,cohort_stratified_participant_percentile
+bridging gap of 5 mm or less,inference,disconnected,1095,,,,57.57026292,63.29346826,662,60.456621,cohort_stratified_participant_percentile
+bridging gap above 10 mm,inference,disconnected,1095,,,,18.37488458,23.11191993,227,20.73059361,cohort_stratified_participant_percentile
+trunks more than 20 mm apart,inference,disconnected,1095,,,,17.26027397,21.8579235,214,19.543379,cohort_stratified_participant_percentile
+joined through edges or corners only,inference,connected,778,,,,47.48110831,54.56886297,397,51.02827763,cohort_stratified_participant_percentile
+disconnected,inference,80 HU or more,899,,,,41.99561404,48.62190602,407,45.27252503,cohort_stratified_participant_percentile
+centerline enters the right iliac label,inference,directly connected,251,,,,3.212851406,9.126984127,15,5.976095618,cohort_stratified_participant_percentile
+fails the check,native,left iliac vein,1873,,,,87.20679164,90.14386583,1662,88.73465029,cohort_stratified_participant_percentile
+narrowest point within 3 mm of a label boundary,native,"left iliac vein, all with a result",957,,,,95.81632653,98.00005258,928,96.96969697,cohort_stratified_participant_percentile
+narrowest point within 3 mm of a label boundary,native,"left iliac vein, narrowing of 50 percent or less",178,,,,83.97790055,93.18181818,158,88.76404494,cohort_stratified_participant_percentile
+narrowest point within 3 mm of a label boundary,native,"left iliac vein, narrowing above 50 percent",779,,,,98.05194805,99.494311,770,98.84467266,cohort_stratified_participant_percentile
+fails the check,inference,left iliac vein,1873,,,,95.26085849,97.01337313,1801,96.15589963,cohort_stratified_participant_percentile
+narrowest point within 3 mm of a label boundary,inference,"left iliac vein, all with a result",760,,,,98.16513761,99.6057948,752,98.94736842,cohort_stratified_participant_percentile
+narrowest point within 3 mm of a label boundary,inference,"left iliac vein, narrowing of 50 percent or less",50,,,,84,98,46,92,cohort_stratified_participant_percentile
+narrowest point within 3 mm of a label boundary,inference,"left iliac vein, narrowing above 50 percent",710,,,,98.86524823,99.86130374,706,99.43661972,cohort_stratified_participant_percentile
+fails the check,native,left iliac artery,1873,,,,7.630736393,10.15501815,166,8.862786973,cohort_stratified_participant_percentile
+narrowest point within 3 mm of a label boundary,native,"left iliac artery, all with a result",1710,,,,18.23598641,22.13606108,345,20.1754386,cohort_stratified_participant_percentile
+narrowest point within 3 mm of a label boundary,native,"left iliac artery, narrowing of 50 percent or less",1670,,,,16.4555464,20.28898254,306,18.32335329,cohort_stratified_participant_percentile
+narrowest point within 3 mm of a label boundary,native,"left iliac artery, narrowing above 50 percent",40,,,,92.5,100,39,97.5,cohort_stratified_participant_percentile
+fails the check,inference,left iliac artery,1873,,,,8.342303552,10.94582201,180,9.610250934,cohort_stratified_participant_percentile
+narrowest point within 3 mm of a label boundary,inference,"left iliac artery, all with a result",1707,,,,25.30755712,29.78235007,470,27.53368483,cohort_stratified_participant_percentile
+narrowest point within 3 mm of a label boundary,inference,"left iliac artery, narrowing of 50 percent or less",1660,,,,23.34558271,27.67603796,423,25.48192771,cohort_stratified_participant_percentile
+narrowest point within 3 mm of a label boundary,inference,"left iliac artery, narrowing above 50 percent",47,,,,92.45142663,100,47,100,exact_participants
+fails the check,native,right iliac vein,1871,,,,73.63876479,77.58897625,1415,75.62800641,cohort_stratified_participant_percentile
+narrowest point within 3 mm of a label boundary,native,"right iliac vein, all with a result",1039,,,,84.99494856,89.18394236,905,87.10298364,cohort_stratified_participant_percentile
+narrowest point within 3 mm of a label boundary,native,"right iliac vein, narrowing of 50 percent or less",424,,,,65.81395349,74.70725995,298,70.28301887,cohort_stratified_participant_percentile
+narrowest point within 3 mm of a label boundary,native,"right iliac vein, narrowing above 50 percent",615,,,,97.71615008,99.51298701,607,98.69918699,cohort_stratified_participant_percentile
+fails the check,inference,right iliac vein,1871,,,,91.8729817,94.18356457,1741,93.05184393,cohort_stratified_participant_percentile
+narrowest point within 3 mm of a label boundary,inference,"right iliac vein, all with a result",804,,,,95.0677767,97.61904762,775,96.39303483,cohort_stratified_participant_percentile
+narrowest point within 3 mm of a label boundary,inference,"right iliac vein, narrowing of 50 percent or less",109,,,,66.05504587,82.24299065,81,74.31192661,cohort_stratified_participant_percentile
+narrowest point within 3 mm of a label boundary,inference,"right iliac vein, narrowing above 50 percent",695,,,,99.56268222,100,694,99.85611511,cohort_stratified_participant_percentile
+gap is vein-like,native,testable,167,,,,96.98795181,100,165,98.80239521,cohort_stratified_participant_percentile
+gap is vein-like,native,muscle outside the range,143,,,,96.47887324,100,141,98.6013986,cohort_stratified_participant_percentile
+gap is vein-like,native,aorta outside the range,104,,,,97.05882353,100,103,99.03846154,cohort_stratified_participant_percentile
+gap is vein-like,native,muscle and aorta outside the range,93,,,,96.73913043,100,92,98.92473118,cohort_stratified_participant_percentile
+gap is nearer to the vein than to muscle,native,testable,167,,,,94.08284024,99.39759036,162,97.00598802,cohort_stratified_participant_percentile
+area under the curve of the Dice score for disconnection,native,whole label,295,,,,70.05028315,81.13860083,,75.83684211,
+area under the curve of the Dice score for disconnection,native,lowest 30 mm,295,,,,74.14558961,84.04869269,,79.31052632,
+"volume of the predicted vena cava minus the reference, percent",native,AMOS,295,-15.3777568,-22.30953214,-9.738950683,-16.79433316,-13.6075177,,,
+traced path stays outside the right iliac label,native,directly connected,385,,,,45.47803618,55.67010309,195,50.64935065,cohort_stratified_participant_percentile
+inferior vena cava or left iliac label absent,,"released, L4 to sacrum inside the scan",461,,,,0.03830192872,1.21835423,1,0.2169197397,Wilson_independent_case_proxies
+inferior vena cava or left iliac label absent,,"released, L4 to sacrum not inside the scan",767,,,,78.85737821,84.3203342,627,81.74706649,Wilson_independent_case_proxies
+pelvic bone on at least 50 mm,,"left iliac label absent, caval label ends more than 20 mm above the scan end",6,,,,0,39.03342879,0,0,Wilson_independent_case_proxies
+pelvic bone on at least 50 mm,,"left iliac label absent, caval label ends lower",20,,,,2.786648121,30.10336452,2,10,Wilson_independent_case_proxies
+repeated measurement of the uncut mask not usable,inference,All,246,,,,7.661290323,15.35508783,28,11.38211382,cohort_stratified_participant_percentile
+the error was below 2 mm and only the threshold was crossed,inference,repeated measurement not usable,28,,,,89.28571429,100,27,96.42857143,cohort_stratified_participant_percentile
+usable measurement after a 1.5-mm cut and closing_4.5mm,inference,below half of the reference diameter before the cut,173,,,,70.41420118,83.04093567,133,76.87861272,cohort_stratified_participant_percentile
+usable measurement after a 1.5-mm cut and closing_4.5mm,inference,at least half of the reference diameter before the cut,73,,,,79.45205479,94.52054795,64,87.67123288,cohort_stratified_participant_percentile
+usable measurement after a 1.5-mm cut and planes_3mm,inference,below half of the reference diameter before the cut,173,,,,24.8603352,33.43373494,50.5,29.19075145,cohort_stratified_participant_percentile
+usable measurement after a 1.5-mm cut and planes_3mm,inference,at least half of the reference diameter before the cut,73,,,,5.479452055,13.69863014,7,9.589041096,cohort_stratified_participant_percentile
+usable measurement after a 3-mm cut and closing_4.5mm,inference,below half of the reference diameter before the cut,173,,,,77.5862069,88.55421687,144,83.23699422,cohort_stratified_participant_percentile
+usable measurement after a 3-mm cut and closing_4.5mm,inference,at least half of the reference diameter before the cut,73,,,,68.49315068,87.67123288,57,78.08219178,cohort_stratified_participant_percentile
+usable measurement after a 3-mm cut and planes_3mm,inference,below half of the reference diameter before the cut,173,,,,1.97740113,5.813953488,6.5,3.757225434,cohort_stratified_participant_percentile
+usable measurement after a 3-mm cut and planes_3mm,inference,at least half of the reference diameter before the cut,73,,,,0,4.92770609,0,0,exact_participants
+same class as the main analysis,native,labels copied in the class-score run,1899,,,,99.6315741,100,1896,99.84202212,cohort_stratified_participant_percentile

@@ -1,0 +1,57 @@
+grid,subset,column,n,median,q1,q3,lo,hi,p
+native,All,bridging_gap_mm,892,5,2.5,10,5,5,
+native,All,dominant_gap_mm,892,8.11111,4.981225,18.116675,7.5,8.77672,
+native,AMOS,bridging_gap_mm,334,6.33885,4.0411725,15,5,8,
+native,AMOS,dominant_gap_mm,334,10.59285,5.829455,40.9978,10,13.2611,
+native,SAROS,bridging_gap_mm,177,5,2.5,9.81,4.1122,6,
+native,SAROS,dominant_gap_mm,177,7.5,4.25,14.5347,6.54,9,
+native,autoPET,bridging_gap_mm,381,3.19936,2.5,7.5,2.5,4.09188,
+native,autoPET,dominant_gap_mm,381,6.10578,3.4753,12.7026,5.60859125,7.189275625,
+native,interval <=1.5 mm,bridging_gap_mm,149,3,1.33651,5.84709,2,3,
+native,interval <=1.5 mm,dominant_gap_mm,149,6,3.34196,10.0989,4.982,6.51304,
+native,interval >1.5 to 3 mm,bridging_gap_mm,483,4.59375,2.5,8.640155,4,5,
+native,interval >1.5 to 3 mm,dominant_gap_mm,483,7.5,4.65753,14.7021,6.60296275,8.04056,
+native,interval >3 mm,bridging_gap_mm,260,7.4959,5,15,5.94505,10,
+native,interval >3 mm,dominant_gap_mm,260,11.74385,5.89148,45.515125,10,15,
+native,adequately opacified,bridging_gap_mm,162,3.27718,2.458675,6.3508025,2.5,4.464110625,
+native,adequately opacified,dominant_gap_mm,162,5.795495,3.00188,10.559225,5.008225,6.327435125,
+native,not adequately opacified,bridging_gap_mm,730,5,2.5,10.424475,5,5.42805,
+native,not adequately opacified,dominant_gap_mm,730,8.875275,5,21.766025,8.12339325,10,
+inference,All,bridging_gap_mm,1095,3.3541,1.5,8.07775,3,4.24264,
+inference,All,dominant_gap_mm,1095,6.87386,4.24264,13.9104,6.36396,7.5,
+inference,AMOS,bridging_gap_mm,374,6,3,13.097675,4.74342,7.1041,
+inference,AMOS,dominant_gap_mm,374,10.33675,5.61249,34.188825,9.06207,11.4237,
+inference,SAROS,bridging_gap_mm,223,3.3541,1.5,7.5,3,4.5,
+inference,SAROS,dominant_gap_mm,223,6.18466,3.67423,12.0934,5.61249,7.5,
+inference,autoPET,bridging_gap_mm,498,3,1.5,6,2.12132,3,
+inference,autoPET,dominant_gap_mm,498,6,3.3541,10.5,5.40833,6.18466,
+inference,interval <=1.5 mm,bridging_gap_mm,149,3,1.5,6,1.5,3,
+inference,interval <=1.5 mm,dominant_gap_mm,149,6,3.3541,10.5,4.74342,6.7082,
+inference,interval >1.5 to 3 mm,bridging_gap_mm,625,3,1.5,7.5,3,3.3541,
+inference,interval >1.5 to 3 mm,dominant_gap_mm,625,6.18466,3.3541,11.4237,6,6.451155,
+inference,interval >3 mm,bridging_gap_mm,321,6,3,12.9035,4.97494,6.7082,
+inference,interval >3 mm,dominant_gap_mm,321,10.0623,5.61249,34.1394,8.48528,11.7154,
+inference,adequately opacified,bridging_gap_mm,206,3,1.5,5.8520825,2.12132,3,
+inference,adequately opacified,dominant_gap_mm,206,5.40833,3,8.96853,4.5,6.18466,
+inference,not adequately opacified,bridging_gap_mm,889,4.24264,1.5,9.12414,3.3541,4.5,
+inference,not adequately opacified,dominant_gap_mm,889,7.5,4.5,15.6605,6.87386,8.07775,
+inference,joined by the native grid,bridging_gap_mm,205,1.5,1.5,1.5,1.5,1.5,
+inference,open on both grids,bridging_gap_mm,890,4.74342,3,10.473075,4.5,5.61249,
+inference minus native,All,bridging_gap_mm,890,0.1,-0.5,0.5774325,0.0221155,0.15474,0.005885128236
+inference minus native,All,dominant_gap_mm,890,0.41034,-0.1564975,1,0.32711,0.48165,2.111357554e-32
+inference minus native,AMOS,bridging_gap_mm,332,0.0352,-0.5698675,1,-0.0817,0.22363,0.2886664188
+inference minus native,AMOS,dominant_gap_mm,332,0.64507,-0.156225,1.487325,0.5,0.8317,9.400646738e-17
+inference minus native,SAROS,bridging_gap_mm,177,0.09375,-0.32358,0.523438,0,0.19328,0.05022719465
+inference minus native,SAROS,dominant_gap_mm,177,0.36322,-0.12614,0.9467,0.22092,0.5,5.410310725e-07
+inference minus native,autoPET,bridging_gap_mm,381,0.11248,-0.45501,0.5,0.032639375,0.27888,0.02918069533
+inference minus native,autoPET,dominant_gap_mm,381,0.25425,-0.17969,0.694,0.153591625,0.39739425,2.337293536e-11
+inference minus native,interval <=1.5 mm,bridging_gap_mm,149,0.1,-0.1104,0.5,0.0029,0.17146125,0.0004572191172
+inference minus native,interval <=1.5 mm,dominant_gap_mm,149,0.0661,-0.08603,0.3,0.0123,0.13044,0.0003554869741
+inference minus native,interval >1.5 to 3 mm,bridging_gap_mm,483,0.08635,-0.5,0.523438,0,0.18466,0.0374313851
+inference minus native,interval >1.5 to 3 mm,dominant_gap_mm,483,0.40726,-0.249535,0.84746,0.2941,0.49906,8.484630836e-16
+inference minus native,interval >3 mm,bridging_gap_mm,258,0.08022,-1.008175,1.0861175,-0.23828,0.462,0.5822888953
+inference minus native,interval >3 mm,dominant_gap_mm,258,1.0573,-0.12439,1.9129375,0.8997,1.23235,5.337492941e-14
+inference minus native,adequately opacified,bridging_gap_mm,161,0.03516,-0.41406,0.5,-0.064,0.14453,0.4411517719
+inference minus native,adequately opacified,dominant_gap_mm,161,0.36322,-0.15656,0.8183,0.174955,0.45655,1.733929047e-07
+inference minus native,not adequately opacified,bridging_gap_mm,729,0.1,-0.5,0.6148,0.0041,0.20251,0.009113016819
+inference minus native,not adequately opacified,dominant_gap_mm,729,0.426,-0.15631,1.0109,0.34674,0.5,1.897584912e-26

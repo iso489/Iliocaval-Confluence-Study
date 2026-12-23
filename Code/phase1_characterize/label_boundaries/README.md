@@ -28,6 +28,9 @@ and what a diameter measured across the boundary returns. They use the functions
 Holm's adjustment. `coverage_sheet.py` draws the examinations excluded for coverage, and `validate_tool.py` compares the program in
 `Code/label_continuity/` with these measurements. Every script describes its input and output at the top and with `--help`.
 
+The resulting tables, and the commands that recompute them from the published measurements, are in
+`Results/phase1_characterize/label_boundaries/`.
+
 ## Inputs
 
 A manifest is a JSON list with one entry per examination (`cohort`, `case`, and the paths of its images). `--grid-root` is the

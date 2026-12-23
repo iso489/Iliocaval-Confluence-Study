@@ -1,0 +1,12 @@
+quantity,source,n,events,pct,lo,hi,method,before,after,gained,lost,p,median,q1,q3
+vena cava and left iliac vein predicted,count,50,30,,,,,,,,,,,,
+connectivity measurable with both vena cava labels,count,50,27,,,,,,,,,,,,
+smallest diameter measurable with both,count,50,11,,,,,,,,,,,,
+narrowing measurable with both,count,50,2,,,,,,,,,,,,
+disconnected,predicted,27,8,29.62962963,15.85304047,48.48068296,Wilson_independent_case_proxies,,,,,,,,
+disconnected,reference,27,10,37.03703704,21.53251296,55.77076559,Wilson_independent_case_proxies,,,,,,,,
+"disconnected, reference minus predicted",change,27,2,7.407407407,-11.11111111,25.92592593,cohort_stratified_participant_percentile,29.62962963,37.03703704,4,2,0.4142161782,,,
+"reference ends lower than predicted, mm",reference,27,,,-2.5,0,,,,,,,0,-4.5,1.25
+"smallest diameter at the junction, mm",predicted,11,,,2.71,6.98,,,,,,,5.14,2.85,6.555
+"smallest diameter at the junction, mm",reference,11,,,2.52,11.73,,,,,,,6.82,2.93,11.515
+"change of the smallest diameter, mm",reference minus predicted,11,,,-0.16,3.97,,,,,,0.1095109375,0.35,-0.035,3.365

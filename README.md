@@ -24,6 +24,7 @@ no reference standard, and has its own [instructions](Code/label_continuity/READ
 | `Code/label_continuity/` | A program that checks whether labels that belong together meet, for any label map |
 | `Code/common/` | Shared configuration, statistics and file helpers |
 | `Results/phase1_characterize/` | The per-examination tables derived from the TotalSegmentator 2.17.0 masks, keyed to the public case identifiers, and the summary tables (`summary/t1_*.csv`, described in `summary/RESULTS_SUMMARY.md`) |
+| `Results/phase1_characterize/label_boundaries/` | The tables of the boundary analyses: summary tables, tables by examination, and the measurements behind them ([description](Results/phase1_characterize/label_boundaries/README.md)) |
 | `METADATA/` | Where to put the three source metadata tables, which are not distributed (`METADATA/README.md`) |
 | `environment.yml` | The analysis environment |
 
@@ -69,7 +70,9 @@ python Code/phase1_characterize/summary/class_score_intervals.py
 ```
 
 The scripts in `Code/phase1_characterize/label_boundaries/` start from the CT images and label maps. Their
-README lists the order and the inputs.
+README lists the order and the inputs. The main summary tables can be recomputed from the published
+measurements without images; the commands are in
+[`Results/phase1_characterize/label_boundaries/README.md`](Results/phase1_characterize/label_boundaries/README.md).
 
 ## Data sources
 

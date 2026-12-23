@@ -1,0 +1,21 @@
+group,n,finding,events,pct
+empty label,26,caval label ends on the lowest plane of the scan,16,61.53846154
+empty label,26,caval label ends within 10 mm of the scan end,20,76.92307692
+empty label,26,caval label ends more than 20 mm above the scan end,6,23.07692308
+empty label,26,pelvic bone over at least 50 mm of the scan,2,7.692307692
+empty label,26,lowest labelled vertebra vertebrae_L5,16,61.53846154
+empty label,26,lowest labelled vertebra vertebrae_L4,7,26.92307692
+empty label,26,lowest labelled vertebra sacrum,3,11.53846154
+excluded for coverage,31,caval label ends on the lowest plane of the scan,31,100
+excluded for coverage,31,caval label ends within 10 mm of the scan end,31,100
+excluded for coverage,31,caval label ends more than 20 mm above the scan end,0,0
+excluded for coverage,31,pelvic bone over at least 50 mm of the scan,2,6.451612903
+excluded for coverage,31,lowest labelled vertebra vertebrae_L4,23,74.19354839
+excluded for coverage,31,lowest labelled vertebra vertebrae_L3,8,25.80645161
+included,120,caval label ends on the lowest plane of the scan,1,0.8333333333
+included,120,caval label ends within 10 mm of the scan end,1,0.8333333333
+included,120,caval label ends more than 20 mm above the scan end,118,98.33333333
+included,120,pelvic bone over at least 50 mm of the scan,114,95
+included,120,lowest labelled vertebra sacrum,117,97.5
+included,120,lowest labelled vertebra vertebrae_L5,2,1.666666667
+included,120,lowest labelled vertebra vertebrae_L4,1,0.8333333333

@@ -1,0 +1,59 @@
+group,quantity,events,n,pct,lo,hi,method,median,q1,q3
+disconnected on both grids,examinations,890,1873,47.51735184,45.26990914,49.81132075,cohort_stratified_participant_percentile,,,
+disconnected on both grids,AMOS,332,890,37.30337079,,,,,,
+disconnected on both grids,SAROS,177,890,19.88764045,,,,,,
+disconnected on both grids,autoPET,381,890,42.80898876,,,,,,
+disconnected on both grids,native_interval_mm,,890,,,,,2.5,2,4.1875
+disconnected on both grids,vein_core_hu,,888,,,,,63.5,44,90
+disconnected on both grids,inference_bridging_gap_mm,,890,,,,,4.74342,3,10.473075
+disconnected on both grids,native_bridging_gap_mm,,890,,,,,5,2.5,10
+disconnected on both grids,adequately opacified,161,888,18.13063063,,,,,,
+disconnected on both grids,"path through the right iliac label, native grid",0,890,0,,,,,,
+disconnected on both grids,gap on the inference grid is vein-like,160,166,96.38554217,,,,,,
+joined by the export,examinations,205,1873,10.94500801,9.513563738,12.39271533,cohort_stratified_participant_percentile,,,
+joined by the export,AMOS,42,205,20.48780488,,,,,,
+joined by the export,SAROS,46,205,22.43902439,,,,,,
+joined by the export,autoPET,117,205,57.07317073,,,,,,
+joined by the export,native_interval_mm,,205,,,,,2.5,2.5,5
+joined by the export,vein_core_hu,,204,,,,,78,55,97
+joined by the export,inference_bridging_gap_mm,,205,,,,,1.5,1.5,1.5
+joined by the export,native_minimum_d_mm,,205,,,,,2.88,0.98,5.38
+joined by the export,native_narrowing_pct,,198,,,,,81.701,64.7293,92.563875
+joined by the export,adequately opacified,45,204,22.05882353,,,,,,
+joined by the export,"path through the right iliac label, native grid",154,205,75.12195122,,,,,,
+joined by the export,"narrowing above 50 percent, native grid",180,198,90.90909091,,,,,,
+joined by the export,gap on the inference grid is vein-like,44,44,100,,,,,,
+separated by the export,examinations,2,1873,0.1067805659,0,0.268528464,cohort_stratified_participant_percentile,,,
+separated by the export,AMOS,2,2,100,,,,,,
+separated by the export,SAROS,0,2,0,,,,,,
+separated by the export,autoPET,0,2,0,,,,,,
+separated by the export,native_interval_mm,,2,,,,,5,5,5
+separated by the export,vein_core_hu,,2,,,,,79,61,97
+separated by the export,native_bridging_gap_mm,,2,,,,,1.263025,1.2148475,1.3112025
+separated by the export,adequately opacified,1,2,50,,,,,,
+separated by the export,"path through the right iliac label, native grid",0,2,0,,,,,,
+separated by the export,gap on the inference grid is vein-like,1,1,100,,,,,,
+"connected on both grids, by edges or corners only",examinations,403,1873,21.51628404,19.6553581,23.37248476,cohort_stratified_participant_percentile,,,
+"connected on both grids, by edges or corners only",AMOS,61,403,15.13647643,,,,,,
+"connected on both grids, by edges or corners only",SAROS,72,403,17.86600496,,,,,,
+"connected on both grids, by edges or corners only",autoPET,270,403,66.99751861,,,,,,
+"connected on both grids, by edges or corners only",native_interval_mm,,403,,,,,2.5,2.5,2.5
+"connected on both grids, by edges or corners only",vein_core_hu,,402,,,,,86,69,105
+"connected on both grids, by edges or corners only",native_minimum_d_mm,,403,,,,,3.91,1.69,6.28
+"connected on both grids, by edges or corners only",native_narrowing_pct,,392,,,,,74.6778,58.20185,88.164575
+"connected on both grids, by edges or corners only",adequately opacified,124,402,30.84577114,,,,,,
+"connected on both grids, by edges or corners only","path through the right iliac label, native grid",270,403,66.99751861,,,,,,
+"connected on both grids, by edges or corners only","narrowing above 50 percent, native grid",332,392,84.69387755,,,,,,
+"connected on both grids, by edges or corners only",gap on the inference grid is vein-like,110,110,100,,,,,,
+"connected on both grids, through faces",examinations,373,1873,19.91457555,18.03189284,21.78382256,cohort_stratified_participant_percentile,,,
+"connected on both grids, through faces",AMOS,56,373,15.01340483,,,,,,
+"connected on both grids, through faces",SAROS,71,373,19.03485255,,,,,,
+"connected on both grids, through faces",autoPET,246,373,65.95174263,,,,,,
+"connected on both grids, through faces",native_interval_mm,,373,,,,,2.5,2.5,2.5
+"connected on both grids, through faces",vein_core_hu,,373,,,,,91,74,107
+"connected on both grids, through faces",native_minimum_d_mm,,373,,,,,5.44,3.74,7.63
+"connected on both grids, through faces",native_narrowing_pct,,367,,,,,63.8376,47.8276,74.2787
+"connected on both grids, through faces",adequately opacified,136,373,36.46112601,,,,,,
+"connected on both grids, through faces","path through the right iliac label, native grid",172,373,46.11260054,,,,,,
+"connected on both grids, through faces","narrowing above 50 percent, native grid",267,367,72.7520436,,,,,,
+"connected on both grids, through faces",gap on the inference grid is vein-like,75,75,100,,,,,,

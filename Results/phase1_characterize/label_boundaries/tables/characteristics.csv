@@ -1,0 +1,19 @@
+grid,quantity,group,events,n,pct,lo,hi,method,n_in,n_out,pct_in,pct_out,difference,odds_ratio,or_lo,or_hi,p
+native,disconnected,female,425,823,51.64034022,48.25928879,55.01813785,cohort_stratified_participant_percentile,,,,,,,,,
+native,disconnected,male,449,1025,43.80487805,40.6457115,46.87515229,cohort_stratified_participant_percentile,,,,,,,,,
+native,disconnected,female minus male,,,,4.78630579,13.98545509,,823,1025,51.64034022,43.80487805,9.407361294,1.502228596,1.228038586,1.837638313,7.566601211e-05
+native,odds ratio,female,,1812,,,,,,,,,,2.058525998,1.648318877,2.570818878,1.921455469e-10
+native,odds ratio,"age, per 10 years",,1812,,,,,,,,,,0.769808342,0.715243979,0.8285352981,3.068686744e-12
+native,odds ratio,"attenuation, per 20 HU",,1812,,,,,,,,,,0.6166535393,0.5611994256,0.6775872715,8.687408483e-24
+native,odds ratio,"slice interval, per mm",,1812,,,,,,,,,,0.7250832591,0.6509379473,0.8076741183,5.19291147e-09
+native,odds ratio,SAROS,,1812,,,,,,,,,,0.3399100594,0.2422309009,0.4769781562,4.302070883e-10
+native,odds ratio,autoPET,,1812,,,,,,,,,,0.3114538759,0.2200395807,0.4408457628,4.69306033e-11
+inference,disconnected,female,514,823,62.45443499,59.19610231,65.69343066,cohort_stratified_participant_percentile,,,,,,,,,
+inference,disconnected,male,562,1025,54.82926829,51.52665188,57.92563601,cohort_stratified_participant_percentile,,,,,,,,,
+inference,disconnected,female minus male,,,,4.175649375,13.27514698,,823,1025,62.45443499,54.82926829,8.754049721,1.467623363,1.197144515,1.799213302,0.0002231446656
+inference,odds ratio,female,,1812,,,,,,,,,,2.159004882,1.726415871,2.699987968,1.51620008e-11
+inference,odds ratio,"age, per 10 years",,1812,,,,,,,,,,0.7931731684,0.7372226817,0.8533699392,5.354408719e-10
+inference,odds ratio,"attenuation, per 20 HU",,1812,,,,,,,,,,0.609388038,0.5563760588,0.6674510431,1.459636304e-26
+inference,odds ratio,"slice interval, per mm",,1812,,,,,,,,,,0.9100074657,0.8193495641,1.010696318,0.07819550045
+inference,odds ratio,SAROS,,1812,,,,,,,,,,0.4762301432,0.3381658948,0.6706623961,2.16695515e-05
+inference,odds ratio,autoPET,,1812,,,,,,,,,,0.4944835394,0.3499725787,0.6986660832,6.518590137e-05

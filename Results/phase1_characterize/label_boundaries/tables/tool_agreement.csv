@@ -1,0 +1,32 @@
+pair,quantity,events,n,pct,only_one,largest_difference
+inferior_vena_cava to iliac_vena_left,joined or apart,1873,1873,100.0,0,
+inferior_vena_cava to iliac_vena_left,joined without the third label,1873,1873,100.0,0,
+inferior_vena_cava to iliac_vena_left,gap,1873,1873,100.0,0,0.0049400000000003885
+inferior_vena_cava to iliac_vena_left,narrowing,760,760,100.0,0,0.005000000000009663
+inferior_vena_cava to iliac_vena_left,flag,1855,1855,100.0,0,
+aorta to iliac_artery_left,path,1880,1880,100.0,0,
+aorta to iliac_artery_left,narrowing,1702,1707,99.7070884592853,0,1.3452115626308951
+inferior_vena_cava to iliac_vena_right,path,1859,1869,99.4649545211343,4,
+inferior_vena_cava to iliac_vena_right,narrowing,787,794,99.11838790931989,10,5.117078159240322
+aorta to brachiocephalic_trunk,"direct contact, survey",1249,1249,100.0,0,
+aorta to common_carotid_artery_left,"direct contact, survey",1251,1251,100.0,0,
+aorta to iliac_artery_left,"direct contact, survey",1880,1880,100.0,0,
+aorta to iliac_artery_right,"direct contact, survey",1883,1883,100.0,0,
+aorta to subclavian_artery_left,"direct contact, survey",1252,1252,100.0,0,
+brachiocephalic_trunk to common_carotid_artery_right,"direct contact, survey",1249,1249,100.0,0,
+brachiocephalic_trunk to subclavian_artery_right,"direct contact, survey",1249,1249,100.0,0,
+brain to spinal_cord,"direct contact, survey",1098,1098,100.0,0,
+duodenum to small_bowel,"direct contact, survey",1899,1899,100.0,0,
+esophagus to stomach,"direct contact, survey",1887,1887,100.0,0,
+heart to aorta,"direct contact, survey",1878,1878,100.0,0,
+heart to atrial_appendage_left,"direct contact, survey",1312,1312,100.0,0,
+heart to inferior_vena_cava,"direct contact, survey",1878,1878,100.0,0,
+heart to pulmonary_vein,"direct contact, survey",1542,1542,100.0,0,
+heart to superior_vena_cava,"direct contact, survey",1330,1330,100.0,0,
+inferior_vena_cava to iliac_vena_left,"direct contact, survey",1873,1873,100.0,0,
+inferior_vena_cava to iliac_vena_right,"direct contact, survey",1873,1873,100.0,0,
+small_bowel to colon,"direct contact, survey",1899,1899,100.0,0,
+stomach to duodenum,"direct contact, survey",1899,1899,100.0,0,
+superior_vena_cava to brachiocephalic_vein_left,"direct contact, survey",1250,1250,100.0,0,
+superior_vena_cava to brachiocephalic_vein_right,"direct contact, survey",1248,1248,100.0,0,
+all 21 pairs,"direct contact, survey",32879,32879,100.0,0,

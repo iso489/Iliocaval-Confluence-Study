@@ -1,0 +1,14 @@
+group,cohort,case,of,interval_mm,vein_hu,class_native,class_inference,gap_native_mm,gap_inference_mm,smallest_mm,narrowing_pct
+disconnected on both grids,AMOS,amos_0245,332,2.5,36,disconnected,disconnected,6.4217,6.36396,,
+disconnected on both grids,SAROS,case_007,177,5,67,disconnected,disconnected,5,6,,
+disconnected on both grids,autoPET,PETCT_275fb00a66_05-04-2001-NA-UnspecifiedCTABDOMEN-27095,381,1,77,disconnected,disconnected,3.19936,3.3541,,
+joined by the export,AMOS,amos_0173,42,5,32,right_iliac_mediated,disconnected,0,2.12132,0.98,93.9822
+joined by the export,SAROS,case_005,46,2.5,102,right_iliac_mediated,disconnected,0,1.5,3.39,77.4376
+joined by the export,autoPET,PETCT_0410759456_11-07-2002-NA-PET-CTGanzkoerperprimaermitKM-75415,117,2.5,128,right_iliac_mediated,disconnected,0,1.5,5.59,61.6598
+separated by the export,AMOS,amos_0022,2,5,43,disconnected,right_iliac_mediated,1.16667,0,,
+"connected on both grids, by edges or corners only",AMOS,amos_0311,61,2,196,right_iliac_mediated,right_iliac_mediated,0,0,3.95,67.9513
+"connected on both grids, by edges or corners only",SAROS,case_121,61,3,80,right_iliac_mediated,right_iliac_mediated,0,0,4.15,71.5559
+"connected on both grids, by edges or corners only",autoPET,PETCT_8af3757198_12-03-2006-NA-PET-CTTeilkoerperprimaermitKM-86910,270,2.5,77,right_iliac_mediated,right_iliac_mediated,0,0,2.93,75.8649
+"connected on both grids, through faces",AMOS,amos_0083,56,5,98,direct,direct,0,0,5.59,58.3147
+"connected on both grids, through faces",SAROS,case_287,65,3,110,direct,direct,0,0,4.58,57.5926
+"connected on both grids, through faces",autoPET,PETCT_76ebd5c736_12-29-2005-NA-PET-CTGanzkoerperprimaermitKM-09310,246,2.5,80,direct,direct,0,0,4.65,65.6573

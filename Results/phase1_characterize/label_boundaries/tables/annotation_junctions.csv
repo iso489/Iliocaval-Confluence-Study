@@ -1,0 +1,18 @@
+junction,events,n,pct,lo,hi,method,before,after,gained,lost,p
+IVC to left iliac vein,326,600,54.33333333,50.33266215,58.27886977,Wilson_independent_case_proxies,,,,,
+IVC to right iliac vein,284,517,54.93230174,50.6226801,59.16916714,Wilson_independent_case_proxies,,,,,
+IVC to left iliac vein minus IVC to right iliac vein,-8,517,-1.547388781,-3.675048356,0.580270793,cohort_stratified_participant_percentile,54.93230174,53.38491296,13,21,0.1700669615
+Superior vena cava to left brachiocephalic vein,33,639,5.164319249,3.700634716,7.163857277,Wilson_independent_case_proxies,,,,,
+IVC to left iliac vein minus Superior vena cava to left brachiocephalic vein,141,302,46.68874172,40.72847682,52.64900662,cohort_stratified_participant_percentile,5.298013245,51.98675497,147,6,4.221030165e-30
+Superior vena cava to right brachiocephalic vein,9,654,1.376146789,0.725653954,2.594516663,Wilson_independent_case_proxies,,,,,
+IVC to left iliac vein minus Superior vena cava to right brachiocephalic vein,155,302,51.32450331,45.69536424,56.95364238,cohort_stratified_participant_percentile,0.9933774834,52.31788079,155,0,1.400211955e-35
+Aorta to left common iliac artery,45,517,8.704061896,6.568626358,11.44865265,Wilson_independent_case_proxies,,,,,
+IVC to left iliac vein minus Aorta to left common iliac artery,232,513,45.22417154,40.74074074,49.90253411,cohort_stratified_participant_percentile,8.382066277,53.60623782,242,10,2.265943298e-48
+Aorta to right common iliac artery,41,518,7.915057915,5.887905729,10.56181427,Wilson_independent_case_proxies,,,,,
+IVC to left iliac vein minus Aorta to right common iliac artery,236,512,46.09375,41.2109375,50.78125,cohort_stratified_participant_percentile,7.421875,53.515625,246,10,3.076647093e-49
+Aorta to brachiocephalic trunk,13,670,1.940298507,1.137368936,3.291188914,Wilson_independent_case_proxies,,,,,
+IVC to left iliac vein minus Aorta to brachiocephalic trunk,157,303,51.81518152,46.20462046,57.42574257,cohort_stratified_participant_percentile,0.6600660066,52.47524752,157,0,5.118585032e-36
+Aorta to left common carotid artery,18,273,6.593406593,4.210994276,10.1804408,Wilson_independent_case_proxies,,,,,
+IVC to left iliac vein minus Aorta to left common carotid artery,62,105,59.04761905,48.57142857,68.57142857,cohort_stratified_participant_percentile,4.761904762,63.80952381,63,1,9.189254872e-15
+Aorta to left subclavian artery,4,652,0.6134969325,0.2388279988,1.566708791,Wilson_independent_case_proxies,,,,,
+IVC to left iliac vein minus Aorta to left subclavian artery,156,302,51.65562914,46.02649007,57.61589404,cohort_stratified_participant_percentile,0.3311258278,51.98675497,157,1,2.28663178e-35

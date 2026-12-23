@@ -1,0 +1,16 @@
+inference,native,n
+direct,direct,251
+direct,right_iliac_mediated,0
+direct,disconnected,0
+right_iliac_mediated,direct,83
+right_iliac_mediated,right_iliac_mediated,442
+right_iliac_mediated,disconnected,2
+disconnected,direct,51
+disconnected,right_iliac_mediated,154
+disconnected,disconnected,890
+total,joined by sampling,205
+total,opened by sampling,2
+total,"joined by sampling, direct",51
+total,"joined by sampling, right_iliac_mediated",154
+total,"joined by sampling, bridging gap of at most one plane",185
+total,"joined by sampling, connected by edges or corners only",84

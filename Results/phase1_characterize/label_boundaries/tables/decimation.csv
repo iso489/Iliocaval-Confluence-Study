@@ -1,0 +1,21 @@
+interval_mm,bound,events,n,pct,lo,hi,method,before,after,gained,lost,p
+"native, 1.5 or less",lower,149,276,53.98550725,48.1884058,59.42028986,cohort_stratified_participant_percentile,,,,,
+2.5,lower,112.25,276,40.67028986,35.50724638,45.83333333,cohort_stratified_participant_percentile,,,,,
+2.5 minus native,lower,-36.75,276,-13.31521739,-16.84782609,-9.961503623,cohort_stratified_participant_percentile,53.98550725,40.67028986,1,55,1.029270521e-11
+2.5,upper,112.75,276,40.85144928,35.6884058,46.01449275,cohort_stratified_participant_percentile,,,,,
+2.5 minus native,upper,-36.25,276,-13.13405797,-16.75724638,-9.692028986,cohort_stratified_participant_percentile,53.98550725,40.85144928,2,55,2.369169912e-11
+"native, 1.5 or less",faces only,211,276,76.44927536,71.37681159,81.15942029,cohort_stratified_participant_percentile,,,,,
+2.5,faces only,137,276,49.63768116,44.47463768,54.80072464,cohort_stratified_participant_percentile,,,,,
+2.5 minus native,faces only,-74,276,-26.8115942,-31.70289855,-22.10144928,cohort_stratified_participant_percentile,76.44927536,49.63768116,2,94,4.740842282e-20
+3.0,lower,104.5,276,37.86231884,32.60869565,43.02536232,cohort_stratified_participant_percentile,,,,,
+3 minus native,lower,-44.5,276,-16.12318841,-20.19927536,-12.13768116,cohort_stratified_participant_percentile,53.98550725,37.86231884,1,60,1.977407558e-12
+3.0,upper,105.25,276,38.13405797,32.97101449,43.29710145,cohort_stratified_participant_percentile,,,,,
+3 minus native,upper,-43.75,276,-15.85144928,-20.01811594,-11.77536232,cohort_stratified_participant_percentile,53.98550725,38.13405797,2,60,6.449469492e-12
+3.0,faces only,126.25,276,45.74275362,40.39855072,51.08695652,cohort_stratified_participant_percentile,,,,,
+3 minus native,faces only,-84.75,276,-30.70652174,-36.14130435,-25.45289855,cohort_stratified_participant_percentile,76.44927536,45.74275362,4,101,5.164244979e-21
+5.0,lower,85,276,30.79710145,26.26811594,35.41666667,cohort_stratified_participant_percentile,,,,,
+5 minus native,lower,-64,276,-23.1884058,-27.7173913,-18.65942029,cohort_stratified_participant_percentile,53.98550725,30.79710145,2,89,6.148178866e-18
+5.0,upper,85.75,276,31.06884058,26.53985507,35.6884058,cohort_stratified_participant_percentile,,,,,
+5 minus native,upper,-63.25,276,-22.91666667,-27.44565217,-18.29710145,cohort_stratified_participant_percentile,53.98550725,31.06884058,3,89,2.150747314e-17
+5.0,faces only,106.25,276,38.49637681,33.51449275,43.47826087,cohort_stratified_participant_percentile,,,,,
+5 minus native,faces only,-104.75,276,-37.95289855,-43.38768116,-32.51811594,cohort_stratified_participant_percentile,76.44927536,38.49637681,7,126,4.352014894e-26

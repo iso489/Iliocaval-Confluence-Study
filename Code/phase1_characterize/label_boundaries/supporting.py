@@ -7,7 +7,7 @@
 connectivity.csv  the three classes on both grids, by cohort and under other definitions
 crosstab.csv      classes on the two grids, crossed
 controls.csv      the same centerline measurement in the left iliac artery and the right iliac vein
-amos_manual.csv   the public reference IVC labels of AMOS beside the predicted ones
+amos_reference.csv  the public reference IVC labels of AMOS beside the predicted ones
 coverage.csv      examinations excluded for coverage or with an empty left iliac label
 absent.csv        absent labels as a separate failure, in the predictions and in the annotations
 phase.csv         disconnection by estimated contrast phase and by recorded description
@@ -196,7 +196,7 @@ def characteristics(m, acquisition):
     return pd.DataFrame(rows)
 
 
-def amos_manual(m, path):
+def amos_reference(m, path):
     d = pd.DataFrame([{**{k: v for k, v in r.items() if not isinstance(v, (dict, list))},
                        "manual_low": r["manual_z"][0] if r.get("manual_z") else None, "predicted_low": r["predicted_z"][0] if r.get("predicted_z") else None,
                        "left_high": r["left_z"][1] if r.get("left_z") else None,
@@ -204,10 +204,10 @@ def amos_manual(m, path):
                       for r in lines(path) if r["status"] == "ok"])
     d["participant"] = "AMOS:" + d["case"]
     k = d[d.measurable.eq(True)].reset_index(drop=True)
-    k["ends_lower_mm"] = k.predicted_low - k.manual_low           # positive: the manual cava reaches further down
+    k["ends_lower_mm"] = k.predicted_low - k.manual_low           # positive: the reference cava reaches further down
     k["hu_change"] = k.hu_predicted - k.hu_manual
     k["disc"] = k.predicted_class.eq("disconnected")
-    rows = [{"quantity": "examinations with public manual labels", "n": len(d)}]
+    rows = [{"quantity": "examinations with public reference labels", "n": len(d)}]
     for column in ("ivc_dice", "aorta_dice", "ivc_dice_lowest_30mm", "ends_lower_mm", "hu_change", "manual_not_in_any_vein_label"):
         rows.append({"quantity": column, "group": "All", **RS.median(k, column)})
     for column in ("ivc_dice", "ivc_dice_lowest_30mm"):
@@ -221,16 +221,16 @@ def amos_manual(m, path):
         rows.append({"quantity": "disconnected", "group": name, **RS.rate(part, part.disc)})
     j = k[k.manual_class.notna()].reset_index(drop=True)
     rows.append({"quantity": "disconnected", "group": "predicted IVC", **RS.rate(j, j.disc)})
-    rows.append({"quantity": "disconnected", "group": "manual IVC in place of the predicted one", **RS.rate(j, j.manual_class.eq("disconnected"))})
-    rows.append({"quantity": "disconnected", "group": "manual minus predicted IVC", **RS.change(j, j.disc, j.manual_class.eq("disconnected"))})
+    rows.append({"quantity": "disconnected", "group": "reference IVC in place of the predicted one", **RS.rate(j, j.manual_class.eq("disconnected"))})
+    rows.append({"quantity": "disconnected", "group": "reference minus predicted IVC", **RS.change(j, j.disc, j.manual_class.eq("disconnected"))})
     e = k[k.either_class.notna()].reset_index(drop=True)
-    rows.append({"quantity": "disconnected", "group": "manual and predicted IVC together", **RS.rate(e, e.either_class.eq("disconnected"))})
+    rows.append({"quantity": "disconnected", "group": "reference and predicted IVC together", **RS.rate(e, e.either_class.eq("disconnected"))})
     rows.append({"quantity": "disconnected", "group": "together minus predicted IVC", **RS.change(e, e.disc, e.either_class.eq("disconnected"))})
     c = k[k.disc & k.corridor_in_manual_ivc.notna()].reset_index(drop=True)
-    rows.append({"quantity": "gap lies at least half inside the manual IVC", "group": "disconnected", **RS.rate(c, c.corridor_in_manual_ivc >= 0.5)})
-    rows.append({"quantity": "manual IVC ends at least 5 mm below the predicted one", "group": "All", **RS.rate(k, k.ends_lower_mm >= 5)})
+    rows.append({"quantity": "gap lies at least half inside the reference IVC", "group": "disconnected", **RS.rate(c, c.corridor_in_manual_ivc >= 0.5)})
+    rows.append({"quantity": "reference IVC ends at least 5 mm below the predicted one", "group": "All", **RS.rate(k, k.ends_lower_mm >= 5)})
     crossed = (k.hu_manual >= 100) != (k.hu_predicted >= 100)
-    rows.append({"quantity": "side of 100 HU changes with the manual IVC", "group": "All", **RS.rate(k, crossed)})
+    rows.append({"quantity": "side of 100 HU changes with the reference IVC", "group": "All", **RS.rate(k, crossed)})
     return pd.DataFrame(rows)
 
 
@@ -399,7 +399,7 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     producers = {"connectivity": lambda: connectivity(d, m, acquisition), "crosstab": lambda: crosstab(m),
                  "controls": lambda: controls(m, {"left iliac artery": args.arterial, "right iliac vein": args.right_vein}),
-                 "characteristics": lambda: characteristics(m, acquisition), "amos_manual": lambda: amos_manual(m, args.amos), "coverage": lambda: coverage(args.coverage), "absent": lambda: absent(d),
+                 "characteristics": lambda: characteristics(m, acquisition), "amos_reference": lambda: amos_reference(m, args.amos), "coverage": lambda: coverage(args.coverage), "absent": lambda: absent(d),
                  "phase": lambda: phase(m, acquisition), "cohort": lambda: cohort(d, m, acquisition, args.cohort_table),
                  "class_score": lambda: class_score(m), "phase_agreement": lambda: phase_agreement(acquisition),
                  "acquisition_details": lambda: acquisition_details(acquisition)}

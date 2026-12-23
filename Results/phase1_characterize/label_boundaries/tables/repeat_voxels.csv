@@ -1,0 +1,13 @@
+structure,repeat,standard,only_repeat,only_standard,only_repeat_in_iliopsoas,examinations,only_standard_max,quantity,events,n,pct
+iliac_vena_left,947127,940153,7021,47,6946,120,3,"only in the repeat, iliopsoas in the standard run",6946,7021,98.9317761
+iliac_vena_right,781578,774447,7171,40,7137,120,3,"only in the repeat, iliopsoas in the standard run",7137,7171,99.52586808
+inferior_vena_cava,2666451,2666460,92,101,1,120,5,"only in the repeat, iliopsoas in the standard run",1,92,1.086956522
+both iliac veins,1728705,1714600,14192,87,14083,120,,"only in the repeat, iliopsoas in the standard run",14083,14192,99.23196167
+iliac_vena_left,947127,940153,7021,47,6946,120,3,only in the repeat,7021,947127,0.7412944621
+iliac_vena_right,781578,774447,7171,40,7137,120,3,only in the repeat,7171,781578,0.9175027956
+inferior_vena_cava,2666451,2666460,92,101,1,120,5,only in the repeat,92,2666451,0.003450279041
+both iliac veins,1728705,1714600,14192,87,14083,120,,only in the repeat,14192,1728705,0.8209613555
+iliac_vena_left,947127,940153,7021,47,6946,120,3,only in the standard run,47,940153,0.004999186303
+iliac_vena_right,781578,774447,7171,40,7137,120,3,only in the standard run,40,774447,0.005164975783
+inferior_vena_cava,2666451,2666460,92,101,1,120,5,only in the standard run,101,2666460,0.003787793554
+both iliac veins,1728705,1714600,14192,87,14083,120,,only in the standard run,87,1714600,0.005074069754

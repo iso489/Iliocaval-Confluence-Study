@@ -1,0 +1,25 @@
+variant,vessel,quantity,events,n,pct,lo,hi,method,median,q1,q3
+control,vein,no path,70,118,59.3220339,50.84745763,67.79661017,cohort_stratified_participant_percentile,,,
+control,vein,narrowing,,44,,77.08228978,91.19069888,,85.05751857,75.63084337,96.77360605
+control,vein,narrowing above 50 percent,42,44,95.45454545,88.63636364,100,cohort_stratified_participant_percentile,,,
+control,vein,no path or narrowing above 50 percent,112,118,94.91525424,90.6779661,98.30508475,cohort_stratified_participant_percentile,,,
+control,artery,no path,9,119,7.56302521,3.361344538,12.60504202,cohort_stratified_participant_percentile,,,
+control,artery,narrowing,,102,,3.507194245,9.626719057,,6.150808035,-0.2091966943,14.39652693
+control,artery,narrowing above 50 percent,3,102,2.941176471,0,6.862745098,cohort_stratified_participant_percentile,,,
+control,artery,no path or narrowing above 50 percent,12,119,10.08403361,5.042016807,15.96638655,cohort_stratified_participant_percentile,,,
+ct15,vein,no path,950,1597,59.48653726,57.04445836,61.80338134,cohort_stratified_participant_percentile,,,
+ct15,vein,narrowing,,634,,85.39576045,87.62625403,,86.72046756,75.84739641,94.62435693
+ct15,vein,narrowing above 50 percent,596,634,94.00630915,92.11356467,95.74132492,cohort_stratified_participant_percentile,,,
+ct15,vein,no path or narrowing above 50 percent,1546,1597,96.80651221,95.9298685,97.68315592,cohort_stratified_participant_percentile,,,
+ct15,artery,no path,105,1599,6.566604128,5.440900563,7.754846779,cohort_stratified_participant_percentile,,,
+ct15,artery,narrowing,,1471,,5.067300079,6.422878575,,5.700586042,-0.3315244998,15.37553141
+ct15,artery,narrowing above 50 percent,53,1471,3.602991162,2.719238613,4.622705642,cohort_stratified_participant_percentile,,,
+ct15,artery,no path or narrowing above 50 percent,158,1599,9.881175735,8.505315822,11.31957473,cohort_stratified_participant_percentile,,,
+vista3d,vein,no path,842,1878,44.83493078,42.70500532,46.96485623,cohort_stratified_participant_percentile,,,
+vista3d,vein,narrowing,,1006,,57.96401069,64.42554892,,61.13384057,36.83799482,83.6737875
+vista3d,vein,narrowing above 50 percent,620,1006,61.63021869,58.64811133,64.61232604,cohort_stratified_participant_percentile,,,
+vista3d,vein,no path or narrowing above 50 percent,1462,1878,77.84877529,75.98509052,79.65921193,cohort_stratified_participant_percentile,,,
+vista3d,artery,no path,209,1894,11.03484688,9.662090813,12.40760296,cohort_stratified_participant_percentile,,,
+vista3d,artery,narrowing,,1627,,6.31494545,7.657859382,,6.899418121,0.9353272494,15.32887841
+vista3d,artery,narrowing above 50 percent,33,1627,2.028272895,1.35218193,2.765826675,cohort_stratified_participant_percentile,,,
+vista3d,artery,no path or narrowing above 50 percent,242,1894,12.77719113,11.29883844,14.25554382,cohort_stratified_participant_percentile,,,

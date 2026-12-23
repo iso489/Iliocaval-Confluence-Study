@@ -1,0 +1,49 @@
+source,cohort,phase,grid,events,n,pct,lo,hi,method
+estimated_phase,All,early arterial,native,11,17,64.70588235,41.17647059,88.23529412,cohort_stratified_participant_percentile
+estimated_phase,All,early arterial,inference,12,17,70.58823529,47.05882353,88.23529412,cohort_stratified_participant_percentile
+estimated_phase,All,late arterial,native,98,165,59.39393939,52.12121212,66.46341463,cohort_stratified_participant_percentile
+estimated_phase,All,late arterial,inference,118,165,71.51515152,64.84848485,78.04878049,cohort_stratified_participant_percentile
+estimated_phase,All,portal venous or later,native,479,1280,37.421875,34.60930041,40.16967182,cohort_stratified_participant_percentile
+estimated_phase,All,portal venous or later,inference,628,1280,49.0625,46.24410873,51.88318339,cohort_stratified_participant_percentile
+estimated_phase,All,unenhanced,native,304,411,73.96593674,69.5863747,78.32512315,cohort_stratified_participant_percentile
+estimated_phase,All,unenhanced,inference,337,411,81.99513382,77.8048635,85.99033816,cohort_stratified_participant_percentile
+estimated_phase,AMOS,early arterial,native,9,15,60,35.74683012,80.17550386,Wilson_independent_case_proxies
+estimated_phase,AMOS,early arterial,inference,10,15,66.66666667,41.71354774,84.82367556,Wilson_independent_case_proxies
+estimated_phase,AMOS,late arterial,native,72,102,70.58823529,61.12835093,78.55364181,Wilson_independent_case_proxies
+estimated_phase,AMOS,late arterial,inference,82,102,80.39215686,71.64524744,86.93293232,Wilson_independent_case_proxies
+estimated_phase,AMOS,portal venous or later,native,73,141,51.77304965,43.58825028,59.86380001,Wilson_independent_case_proxies
+estimated_phase,AMOS,portal venous or later,inference,86,141,60.9929078,52.75248526,68.65022655,Wilson_independent_case_proxies
+estimated_phase,AMOS,unenhanced,native,180,235,76.59574468,70.78136215,81.55461026,Wilson_independent_case_proxies
+estimated_phase,AMOS,unenhanced,inference,196,235,83.40425532,78.11819877,87.61578258,Wilson_independent_case_proxies
+estimated_phase,SAROS,early arterial,native,2,2,100,34.23802275,100,Wilson_independent_case_proxies
+estimated_phase,SAROS,early arterial,inference,2,2,100,34.23802275,100,Wilson_independent_case_proxies
+estimated_phase,SAROS,late arterial,native,22,54,40.74074074,28.67821209,54.03315066,Wilson_independent_case_proxies
+estimated_phase,SAROS,late arterial,inference,29,54,53.7037037,40.60535602,66.31009888,Wilson_independent_case_proxies
+estimated_phase,SAROS,portal venous or later,native,62,195,31.79487179,25.66438861,38.62877217,Wilson_independent_case_proxies
+estimated_phase,SAROS,portal venous or later,inference,91,195,46.66666667,39.79654885,53.66557918,Wilson_independent_case_proxies
+estimated_phase,SAROS,unenhanced,native,91,115,79.13043478,70.82217101,85.55546072,Wilson_independent_case_proxies
+estimated_phase,SAROS,unenhanced,inference,101,115,87.82608696,80.59875239,92.60802315,Wilson_independent_case_proxies
+estimated_phase,autoPET,late arterial,native,4,9,44.44444444,0,77.77777778,cohort_stratified_participant_percentile
+estimated_phase,autoPET,late arterial,inference,7,9,77.77777778,44.44444444,100,cohort_stratified_participant_percentile
+estimated_phase,autoPET,portal venous or later,native,344,944,36.44067797,33.22717622,39.72310969,cohort_stratified_participant_percentile
+estimated_phase,autoPET,portal venous or later,inference,451,944,47.77542373,44.44444444,51.11583422,cohort_stratified_participant_percentile
+estimated_phase,autoPET,unenhanced,native,33,61,54.09836066,39.3442623,68.96551724,cohort_stratified_participant_percentile
+estimated_phase,autoPET,unenhanced,inference,40,61,65.57377049,49.23076923,81.03448276,cohort_stratified_participant_percentile
+recorded_phase,All,arterial,native,33,99,33.33333333,24.24242424,42.42424242,cohort_stratified_participant_percentile
+recorded_phase,All,arterial,inference,53,99,53.53535354,43.43434343,63.63636364,cohort_stratified_participant_percentile
+recorded_phase,All,portal venous,native,348,952,36.55462185,33.26313545,39.8512221,cohort_stratified_participant_percentile
+recorded_phase,All,portal venous,inference,458,952,48.1092437,44.66527197,51.5153105,cohort_stratified_participant_percentile
+recorded_phase,All,unenhanced,native,33,61,54.09836066,39.3442623,68.96551724,cohort_stratified_participant_percentile
+recorded_phase,All,unenhanced,inference,40,61,65.57377049,49.23076923,81.03448276,cohort_stratified_participant_percentile
+recorded_phase,All,venous,native,21,59,35.59322034,24.6032914,48.34450402,Wilson_independent_case_proxies
+recorded_phase,All,venous,inference,25,59,42.37288136,30.61272744,55.0655172,Wilson_independent_case_proxies
+recorded_phase,SAROS,arterial,native,33,98,33.67346939,25.09013451,43.48847741,Wilson_independent_case_proxies
+recorded_phase,SAROS,arterial,inference,53,98,54.08163265,44.24804159,63.60730543,Wilson_independent_case_proxies
+recorded_phase,SAROS,venous,native,21,59,35.59322034,24.6032914,48.34450402,Wilson_independent_case_proxies
+recorded_phase,SAROS,venous,inference,25,59,42.37288136,30.61272744,55.0655172,Wilson_independent_case_proxies
+recorded_phase,autoPET,arterial,native,0,1,0,0,79.34506856,Wilson_independent_case_proxies
+recorded_phase,autoPET,arterial,inference,0,1,0,0,79.34506856,Wilson_independent_case_proxies
+recorded_phase,autoPET,portal venous,native,348,952,36.55462185,33.26313545,39.8512221,cohort_stratified_participant_percentile
+recorded_phase,autoPET,portal venous,inference,458,952,48.1092437,44.66527197,51.5153105,cohort_stratified_participant_percentile
+recorded_phase,autoPET,unenhanced,native,33,61,54.09836066,39.3442623,68.96551724,cohort_stratified_participant_percentile
+recorded_phase,autoPET,unenhanced,inference,40,61,65.57377049,49.23076923,81.03448276,cohort_stratified_participant_percentile

@@ -1,0 +1,78 @@
+# Result tables of the label-boundary analyses
+
+These tables are written by the scripts in `Code/phase1_characterize/label_boundaries/`.
+
+| Folder | Contents |
+|---|---|
+| `tables/` | The summary tables: every row is one quantity, with counts, percentages or medians, 95% confidence intervals (`lo`, `hi`), and P values where a test was made |
+| `cases/` | Tables with one row per examination, or one row per examination and condition |
+| `records/` | The measurements themselves, one JSON line per examination, compressed |
+
+Examinations are named by the public case identifiers of their datasets. No images, masks, or source metadata are included. Age,
+sex, scanner, and series descriptions of single participants are left out; the summary tables contain them only as totals.
+`acquisition_table.py` rebuilds the per-examination table of these fields from the public sources.
+
+## Common columns
+
+| Column | Meaning |
+|---|---|
+| `events`, `n`, `pct`, `lo`, `hi` | number of examinations with the finding, number examined, percentage, and its 95% confidence interval |
+| `median`, `q1`, `q3` | median and quartiles; `lo` and `hi` then belong to the median |
+| `before`, `after`, `gained`, `lost`, `p` | a paired comparison: percentage before and after, examinations that gained or lost the finding, P value |
+| `method` | how the interval was computed |
+| `grid` | `native`, the grid of the CT; `inference`, the 1.5-mm grid on which the network predicts |
+| `direct`, `right_iliac_mediated`, `disconnected` | the three classes of the connection between the inferior vena cava and the left iliac vein |
+
+## Summary tables
+
+| File in `tables/` | Contents | Script |
+|---|---|---|
+| `main.csv` | the seven main comparisons, with adjusted P values | `analyse.py` |
+| `gaps.csv`, `gap_sizes.csv` | the size of the gap on both grids | `analyse.py` |
+| `junctions.csv` | other vascular junctions with the same test | `analyse.py` |
+| `attenuation.csv`, `corridor_ct.csv` | disconnection by venous attenuation; what the CT shows in the gap | `analyse.py` |
+| `anatomy.csv`, `downstream.csv` | position of the junction; the diameter measured across it | `analyse.py` |
+| `repair.csv`, `known_truth.csv`, `decimation.csv` | closing and dilation; cuts of known length; planes kept at wider intervals | `analyse.py` |
+| `connectivity.csv`, `crosstab.csv` | the three classes on both grids | `supporting.py` |
+| `controls.csv` | the same diameter measurement in the left iliac artery and the right iliac vein | `supporting.py` |
+| `cohort.csv`, `characteristics.csv` | the cohorts; disconnection by sex, age, and interval | `supporting.py` |
+| `phase.csv`, `phase_agreement.csv` | contrast phase, estimated and recorded | `supporting.py` |
+| `amos_reference.csv`, `coverage.csv`, `absent.csv` | the public AMOS vena cava labels; scan coverage; absent labels | `supporting.py` |
+| `class_score.csv` | class scores interpolated instead of labels copied | `supporting.py` |
+| `acquisition_summary.csv`, `acquisition_details.csv` | scanners and acquisition, as totals | `acquisition_table.py`, `supporting.py` |
+| `further.csv`, `models.csv`, `evidence.csv`, `examples.csv` | narrowing by interval, the check of a mask, regression models, evidence on the gap, typical examinations | `further_analyses.py` |
+| `failure_groups.csv` | the examinations by kind of failure | `analyse.py` |
+| `structures.csv`, `annotation_junctions.csv` | 21 junctions in annotations and predictions; the vascular junctions in the annotations | `mechanism_analyses.py`, `network_analyses.py` |
+| `gap_origin.csv`, `inheritance.csv`, `overlap_own.csv` | annotation and prediction of the same CT: gaps, their place, and overlap | `mechanism_analyses.py` |
+| `label_ends.csv`, `contact_area.csv` | width and contact area where two labels meet, in annotation and prediction | `mechanism_analyses.py` |
+| `labels_narrow.csv`, `variant_narrowing.csv` | the diameter in the annotations, and with other settings and VISTA3D | `mechanism_analyses.py` |
+| `lumen.csv`, `profile.csv`, `lumen_simulation.csv` | the width of the vessel on the CT against the mask; a test in simulated vessels | `mechanism_analyses.py`, `lumen_simulation.py` |
+| `reference_measurement.csv`, `flare.csv` | the diameter with the vena cava labels of AMOS and FLARE22 | `network_analyses.py`, `mechanism_analyses.py` |
+| `variants.csv`, `variant_overlap.csv`, `repeat_voxels.csv`, `released_pairs.csv`, `unprocessed.csv` | the repeated run, resampled CTs, the fast mode, VISTA3D, the released CTs, examinations without an export | `variants.py` |
+| `overlap.csv`, `overlap_candidates.csv` | the search for examinations shared with the released dataset; the second file has no rows because none was found | `overlap_compare.py` |
+| `tool_agreement.csv` | `label_continuity.py` against these measurements | `validate_tool.py` |
+
+## Recompute the tables
+
+From the root of the repository, with the environment of `environment.yml`. The first command unpacks the records beside the
+compressed files. `meta.csv` is part of the TotalSegmentator dataset (doi:10.5281/zenodo.10047292).
+
+```bash
+gunzip -kr Results/phase1_characterize/label_boundaries/records
+```
+
+```bash
+D=Results/phase1_characterize/label_boundaries; R=$D/records; C=Code/phase1_characterize/label_boundaries; mkdir -p out
+python $C/analyse.py --examinations $D/cases/examinations.csv.gz --known-truth $D/cases/known_truth.csv.gz \
+    --sampling $D/cases/sampling.csv --ct15 $D/cases/ct15.csv --out out
+python $C/network_analyses.py --reference $R/reference_measurement.jsonl --annotations $R/annotation_junctions.jsonl --out out
+python $C/mechanism_analyses.py --examinations $D/cases/examinations.csv.gz --structures $R/structures \
+    --annotation-classes $R/annotation_classes.jsonl --released $R/released.jsonl --meta meta.csv \
+    --released-narrowing $R/released_narrowing.jsonl --gap-origin $R/gap_origin.jsonl \
+    --boundary-profile $R/boundary_profile.jsonl --contact-area $R/contact_area.jsonl --lumen $R/ct_lumen.jsonl \
+    --flare $R/flare.jsonl --out out \
+    --variant-narrowing $R/variant_diameters_control.jsonl,$R/variant_diameters_ct15.jsonl,$R/variant_diameters_vista3d.jsonl
+```
+
+`supporting.py` and `further_analyses.py` use the same files and the table of `acquisition_table.py`. The other tables need the
+label maps or a GPU.

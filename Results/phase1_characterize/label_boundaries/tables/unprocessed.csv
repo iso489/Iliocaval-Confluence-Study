@@ -1,0 +1,9 @@
+group,grid,examinations,events,n,pct
+All,native,10,9,10,90.0
+All,inference,10,9,10,90.0
+AMOS,native,6,5,6,83.33333333333333
+AMOS,inference,6,5,6,83.33333333333333
+SAROS,native,4,4,4,100.0
+SAROS,inference,4,4,4,100.0
+added to the main analysis,native,1909,901,1883,47.849176845459375
+added to the main analysis,inference,1909,1104,1883,58.629845990440785

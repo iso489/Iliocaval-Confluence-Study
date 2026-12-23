@@ -1,0 +1,79 @@
+grid,model,term,n,odds_ratio,or_lo,or_hi,p
+native,all covariates,female,1812,2.058525998,1.648318877,2.570818878,1.921455469e-10
+native,all covariates,"age, per 10 years",1812,0.769808342,0.715243979,0.8285352981,3.068686744e-12
+native,all covariates,"attenuation, per 20 HU",1812,0.6166535393,0.5611994256,0.6775872715,8.687408483e-24
+native,all covariates,"slice interval, per mm",1812,0.7250832591,0.6509379473,0.8076741183,5.19291147e-09
+native,all covariates,SAROS,1812,0.3399100594,0.2422309009,0.4769781562,4.302070883e-10
+native,all covariates,autoPET,1812,0.3114538759,0.2200395807,0.4408457628,4.69306033e-11
+native,with the size of the left iliac label,female,1812,1.613618657,1.278304727,2.036889259,5.676726556e-05
+native,with the size of the left iliac label,"age, per 10 years",1812,0.7941769473,0.7372686551,0.8554778766,1.242839778e-09
+native,with the size of the left iliac label,"attenuation, per 20 HU",1812,0.6129805581,0.5585344665,0.6727340695,6.178111359e-25
+native,with the size of the left iliac label,"slice interval, per mm",1812,0.7311875042,0.6555781885,0.8155170134,1.889448521e-08
+native,with the size of the left iliac label,"left iliac cross-section, per 100 mm2",1812,0.4664641441,0.3577715938,0.608177959,1.76098751e-08
+native,with the size of the left iliac label,SAROS,1812,0.4628237786,0.323501359,0.6621482231,2.485427905e-05
+native,with the size of the left iliac label,autoPET,1812,0.4555814505,0.3153489933,0.6581738407,2.809403624e-05
+native,"with thickness, SAROS and autoPET",female,1319,2.282822675,1.749037501,2.979512654,1.24800279e-09
+native,"with thickness, SAROS and autoPET","age, per 10 years",1319,0.7017801331,0.6401284013,0.7693696362,4.404039008e-14
+native,"with thickness, SAROS and autoPET","attenuation, per 20 HU",1319,0.5623808386,0.4975666237,0.6356379076,3.176615853e-20
+native,"with thickness, SAROS and autoPET","slice interval, per mm",1319,0.4240810714,0.3058983663,0.5879232286,2.649542639e-07
+native,"with thickness, SAROS and autoPET","slice thickness, per mm",1319,1.676892844,1.171749802,2.399803785,0.004704098749
+native,"with thickness, SAROS and autoPET",autoPET,1319,0.9363444044,0.6649599635,1.318486663,0.7064344489
+native,"with thickness, SAROS",female,309,1.750470285,1.028641582,2.978827876,0.03901106308
+native,"with thickness, SAROS","age, per 10 years",309,0.675968135,0.5407998529,0.8449205693,0.0005808707078
+native,"with thickness, SAROS","attenuation, per 20 HU",309,0.4861096194,0.3730399997,0.6334510032,9.293412384e-08
+native,"with thickness, SAROS","slice interval, per mm",309,0.4055774273,0.2670351198,0.6159978118,2.314496117e-05
+native,"with thickness, SAROS","slice thickness, per mm",309,1.759294573,1.154091396,2.681865063,0.008634152497
+native,80 HU or more,female,877,1.497902161,1.083676084,2.070462677,0.0144243448
+native,80 HU or more,"age, per 10 years",877,0.7546234565,0.683402414,0.8332668271,2.604171969e-08
+native,80 HU or more,"attenuation, per 20 HU",877,0.8101644085,0.6666570741,0.98456372,0.03431450479
+native,80 HU or more,"slice interval, per mm",877,0.7853455941,0.6627790723,0.9305781186,0.005253977003
+native,80 HU or more,SAROS,877,0.3175791223,0.1697504228,0.5941457893,0.0003319637514
+native,80 HU or more,autoPET,877,0.3329613041,0.1996276044,0.5553501999,2.516222388e-05
+native,attenuation in classes,female,1812,1.912364507,1.522051853,2.402768342,2.599256668e-08
+native,attenuation in classes,"age, per 10 years",1812,0.778945169,0.7244844383,0.8374998057,1.425266287e-11
+native,attenuation in classes,"slice interval, per mm",1812,0.7274385067,0.6529341358,0.8104443497,7.821567222e-09
+native,attenuation in classes,55 to 80 HU,1812,0.3912209596,0.2806962049,0.545265082,3.018744309e-08
+native,attenuation in classes,80 to 100 HU,1812,0.2303295539,0.1643981062,0.322702643,1.418493471e-17
+native,attenuation in classes,100 to 125 HU,1812,0.1609493433,0.1107517276,0.2338987542,9.90573024e-22
+native,attenuation in classes,125 HU or more,1812,0.1696934795,0.100935539,0.2852897727,2.203243618e-11
+native,attenuation in classes,SAROS,1812,0.4066815598,0.2867741059,0.5767253307,4.465805681e-07
+native,attenuation in classes,autoPET,1812,0.3691191021,0.257297569,0.5295382775,6.207918383e-08
+inference,all covariates,female,1812,2.159004882,1.726415871,2.699987968,1.51620008e-11
+inference,all covariates,"age, per 10 years",1812,0.7931731684,0.7372226817,0.8533699392,5.354408719e-10
+inference,all covariates,"attenuation, per 20 HU",1812,0.609388038,0.5563760588,0.6674510431,1.459636304e-26
+inference,all covariates,"slice interval, per mm",1812,0.9100074657,0.8193495641,1.010696318,0.07819550045
+inference,all covariates,SAROS,1812,0.4762301432,0.3381658948,0.6706623961,2.16695515e-05
+inference,all covariates,autoPET,1812,0.4944835394,0.3499725787,0.6986660832,6.518590137e-05
+inference,with the size of the left iliac label,female,1812,1.913460308,1.510648796,2.423680714,7.421634201e-08
+inference,with the size of the left iliac label,"age, per 10 years",1812,0.8061125193,0.7484960327,0.8681641123,1.223205129e-08
+inference,with the size of the left iliac label,"attenuation, per 20 HU",1812,0.6070122664,0.554337568,0.6646922611,4.345988947e-27
+inference,with the size of the left iliac label,"slice interval, per mm",1812,0.9171327957,0.8260299076,1.018283427,0.1051167966
+inference,with the size of the left iliac label,"left iliac cross-section, per 100 mm2",1812,0.6985447847,0.5553545092,0.8786546398,0.002174784062
+inference,with the size of the left iliac label,SAROS,1812,0.5617384701,0.3926465077,0.8036493452,0.001597949602
+inference,with the size of the left iliac label,autoPET,1812,0.6007699851,0.4165685324,0.8664230419,0.006382594451
+inference,"with thickness, SAROS and autoPET",female,1319,2.37144067,1.828593442,3.075440784,7.487039821e-11
+inference,"with thickness, SAROS and autoPET","age, per 10 years",1319,0.745956734,0.6827941111,0.8149622851,8.428220283e-11
+inference,"with thickness, SAROS and autoPET","attenuation, per 20 HU",1319,0.5732833467,0.5098857028,0.6445636616,1.341022809e-20
+inference,"with thickness, SAROS and autoPET","slice interval, per mm",1319,0.5929488268,0.4274538153,0.8225176584,0.001747334891
+inference,"with thickness, SAROS and autoPET","slice thickness, per mm",1319,1.680626917,1.161470964,2.43183594,0.005887101594
+inference,"with thickness, SAROS and autoPET",autoPET,1319,1.106987299,0.7840341621,1.562968733,0.563583427
+inference,"with thickness, SAROS",female,309,2.147031482,1.266802796,3.638880652,0.004532144744
+inference,"with thickness, SAROS","age, per 10 years",309,0.7386342556,0.6056486331,0.9008202672,0.00277819308
+inference,"with thickness, SAROS","attenuation, per 20 HU",309,0.526138949,0.4106392572,0.6741250107,3.807354386e-07
+inference,"with thickness, SAROS","slice interval, per mm",309,0.4925119904,0.3154288866,0.7690102935,0.001837784432
+inference,"with thickness, SAROS","slice thickness, per mm",309,1.933290777,1.197469231,3.12126035,0.006989896932
+inference,80 HU or more,female,877,1.708712615,1.260815705,2.315722105,0.0005517984098
+inference,80 HU or more,"age, per 10 years",877,0.783178554,0.7124076792,0.8609798368,4.246280551e-07
+inference,80 HU or more,"attenuation, per 20 HU",877,0.7644466816,0.6386308119,0.9150493807,0.003416238127
+inference,80 HU or more,"slice interval, per mm",877,0.9718356208,0.8303476046,1.137432647,0.7219377208
+inference,80 HU or more,SAROS,877,0.4488551568,0.2492318246,0.8083676797,0.007614616844
+inference,80 HU or more,autoPET,877,0.5176629337,0.3152053317,0.8501598354,0.009287343775
+inference,attenuation in classes,female,1812,2.030980365,1.618850204,2.548031456,9.193282382e-10
+inference,attenuation in classes,"age, per 10 years",1812,0.8019900572,0.7460914165,0.8620767343,2.149391263e-09
+inference,attenuation in classes,"slice interval, per mm",1812,0.9148488747,0.8238502642,1.015898762,0.09593652536
+inference,attenuation in classes,55 to 80 HU,1812,0.4598694179,0.3219858771,0.6567986256,1.941300666e-05
+inference,attenuation in classes,80 to 100 HU,1812,0.2444646411,0.1720730171,0.347311634,3.761971698e-15
+inference,attenuation in classes,100 to 125 HU,1812,0.1672790032,0.1151655324,0.2429743026,6.095558664e-21
+inference,attenuation in classes,125 HU or more,1812,0.1495977387,0.08985414404,0.2490645663,2.78332477e-13
+inference,attenuation in classes,SAROS,1812,0.548267437,0.3858704873,0.7790105548,0.0007982290769
+inference,attenuation in classes,autoPET,1812,0.5540097847,0.3848547467,0.7975134623,0.001487104816

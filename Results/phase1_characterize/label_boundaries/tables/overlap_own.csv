@@ -1,0 +1,9 @@
+group,quantity,events,n,pct,lo,hi,method,median,q1,q3
+all,disconnected,349,591,59.05245347,55.04189327,62.94609301,Wilson_independent_case_proxies,,,
+Dice of both labels at least 0.9,disconnected,259,485,53.40206186,48.95316825,57.79748668,Wilson_independent_case_proxies,,,
+Dice of a label below 0.9,disconnected,90,106,84.90566038,76.87968487,90.49014142,Wilson_independent_case_proxies,,,
+Dice of both labels at least 0.95,disconnected,128,281,45.55160142,39.827781,51.39540677,Wilson_independent_case_proxies,,,
+disconnected,"Dice, ivc",,349,,0.9465685197,0.9551623524,,0.9508859643,0.9156118143,0.9672676623
+disconnected,"Dice, left",,349,,0.9496605011,0.9544165529,,0.9519663994,0.9272638117,0.9623292273
+joined,"Dice, ivc",,242,,0.9648441477,0.9691849823,,0.9668004729,0.9565662304,0.9749775901
+joined,"Dice, left",,242,,0.958135929,0.9618238002,,0.9601676701,0.9486110461,0.967172681

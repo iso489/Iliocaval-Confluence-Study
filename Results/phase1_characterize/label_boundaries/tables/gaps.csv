@@ -1,0 +1,487 @@
+subset,measure,above_mm,grid,events,n,pct,lo,hi,method,before,after,gained,lost,p,at_least_mm
+All,bridging gap,0,native,892,1873,47.62413241,45.37624399,49.91905455,cohort_stratified_participant_percentile,,,,,,
+All,bridging gap,0,inference,1095,1873,58.46235985,56.20969399,60.72939256,cohort_stratified_participant_percentile,,,,,,
+All,bridging gap,0,inference minus native,203,1873,10.83822744,9.414862858,12.28634752,cohort_stratified_participant_percentile,47.62413241,58.46235985,205,2,4.887590599e-43,
+All,bridging gap,1.5,native,803,1873,42.87239722,40.67164179,45.1836083,cohort_stratified_participant_percentile,,,,,,
+All,bridging gap,1.5,inference,732,1873,39.08168713,36.90660311,41.28248302,cohort_stratified_participant_percentile,,,,,,
+All,bridging gap,1.5,inference minus native,-71,1873,-3.790710091,-5,-2.635790285,cohort_stratified_participant_percentile,42.87239722,39.08168713,29,100,1.837029791e-09,
+All,bridging gap,,native,804,1873,42.92578751,40.71504803,45.22396114,cohort_stratified_participant_percentile,,,,,,1.5
+All,bridging gap,,inference,1095,1873,58.46235985,56.20969399,60.72939256,cohort_stratified_participant_percentile,,,,,,1.5
+All,bridging gap,,inference minus native,291,1873,15.53657234,13.89174409,17.20147291,cohort_stratified_participant_percentile,42.92578751,58.46235985,291,0,6.648680387e-63,1.5
+All,bridging gap,3,native,590,1873,31.50026695,29.51871658,33.5630965,cohort_stratified_participant_percentile,,,,,,
+All,bridging gap,3,inference,565,1873,30.16550988,28.16890266,32.25108513,cohort_stratified_participant_percentile,,,,,,
+All,bridging gap,3,inference minus native,-25,1873,-1.334757074,-2.267821422,-0.4282597961,cohort_stratified_participant_percentile,31.50026695,30.16550988,25,50,0.001308800048,
+All,bridging gap,,native,608,1873,32.46129204,30.45749072,34.5639874,cohort_stratified_participant_percentile,,,,,,3
+All,bridging gap,,inference,686,1873,36.62573412,34.53261623,38.77884511,cohort_stratified_participant_percentile,,,,,,3
+All,bridging gap,,inference minus native,78,1873,4.164442072,3.120001079,5.246422893,cohort_stratified_participant_percentile,32.46129204,36.62573412,89,11,7.482807281e-14,3
+All,bridging gap,5,native,398,1873,21.24933262,19.40138963,23.11865647,cohort_stratified_participant_percentile,,,,,,
+All,bridging gap,5,inference,433,1873,23.11799253,21.22484441,25.05275384,cohort_stratified_participant_percentile,,,,,,
+All,bridging gap,5,inference minus native,35,1873,1.868659904,1.205387687,2.576524126,cohort_stratified_participant_percentile,21.24933262,23.11799253,39,4,1.110218473e-07,
+All,bridging gap,,native,487,1873,26.00106781,24.07397568,27.95704684,cohort_stratified_participant_percentile,,,,,,5
+All,bridging gap,,inference,433,1873,23.11799253,21.22484441,25.05275384,cohort_stratified_participant_percentile,,,,,,5
+All,bridging gap,,inference minus native,-54,1873,-2.88307528,-3.747357258,-2.040816327,cohort_stratified_participant_percentile,26.00106781,23.11799253,7,61,2.984049329e-10,5
+All,bridging gap,10,native,208,1873,11.10517886,9.706537313,12.54672151,cohort_stratified_participant_percentile,,,,,,
+All,bridging gap,10,inference,227,1873,12.11959423,10.66098081,13.60221461,cohort_stratified_participant_percentile,,,,,,
+All,bridging gap,10,inference minus native,19,1873,1.014415376,0.5324813632,1.548318206,cohort_stratified_participant_percentile,11.10517886,12.11959423,21,2,4.603724578e-05,
+All,bridging gap,,native,242,1873,12.92044848,11.43305087,14.41636522,cohort_stratified_participant_percentile,,,,,,10
+All,bridging gap,,inference,227,1873,12.11959423,10.66098081,13.60221461,cohort_stratified_participant_percentile,,,,,,10
+All,bridging gap,,inference minus native,-15,1873,-0.8008542445,-1.370585134,-0.2673796791,cohort_stratified_participant_percentile,12.92044848,12.11959423,6,21,0.004653197209,10
+All,dominant gap,0,native,1488,1873,79.44474106,77.557579,81.33617962,cohort_stratified_participant_percentile,,,,,,
+All,dominant gap,0,inference,1622,1873,86.59903897,84.98148633,88.20404525,cohort_stratified_participant_percentile,,,,,,
+All,dominant gap,0,inference minus native,134,1873,7.154297918,5.98284842,8.315671584,cohort_stratified_participant_percentile,79.44474106,86.59903897,134,0,4.325621774e-30,
+All,dominant gap,1.5,native,1409,1873,75.2269087,73.22580645,77.22935256,cohort_stratified_participant_percentile,,,,,,
+All,dominant gap,1.5,inference,1365,1873,72.87773625,70.79124507,74.97360084,cohort_stratified_participant_percentile,,,,,,
+All,dominant gap,1.5,inference minus native,-44,1873,-2.349172451,-3.638309256,-1.124799143,cohort_stratified_participant_percentile,75.2269087,72.87773625,50,94,0.001027485034,
+All,dominant gap,,native,1410,1873,75.28029899,73.27356588,77.28005945,cohort_stratified_participant_percentile,,,,,,1.5
+All,dominant gap,,inference,1622,1873,86.59903897,84.98148633,88.20404525,cohort_stratified_participant_percentile,,,,,,1.5
+All,dominant gap,,inference minus native,212,1873,11.31873999,9.893033753,12.75917065,cohort_stratified_participant_percentile,75.28029899,86.59903897,212,0,2.980017235e-46,1.5
+All,dominant gap,3,native,1057,1873,56.4335291,54.18006431,58.71930921,cohort_stratified_participant_percentile,,,,,,
+All,dominant gap,3,inference,1126,1873,60.11745862,57.87525429,62.39224138,cohort_stratified_participant_percentile,,,,,,
+All,dominant gap,3,inference minus native,69,1873,3.683929525,2.426153229,4.909284952,cohort_stratified_participant_percentile,56.4335291,60.11745862,105,36,4.023349549e-08,
+All,dominant gap,,native,1081,1873,57.71489589,55.46661202,60.01053741,cohort_stratified_participant_percentile,,,,,,3
+All,dominant gap,,inference,1214,1873,64.81580352,62.56711782,67.0212766,cohort_stratified_participant_percentile,,,,,,3
+All,dominant gap,,inference minus native,133,1873,7.100907635,5.755763508,8.466544582,cohort_stratified_participant_percentile,57.71489589,64.81580352,152,19,3.802513829e-22,3
+All,dominant gap,5,native,723,1873,38.60117459,36.4120499,40.84356647,cohort_stratified_participant_percentile,,,,,,
+All,dominant gap,5,inference,781,1873,41.697811,39.4890216,43.97915517,cohort_stratified_participant_percentile,,,,,,
+All,dominant gap,5,inference minus native,58,1873,3.096636412,2.120834606,4.113247863,cohort_stratified_participant_percentile,38.60117459,41.697811,74,16,1.173678751e-09,
+All,dominant gap,,native,830,1873,44.31393486,42.09670809,46.61614445,cohort_stratified_participant_percentile,,,,,,5
+All,dominant gap,,inference,781,1873,41.697811,39.4890216,43.97915517,cohort_stratified_participant_percentile,,,,,,5
+All,dominant gap,,inference minus native,-49,1873,-2.616123865,-3.823736401,-1.453097414,cohort_stratified_participant_percentile,44.31393486,41.697811,39,88,1.696903976e-05,5
+All,dominant gap,10,native,364,1873,19.434063,17.68487892,21.22190343,cohort_stratified_participant_percentile,,,,,,
+All,dominant gap,10,inference,390,1873,20.82221036,19.0399137,22.63948498,cohort_stratified_participant_percentile,,,,,,
+All,dominant gap,10,inference minus native,26,1873,1.388147357,0.7470651014,2.074495686,cohort_stratified_participant_percentile,19.434063,20.82221036,33,7,4.696410263e-05,
+All,dominant gap,,native,398,1873,21.24933262,19.45795196,23.08917626,cohort_stratified_participant_percentile,,,,,,10
+All,dominant gap,,inference,390,1873,20.82221036,19.0399137,22.63948498,cohort_stratified_participant_percentile,,,,,,10
+All,dominant gap,,inference minus native,-8,1873,-0.4271222637,-1.173975115,0.3186404673,cohort_stratified_participant_percentile,21.24933262,20.82221036,21,29,0.2578990353,10
+AMOS,bridging gap,0,native,334,493,67.7484787,63.49875118,71.72375227,Wilson_independent_case_proxies,,,,,,
+AMOS,bridging gap,0,inference,374,493,75.86206897,71.8940834,79.43013592,Wilson_independent_case_proxies,,,,,,
+AMOS,bridging gap,0,inference minus native,40,493,8.113590264,5.679513185,10.7505071,cohort_stratified_participant_percentile,67.7484787,75.86206897,42,2,1.63729645e-09,
+AMOS,bridging gap,1.5,native,320,493,64.90872211,60.59533894,68.99156396,Wilson_independent_case_proxies,,,,,,
+AMOS,bridging gap,1.5,inference,314,493,63.69168357,59.3560245,67.81562102,Wilson_independent_case_proxies,,,,,,
+AMOS,bridging gap,1.5,inference minus native,-6,493,-1.21703854,-4.056795132,1.419878296,cohort_stratified_participant_percentile,64.90872211,63.69168357,20,26,0.3763444935,
+AMOS,bridging gap,,native,320,493,64.90872211,60.59533894,68.99156396,Wilson_independent_case_proxies,,,,,,1.5
+AMOS,bridging gap,,inference,374,493,75.86206897,71.8940834,79.43013592,Wilson_independent_case_proxies,,,,,,1.5
+AMOS,bridging gap,,inference minus native,54,493,10.95334686,8.31643002,13.79310345,cohort_stratified_participant_percentile,64.90872211,75.86206897,54,0,2.00489608e-13,1.5
+AMOS,bridging gap,3,native,276,493,55.98377282,51.57233875,60.3026767,Wilson_independent_case_proxies,,,,,,
+AMOS,bridging gap,3,inference,253,493,51.31845842,46.91326008,55.70326874,Wilson_independent_case_proxies,,,,,,
+AMOS,bridging gap,3,inference minus native,-23,493,-4.665314402,-7.099391481,-2.231237323,cohort_stratified_participant_percentile,55.98377282,51.31845842,8,31,0.0002305526208,
+AMOS,bridging gap,,native,276,493,55.98377282,51.57233875,60.3026767,Wilson_independent_case_proxies,,,,,,3
+AMOS,bridging gap,,inference,300,493,60.85192698,56.47548081,65.06056416,Wilson_independent_case_proxies,,,,,,3
+AMOS,bridging gap,,inference minus native,24,493,4.868154158,2.636916836,7.302231237,cohort_stratified_participant_percentile,55.98377282,60.85192698,29,5,3.855610716e-05,3
+AMOS,bridging gap,5,native,181,493,36.71399594,32.57700815,41.05643212,Wilson_independent_case_proxies,,,,,,
+AMOS,bridging gap,5,inference,204,493,41.37931034,37.11476887,45.77715802,Wilson_independent_case_proxies,,,,,,
+AMOS,bridging gap,5,inference minus native,23,493,4.665314402,2.636916836,6.896551724,cohort_stratified_participant_percentile,36.71399594,41.37931034,25,2,9.584005666e-06,
+AMOS,bridging gap,,native,234,493,47.46450304,43.0931983,51.87501549,Wilson_independent_case_proxies,,,,,,5
+AMOS,bridging gap,,inference,204,493,41.37931034,37.11476887,45.77715802,Wilson_independent_case_proxies,,,,,,5
+AMOS,bridging gap,,inference minus native,-30,493,-6.085192698,-8.519269777,-3.853955375,cohort_stratified_participant_percentile,47.46450304,41.37931034,3,33,5.733031438e-07,5
+AMOS,bridging gap,10,native,110,493,22.31237323,18.85929255,26.19360206,Wilson_independent_case_proxies,,,,,,
+AMOS,bridging gap,10,inference,123,493,24.94929006,21.33312834,28.95282392,Wilson_independent_case_proxies,,,,,,
+AMOS,bridging gap,10,inference minus native,13,493,2.636916836,1.21703854,4.259634888,cohort_stratified_participant_percentile,22.31237323,24.94929006,14,1,0.000789112989,
+AMOS,bridging gap,,native,136,493,27.5862069,23.82565637,31.69335356,Wilson_independent_case_proxies,,,,,,10
+AMOS,bridging gap,,inference,123,493,24.94929006,21.33312834,28.95282392,Wilson_independent_case_proxies,,,,,,10
+AMOS,bridging gap,,inference minus native,-13,493,-2.636916836,-4.259634888,-1.014198783,cohort_stratified_participant_percentile,27.5862069,24.94929006,2,15,0.001616222215,10
+AMOS,dominant gap,0,native,429,493,87.01825558,83.76284876,89.70122988,Wilson_independent_case_proxies,,,,,,
+AMOS,dominant gap,0,inference,455,493,92.29208925,89.59715758,94.33303636,Wilson_independent_case_proxies,,,,,,
+AMOS,dominant gap,0,inference minus native,26,493,5.273833671,3.448275862,7.302231237,cohort_stratified_participant_percentile,87.01825558,92.29208925,26,0,3.414173577e-07,
+AMOS,dominant gap,1.5,native,420,493,85.19269777,81.78571935,88.05547321,Wilson_independent_case_proxies,,,,,,
+AMOS,dominant gap,1.5,inference,428,493,86.81541582,83.54229146,89.51924428,Wilson_independent_case_proxies,,,,,,
+AMOS,dominant gap,1.5,inference minus native,8,493,1.622718053,-0.6085192698,3.853955375,cohort_stratified_participant_percentile,85.19269777,86.81541582,20,12,0.1572992071,
+AMOS,dominant gap,,native,420,493,85.19269777,81.78571935,88.05547321,Wilson_independent_case_proxies,,,,,,1.5
+AMOS,dominant gap,,inference,455,493,92.29208925,89.59715758,94.33303636,Wilson_independent_case_proxies,,,,,,1.5
+AMOS,dominant gap,,inference minus native,35,493,7.099391481,4.868154158,9.53346856,cohort_stratified_participant_percentile,85.19269777,92.29208925,35,0,3.297053269e-09,1.5
+AMOS,dominant gap,3,native,376,493,76.26774848,72.3182176,79.81108751,Wilson_independent_case_proxies,,,,,,
+AMOS,dominant gap,3,inference,393,493,79.71602434,75.94300337,83.02953099,Wilson_independent_case_proxies,,,,,,
+AMOS,dominant gap,3,inference minus native,17,493,3.448275862,1.21703854,5.882352941,cohort_stratified_participant_percentile,76.26774848,79.71602434,27,10,0.005193459738,
+AMOS,dominant gap,,native,376,493,76.26774848,72.3182176,79.81108751,Wilson_independent_case_proxies,,,,,,3
+AMOS,dominant gap,,inference,404,493,81.94726166,78.30921111,85.09129511,Wilson_independent_case_proxies,,,,,,3
+AMOS,dominant gap,,inference minus native,28,493,5.679513185,3.448275862,8.113590264,cohort_stratified_participant_percentile,76.26774848,81.94726166,31,3,1.571197824e-06,3
+AMOS,dominant gap,5,native,289,493,58.62068966,54.22284198,62.88523113,Wilson_independent_case_proxies,,,,,,
+AMOS,dominant gap,5,inference,311,493,63.0831643,58.7374598,67.22655704,Wilson_independent_case_proxies,,,,,,
+AMOS,dominant gap,5,inference minus native,22,493,4.462474645,2.231237323,6.896551724,cohort_stratified_participant_percentile,58.62068966,63.0831643,29,7,0.0002457327799,
+AMOS,dominant gap,,native,325,493,65.92292089,61.63036625,69.96925114,Wilson_independent_case_proxies,,,,,,5
+AMOS,dominant gap,,inference,311,493,63.0831643,58.7374598,67.22655704,Wilson_independent_case_proxies,,,,,,5
+AMOS,dominant gap,,inference minus native,-14,493,-2.839756592,-5.273833671,-0.4056795132,cohort_stratified_participant_percentile,65.92292089,63.0831643,12,26,0.02314093131,5
+AMOS,dominant gap,10,native,176,493,35.69979716,31.59604066,40.02468513,Wilson_independent_case_proxies,,,,,,
+AMOS,dominant gap,10,inference,190,493,38.53955375,34.3477721,42.90855424,Wilson_independent_case_proxies,,,,,,
+AMOS,dominant gap,10,inference minus native,14,493,2.839756592,1.014198783,4.868154158,cohort_stratified_participant_percentile,35.69979716,38.53955375,19,5,0.004266724822,
+AMOS,dominant gap,,native,197,493,39.95943205,35.72939988,44.34472673,Wilson_independent_case_proxies,,,,,,10
+AMOS,dominant gap,,inference,190,493,38.53955375,34.3477721,42.90855424,Wilson_independent_case_proxies,,,,,,10
+AMOS,dominant gap,,inference minus native,-7,493,-1.419878296,-3.651115619,0.8113590264,cohort_stratified_participant_percentile,39.95943205,38.53955375,13,20,0.2230174699,10
+SAROS,bridging gap,0,native,177,366,48.36065574,43.28461879,53.47074767,Wilson_independent_case_proxies,,,,,,
+SAROS,bridging gap,0,inference,223,366,60.92896175,55.84159384,65.78929639,Wilson_independent_case_proxies,,,,,,
+SAROS,bridging gap,0,inference minus native,46,366,12.56830601,9.289617486,16.12021858,cohort_stratified_participant_percentile,48.36065574,60.92896175,46,0,1.182529885e-11,
+SAROS,bridging gap,1.5,native,155,366,42.34972678,37.3927869,47.46558994,Wilson_independent_case_proxies,,,,,,
+SAROS,bridging gap,1.5,inference,145,366,39.61748634,34.73945706,44.71119722,Wilson_independent_case_proxies,,,,,,
+SAROS,bridging gap,1.5,inference minus native,-10,366,-2.732240437,-5.191256831,-0.2732240437,cohort_stratified_participant_percentile,42.34972678,39.61748634,6,16,0.03300625766,
+SAROS,bridging gap,,native,156,366,42.62295082,37.65898494,47.74016415,Wilson_independent_case_proxies,,,,,,1.5
+SAROS,bridging gap,,inference,223,366,60.92896175,55.84159384,65.78929639,Wilson_independent_case_proxies,,,,,,1.5
+SAROS,bridging gap,,inference minus native,67,366,18.30601093,14.48087432,22.40437158,cohort_stratified_participant_percentile,42.62295082,60.92896175,67,0,2.715071322e-16,1.5
+SAROS,bridging gap,3,native,117,366,31.96721311,27.39800143,36.91102968,Wilson_independent_case_proxies,,,,,,
+SAROS,bridging gap,3,inference,112,366,30.6010929,26.10164847,35.50352136,Wilson_independent_case_proxies,,,,,,
+SAROS,bridging gap,3,inference minus native,-5,366,-1.366120219,-3.278688525,0.5464480874,cohort_stratified_participant_percentile,31.96721311,30.6010929,4,9,0.1655178587,
+SAROS,bridging gap,,native,128,366,34.9726776,30.2660737,39.99145223,Wilson_independent_case_proxies,,,,,,3
+SAROS,bridging gap,,inference,133,366,36.33879781,31.57675674,41.38463047,Wilson_independent_case_proxies,,,,,,3
+SAROS,bridging gap,,inference minus native,5,366,1.366120219,-0.8196721311,3.551912568,cohort_stratified_participant_percentile,34.9726776,36.33879781,11,6,0.2252529064,3
+SAROS,bridging gap,5,native,83,366,22.67759563,18.68428552,27.23848889,Wilson_independent_case_proxies,,,,,,
+SAROS,bridging gap,5,inference,88,366,24.04371585,19.94963264,28.67700305,Wilson_independent_case_proxies,,,,,,
+SAROS,bridging gap,5,inference minus native,5,366,1.366120219,0,2.732240437,cohort_stratified_participant_percentile,22.67759563,24.04371585,6,1,0.05878172136,
+SAROS,bridging gap,,native,95,366,25.95628415,21.73112385,30.68091763,Wilson_independent_case_proxies,,,,,,5
+SAROS,bridging gap,,inference,88,366,24.04371585,19.94963264,28.67700305,Wilson_independent_case_proxies,,,,,,5
+SAROS,bridging gap,,inference minus native,-7,366,-1.912568306,-3.551912568,-0.5464480874,cohort_stratified_participant_percentile,25.95628415,24.04371585,0,7,0.008150971594,5
+SAROS,bridging gap,10,native,39,366,10.6557377,7.893354992,14.23544016,Wilson_independent_case_proxies,,,,,,
+SAROS,bridging gap,10,inference,42,366,11.47540984,8.602700809,15.14841111,Wilson_independent_case_proxies,,,,,,
+SAROS,bridging gap,10,inference minus native,3,366,0.8196721311,0,1.912568306,cohort_stratified_participant_percentile,10.6557377,11.47540984,3,0,0.08326451666,
+SAROS,bridging gap,,native,42,366,11.47540984,8.602700809,15.14841111,Wilson_independent_case_proxies,,,,,,10
+SAROS,bridging gap,,inference,42,366,11.47540984,8.602700809,15.14841111,Wilson_independent_case_proxies,,,,,,10
+SAROS,bridging gap,,inference minus native,0,366,0,-1.092896175,1.092896175,cohort_stratified_participant_percentile,11.47540984,11.47540984,2,2,1,10
+SAROS,dominant gap,0,native,277,366,75.68306011,71.03602497,79.79656708,Wilson_independent_case_proxies,,,,,,
+SAROS,dominant gap,0,inference,317,366,86.61202186,82.7405097,89.72297259,Wilson_independent_case_proxies,,,,,,
+SAROS,dominant gap,0,inference minus native,40,366,10.92896175,7.923497268,14.20765027,cohort_stratified_participant_percentile,75.68306011,86.61202186,40,0,2.539628589e-10,
+SAROS,dominant gap,1.5,native,259,366,70.76502732,65.90878394,75.1899075,Wilson_independent_case_proxies,,,,,,
+SAROS,dominant gap,1.5,inference,264,366,72.13114754,67.32607613,76.4764766,Wilson_independent_case_proxies,,,,,,
+SAROS,dominant gap,1.5,inference minus native,5,366,1.366120219,-1.639344262,4.371584699,cohort_stratified_participant_percentile,70.76502732,72.13114754,18,13,0.3691714163,
+SAROS,dominant gap,,native,260,366,71.03825137,66.1918369,75.4476268,Wilson_independent_case_proxies,,,,,,1.5
+SAROS,dominant gap,,inference,317,366,86.61202186,82.7405097,89.72297259,Wilson_independent_case_proxies,,,,,,1.5
+SAROS,dominant gap,,inference minus native,57,366,15.57377049,12.02185792,19.3989071,cohort_stratified_participant_percentile,71.03825137,86.61202186,57,0,4.358119027e-14,1.5
+SAROS,dominant gap,3,native,204,366,55.73770492,50.6156453,60.74057207,Wilson_independent_case_proxies,,,,,,
+SAROS,dominant gap,3,inference,216,366,59.01639344,53.90962905,63.9358554,Wilson_independent_case_proxies,,,,,,
+SAROS,dominant gap,3,inference minus native,12,366,3.278688525,0.5464480874,6.284153005,cohort_stratified_participant_percentile,55.73770492,59.01639344,20,8,0.02334220201,
+SAROS,dominant gap,,native,225,366,61.47540984,56.39503265,66.3174021,Wilson_independent_case_proxies,,,,,,3
+SAROS,dominant gap,,inference,239,366,65.30054645,60.28769971,69.99554662,Wilson_independent_case_proxies,,,,,,3
+SAROS,dominant gap,,inference minus native,14,366,3.825136612,0.8196721311,6.830601093,cohort_stratified_participant_percentile,61.47540984,65.30054645,23,9,0.01332832878,3
+SAROS,dominant gap,5,native,140,366,38.25136612,33.41878949,43.3280035,Wilson_independent_case_proxies,,,,,,
+SAROS,dominant gap,5,inference,152,366,41.53005464,36.59513024,46.64092983,Wilson_independent_case_proxies,,,,,,
+SAROS,dominant gap,5,inference minus native,12,366,3.278688525,1.092896175,5.737704918,cohort_stratified_participant_percentile,38.25136612,41.53005464,16,4,0.007290358092,
+SAROS,dominant gap,,native,157,366,42.89617486,37.92533856,48.01458279,Wilson_independent_case_proxies,,,,,,5
+SAROS,dominant gap,,inference,152,366,41.53005464,36.59513024,46.64092983,Wilson_independent_case_proxies,,,,,,5
+SAROS,dominant gap,,inference minus native,-5,366,-1.366120219,-3.825136612,1.092896175,cohort_stratified_participant_percentile,42.89617486,41.53005464,9,14,0.2971465303,5
+SAROS,dominant gap,10,native,66,366,18.03278689,14.43253271,22.29711335,Wilson_independent_case_proxies,,,,,,
+SAROS,dominant gap,10,inference,70,366,19.12568306,15.42531624,23.46741884,Wilson_independent_case_proxies,,,,,,
+SAROS,dominant gap,10,inference minus native,4,366,1.092896175,0,2.459016393,cohort_stratified_participant_percentile,18.03278689,19.12568306,5,1,0.1024704349,
+SAROS,dominant gap,,native,72,366,19.67213115,15.92356763,24.05071197,Wilson_independent_case_proxies,,,,,,10
+SAROS,dominant gap,,inference,70,366,19.12568306,15.42531624,23.46741884,Wilson_independent_case_proxies,,,,,,10
+SAROS,dominant gap,,inference minus native,-2,366,-0.5464480874,-2.18579235,0.8196721311,cohort_stratified_participant_percentile,19.67213115,19.12568306,3,5,0.4795001222,10
+autoPET,bridging gap,0,native,381,1014,37.5739645,34.36247315,40.80639261,cohort_stratified_participant_percentile,,,,,,
+autoPET,bridging gap,0,inference,498,1014,49.11242604,45.82104228,52.5391022,cohort_stratified_participant_percentile,,,,,,
+autoPET,bridging gap,0,inference minus native,117,1014,11.53846154,9.626575862,13.58751351,cohort_stratified_participant_percentile,37.5739645,49.11242604,117,0,3.568400976e-25,
+autoPET,bridging gap,1.5,native,328,1014,32.34714004,29.24428621,35.4872211,cohort_stratified_participant_percentile,,,,,,
+autoPET,bridging gap,1.5,inference,273,1014,26.92307692,23.93247269,29.97061704,cohort_stratified_participant_percentile,,,,,,
+autoPET,bridging gap,1.5,inference minus native,-55,1014,-5.424063116,-6.93763218,-3.956478734,cohort_stratified_participant_percentile,32.34714004,26.92307692,3,58,7.865112243e-12,
+autoPET,bridging gap,,native,328,1014,32.34714004,29.24428621,35.4872211,cohort_stratified_participant_percentile,,,,,,1.5
+autoPET,bridging gap,,inference,498,1014,49.11242604,45.82104228,52.5391022,cohort_stratified_participant_percentile,,,,,,1.5
+autoPET,bridging gap,,inference minus native,170,1014,16.765286,14.45541634,19.1468254,cohort_stratified_participant_percentile,32.34714004,49.11242604,170,0,1.583852241e-36,1.5
+autoPET,bridging gap,3,native,197,1014,19.42800789,16.82575174,22.13363826,cohort_stratified_participant_percentile,,,,,,
+autoPET,bridging gap,3,inference,200,1014,19.72386588,17.01696473,22.46316289,cohort_stratified_participant_percentile,,,,,,
+autoPET,bridging gap,3,inference minus native,3,1014,0.2958579882,-0.6849315068,1.277013752,cohort_stratified_participant_percentile,19.42800789,19.72386588,13,10,0.8334652718,
+autoPET,bridging gap,,native,204,1014,20.1183432,17.50233566,22.87141615,cohort_stratified_participant_percentile,,,,,,3
+autoPET,bridging gap,,inference,253,1014,24.95069034,22.03385568,27.89317507,cohort_stratified_participant_percentile,,,,,,3
+autoPET,bridging gap,,inference minus native,49,1014,4.83234714,3.510531595,6.219151037,cohort_stratified_participant_percentile,20.1183432,24.95069034,49,0,2.420026791e-11,3
+autoPET,bridging gap,5,native,134,1014,13.21499014,10.98901099,15.47388781,cohort_stratified_participant_percentile,,,,,,
+autoPET,bridging gap,5,inference,141,1014,13.90532544,11.60439779,16.24519734,cohort_stratified_participant_percentile,,,,,,
+autoPET,bridging gap,5,inference minus native,7,1014,0.6903353057,0.1913875598,1.28458498,cohort_stratified_participant_percentile,13.21499014,13.90532544,8,1,0.02363510198,
+autoPET,bridging gap,,native,158,1014,15.58185404,13.16306483,18.01980198,cohort_stratified_participant_percentile,,,,,,5
+autoPET,bridging gap,,inference,141,1014,13.90532544,11.60439779,16.24519734,cohort_stratified_participant_percentile,,,,,,5
+autoPET,bridging gap,,inference minus native,-17,1014,-1.6765286,-2.654867257,-0.7812309451,cohort_stratified_participant_percentile,15.58185404,13.90532544,4,21,0.003925202834,5
+autoPET,bridging gap,10,native,59,1014,5.818540434,4.313705823,7.389162562,cohort_stratified_participant_percentile,,,,,,
+autoPET,bridging gap,10,inference,62,1014,6.114398422,4.595377741,7.692307692,cohort_stratified_participant_percentile,,,,,,
+autoPET,bridging gap,10,inference minus native,3,1014,0.2958579882,-0.09940357853,0.78125,cohort_stratified_participant_percentile,5.818540434,6.114398422,4,1,0.1222363554,
+autoPET,bridging gap,,native,64,1014,6.311637081,4.738388351,7.933435993,cohort_stratified_participant_percentile,,,,,,10
+autoPET,bridging gap,,inference,62,1014,6.114398422,4.595377741,7.692307692,cohort_stratified_participant_percentile,,,,,,10
+autoPET,bridging gap,,inference minus native,-2,1014,-0.1972386588,-0.6924009166,0.2929759095,cohort_stratified_participant_percentile,6.311637081,6.114398422,2,4,0.5126907603,10
+autoPET,dominant gap,0,native,782,1014,77.12031558,74.34338507,79.88375931,cohort_stratified_participant_percentile,,,,,,
+autoPET,dominant gap,0,inference,850,1014,83.82642998,81.37924054,86.247574,cohort_stratified_participant_percentile,,,,,,
+autoPET,dominant gap,0,inference minus native,68,1014,6.706114398,5.2,8.220607179,cohort_stratified_participant_percentile,77.12031558,83.82642998,68,0,1.268301536e-15,
+autoPET,dominant gap,1.5,native,730,1014,71.99211045,69.01405009,74.92739079,cohort_stratified_participant_percentile,,,,,,
+autoPET,dominant gap,1.5,inference,673,1014,66.37080868,63.17335945,69.5314457,cohort_stratified_participant_percentile,,,,,,
+autoPET,dominant gap,1.5,inference minus native,-57,1014,-5.621301775,-7.345739471,-3.940849381,cohort_stratified_participant_percentile,71.99211045,66.37080868,12,69,1.150165123e-09,
+autoPET,dominant gap,,native,730,1014,71.99211045,69.01405009,74.92739079,cohort_stratified_participant_percentile,,,,,,1.5
+autoPET,dominant gap,,inference,850,1014,83.82642998,81.37924054,86.247574,cohort_stratified_participant_percentile,,,,,,1.5
+autoPET,dominant gap,,inference minus native,120,1014,11.83431953,9.831096207,13.89439142,cohort_stratified_participant_percentile,71.99211045,83.82642998,120,0,3.720812077e-26,1.5
+autoPET,dominant gap,3,native,477,1014,47.04142012,43.64522765,50.44424704,cohort_stratified_participant_percentile,,,,,,
+autoPET,dominant gap,3,inference,517,1014,50.98619329,47.58132165,54.3928924,cohort_stratified_participant_percentile,,,,,,
+autoPET,dominant gap,3,inference minus native,40,1014,3.944773176,2.215693086,5.658582605,cohort_stratified_participant_percentile,47.04142012,50.98619329,58,18,2.986203883e-05,
+autoPET,dominant gap,,native,480,1014,47.33727811,43.94705601,50.73046189,cohort_stratified_participant_percentile,,,,,,3
+autoPET,dominant gap,,inference,571,1014,56.31163708,52.92915278,59.61543303,cohort_stratified_participant_percentile,,,,,,3
+autoPET,dominant gap,,inference minus native,91,1014,8.974358974,7.058794293,10.90555015,cohort_stratified_participant_percentile,47.33727811,56.31163708,98,7,7.168381519e-17,3
+autoPET,dominant gap,5,native,294,1014,28.99408284,25.99597005,32.01543865,cohort_stratified_participant_percentile,,,,,,
+autoPET,dominant gap,5,inference,318,1014,31.36094675,28.26505461,34.42144594,cohort_stratified_participant_percentile,,,,,,
+autoPET,dominant gap,5,inference minus native,24,1014,2.366863905,1.294788508,3.507014028,cohort_stratified_participant_percentile,28.99408284,31.36094675,29,5,3.870483471e-05,
+autoPET,dominant gap,,native,348,1014,34.31952663,31.16498045,37.53665689,cohort_stratified_participant_percentile,,,,,,5
+autoPET,dominant gap,,inference,318,1014,31.36094675,28.26505461,34.42144594,cohort_stratified_participant_percentile,,,,,,5
+autoPET,dominant gap,,inference minus native,-30,1014,-2.958579882,-4.613841525,-1.301268769,cohort_stratified_participant_percentile,34.31952663,31.36094675,18,48,0.0002269760587,5
+autoPET,dominant gap,10,native,122,1014,12.03155819,9.900965347,14.214724,cohort_stratified_participant_percentile,,,,,,
+autoPET,dominant gap,10,inference,130,1014,12.82051282,10.62992126,15.04950495,cohort_stratified_participant_percentile,,,,,,
+autoPET,dominant gap,10,inference minus native,8,1014,0.7889546351,0.1976284585,1.460600341,cohort_stratified_participant_percentile,12.03155819,12.82051282,9,1,0.01366371287,
+autoPET,dominant gap,,native,129,1014,12.72189349,10.56266835,14.96086567,cohort_stratified_participant_percentile,,,,,,10
+autoPET,dominant gap,,inference,130,1014,12.82051282,10.62992126,15.04950495,cohort_stratified_participant_percentile,,,,,,10
+autoPET,dominant gap,,inference minus native,1,1014,0.09861932939,-0.4897159647,0.6944444444,cohort_stratified_participant_percentile,12.72189349,12.82051282,5,4,0.7388826804,10
+interval <=1.5 mm,bridging gap,0,native,149,276,53.98550725,48.1884058,59.42028986,cohort_stratified_participant_percentile,,,,,,
+interval <=1.5 mm,bridging gap,0,inference,149,276,53.98550725,48.1884058,59.42028986,cohort_stratified_participant_percentile,,,,,,
+interval <=1.5 mm,bridging gap,0,inference minus native,0,276,0,,,not_estimable,53.98550725,53.98550725,0,0,,
+interval <=1.5 mm,bridging gap,1.5,native,96,276,34.7826087,29.34782609,40.2173913,cohort_stratified_participant_percentile,,,,,,
+interval <=1.5 mm,bridging gap,1.5,inference,83,276,30.07246377,25,35.14492754,cohort_stratified_participant_percentile,,,,,,
+interval <=1.5 mm,bridging gap,1.5,inference minus native,-13,276,-4.710144928,-7.608695652,-2.173913043,cohort_stratified_participant_percentile,34.7826087,30.07246377,1,14,0.000789112989,
+interval <=1.5 mm,bridging gap,,native,97,276,35.14492754,29.71014493,40.57971014,cohort_stratified_participant_percentile,,,,,,1.5
+interval <=1.5 mm,bridging gap,,inference,149,276,53.98550725,48.1884058,59.42028986,cohort_stratified_participant_percentile,,,,,,1.5
+interval <=1.5 mm,bridging gap,,inference minus native,52,276,18.84057971,14.13043478,23.55072464,cohort_stratified_participant_percentile,35.14492754,53.98550725,52,0,5.550063481e-13,1.5
+interval <=1.5 mm,bridging gap,3,native,63,276,22.82608696,18.11594203,27.53623188,cohort_stratified_participant_percentile,,,,,,
+interval <=1.5 mm,bridging gap,3,inference,61,276,22.10144928,17.74456522,26.8115942,cohort_stratified_participant_percentile,,,,,,
+interval <=1.5 mm,bridging gap,3,inference minus native,-2,276,-0.7246376812,-1.811594203,0,cohort_stratified_participant_percentile,22.82608696,22.10144928,0,2,0.1572992071,
+interval <=1.5 mm,bridging gap,,native,76,276,27.53623188,22.82608696,32.60869565,cohort_stratified_participant_percentile,,,,,,3
+interval <=1.5 mm,bridging gap,,inference,79,276,28.62318841,23.55072464,33.69565217,cohort_stratified_participant_percentile,,,,,,3
+interval <=1.5 mm,bridging gap,,inference minus native,3,276,1.086956522,0,2.536231884,cohort_stratified_participant_percentile,27.53623188,28.62318841,3,0,0.08326451666,3
+interval <=1.5 mm,bridging gap,5,native,39,276,14.13043478,10.14492754,18.11594203,cohort_stratified_participant_percentile,,,,,,
+interval <=1.5 mm,bridging gap,5,inference,39,276,14.13043478,10.14492754,18.11594203,cohort_stratified_participant_percentile,,,,,,
+interval <=1.5 mm,bridging gap,5,inference minus native,0,276,0,-1.086956522,1.086956522,cohort_stratified_participant_percentile,14.13043478,14.13043478,1,1,1,
+interval <=1.5 mm,bridging gap,,native,41,276,14.85507246,10.86956522,18.84057971,cohort_stratified_participant_percentile,,,,,,5
+interval <=1.5 mm,bridging gap,,inference,39,276,14.13043478,10.14492754,18.11594203,cohort_stratified_participant_percentile,,,,,,5
+interval <=1.5 mm,bridging gap,,inference minus native,-2,276,-0.7246376812,-1.811594203,0,cohort_stratified_participant_percentile,14.85507246,14.13043478,0,2,0.1572992071,5
+interval <=1.5 mm,bridging gap,10,native,18,276,6.52173913,3.985507246,9.420289855,cohort_stratified_participant_percentile,,,,,,
+interval <=1.5 mm,bridging gap,10,inference,18,276,6.52173913,3.985507246,9.420289855,cohort_stratified_participant_percentile,,,,,,
+interval <=1.5 mm,bridging gap,10,inference minus native,0,276,0,,,not_estimable,6.52173913,6.52173913,0,0,,
+interval <=1.5 mm,bridging gap,,native,18,276,6.52173913,3.985507246,9.420289855,cohort_stratified_participant_percentile,,,,,,10
+interval <=1.5 mm,bridging gap,,inference,18,276,6.52173913,3.985507246,9.420289855,cohort_stratified_participant_percentile,,,,,,10
+interval <=1.5 mm,bridging gap,,inference minus native,0,276,0,,,not_estimable,6.52173913,6.52173913,0,0,,10
+interval <=1.5 mm,dominant gap,0,native,236,276,85.50724638,81.15942029,89.49275362,cohort_stratified_participant_percentile,,,,,,
+interval <=1.5 mm,dominant gap,0,inference,236,276,85.50724638,81.15942029,89.49275362,cohort_stratified_participant_percentile,,,,,,
+interval <=1.5 mm,dominant gap,0,inference minus native,0,276,0,,,not_estimable,85.50724638,85.50724638,0,0,,
+interval <=1.5 mm,dominant gap,1.5,native,201,276,72.82608696,67.75362319,77.89855072,cohort_stratified_participant_percentile,,,,,,
+interval <=1.5 mm,dominant gap,1.5,inference,190,276,68.84057971,63.4057971,74.27536232,cohort_stratified_participant_percentile,,,,,,
+interval <=1.5 mm,dominant gap,1.5,inference minus native,-11,276,-3.985507246,-6.884057971,-1.449275362,cohort_stratified_participant_percentile,72.82608696,68.84057971,2,13,0.004508698365,
+interval <=1.5 mm,dominant gap,,native,202,276,73.1884058,68.11594203,78.26086957,cohort_stratified_participant_percentile,,,,,,1.5
+interval <=1.5 mm,dominant gap,,inference,236,276,85.50724638,81.15942029,89.49275362,cohort_stratified_participant_percentile,,,,,,1.5
+interval <=1.5 mm,dominant gap,,inference minus native,34,276,12.31884058,8.695652174,16.30434783,cohort_stratified_participant_percentile,73.1884058,85.50724638,34,0,5.511207252e-09,1.5
+interval <=1.5 mm,dominant gap,3,native,158,276,57.24637681,51.44927536,63.04347826,cohort_stratified_participant_percentile,,,,,,
+interval <=1.5 mm,dominant gap,3,inference,159,276,57.60869565,51.8115942,63.4057971,cohort_stratified_participant_percentile,,,,,,
+interval <=1.5 mm,dominant gap,3,inference minus native,1,276,0.3623188406,-0.7246376812,1.811594203,cohort_stratified_participant_percentile,57.24637681,57.60869565,2,1,0.5637028617,
+interval <=1.5 mm,dominant gap,,native,165,276,59.7826087,53.98550725,65.57971014,cohort_stratified_participant_percentile,,,,,,3
+interval <=1.5 mm,dominant gap,,inference,168,276,60.86956522,55.07246377,66.66666667,cohort_stratified_participant_percentile,,,,,,3
+interval <=1.5 mm,dominant gap,,inference minus native,3,276,1.086956522,-0.3623188406,2.898550725,cohort_stratified_participant_percentile,59.7826087,60.86956522,4,1,0.1797124949,3
+interval <=1.5 mm,dominant gap,5,native,96,276,34.7826087,29.34782609,40.2173913,cohort_stratified_participant_percentile,,,,,,
+interval <=1.5 mm,dominant gap,5,inference,94,276,34.05797101,28.62318841,39.49275362,cohort_stratified_participant_percentile,,,,,,
+interval <=1.5 mm,dominant gap,5,inference minus native,-2,276,-0.7246376812,-2.173913043,0.7246376812,cohort_stratified_participant_percentile,34.7826087,34.05797101,1,3,0.3173105079,
+interval <=1.5 mm,dominant gap,,native,97,276,35.14492754,29.71014493,40.57971014,cohort_stratified_participant_percentile,,,,,,5
+interval <=1.5 mm,dominant gap,,inference,94,276,34.05797101,28.62318841,39.49275362,cohort_stratified_participant_percentile,,,,,,5
+interval <=1.5 mm,dominant gap,,inference minus native,-3,276,-1.086956522,-2.898550725,0.3623188406,cohort_stratified_participant_percentile,35.14492754,34.05797101,1,4,0.1797124949,5
+interval <=1.5 mm,dominant gap,10,native,38,276,13.76811594,10.14492754,17.75362319,cohort_stratified_participant_percentile,,,,,,
+interval <=1.5 mm,dominant gap,10,inference,39,276,14.13043478,10.50724638,18.11594203,cohort_stratified_participant_percentile,,,,,,
+interval <=1.5 mm,dominant gap,10,inference minus native,1,276,0.3623188406,0,1.086956522,cohort_stratified_participant_percentile,13.76811594,14.13043478,1,0,0.3173105079,
+interval <=1.5 mm,dominant gap,,native,39,276,14.13043478,10.50724638,18.11594203,cohort_stratified_participant_percentile,,,,,,10
+interval <=1.5 mm,dominant gap,,inference,39,276,14.13043478,10.50724638,18.11594203,cohort_stratified_participant_percentile,,,,,,10
+interval <=1.5 mm,dominant gap,,inference minus native,0,276,0,,,not_estimable,14.13043478,14.13043478,0,0,,10
+interval >1.5 to 3 mm,bridging gap,0,native,483,1145,42.18340611,39.24910088,45.12203014,cohort_stratified_participant_percentile,,,,,,
+interval >1.5 to 3 mm,bridging gap,0,inference,625,1145,54.58515284,51.49906536,57.58651287,cohort_stratified_participant_percentile,,,,,,
+interval >1.5 to 3 mm,bridging gap,0,inference minus native,142,1145,12.40174672,10.47208053,14.38599607,cohort_stratified_participant_percentile,42.18340611,54.58515284,142,0,9.84707331e-31,
+interval >1.5 to 3 mm,bridging gap,1.5,native,456,1145,39.82532751,36.91753114,42.71929825,cohort_stratified_participant_percentile,,,,,,
+interval >1.5 to 3 mm,bridging gap,1.5,inference,387,1145,33.79912664,30.95865755,36.66666667,cohort_stratified_participant_percentile,,,,,,
+interval >1.5 to 3 mm,bridging gap,1.5,inference minus native,-69,1145,-6.026200873,-7.543859649,-4.541484716,cohort_stratified_participant_percentile,39.82532751,33.79912664,6,75,6.678430036e-14,
+interval >1.5 to 3 mm,bridging gap,,native,456,1145,39.82532751,36.91753114,42.71929825,cohort_stratified_participant_percentile,,,,,,1.5
+interval >1.5 to 3 mm,bridging gap,,inference,625,1145,54.58515284,51.49906536,57.58651287,cohort_stratified_participant_percentile,,,,,,1.5
+interval >1.5 to 3 mm,bridging gap,,inference minus native,169,1145,14.75982533,12.6984127,16.87065625,cohort_stratified_participant_percentile,39.82532751,54.58515284,169,0,2.073456318e-36,1.5
+interval >1.5 to 3 mm,bridging gap,3,native,290,1145,25.32751092,22.75077234,27.95145778,cohort_stratified_participant_percentile,,,,,,
+interval >1.5 to 3 mm,bridging gap,3,inference,291,1145,25.41484716,22.8133035,28.11700317,cohort_stratified_participant_percentile,,,,,,
+interval >1.5 to 3 mm,bridging gap,3,inference minus native,1,1145,0.08733624454,-0.9573750694,1.13539599,cohort_stratified_participant_percentile,25.32751092,25.41484716,18,17,0.8457447633,
+interval >1.5 to 3 mm,bridging gap,,native,295,1145,25.76419214,23.18460192,28.40250998,cohort_stratified_participant_percentile,,,,,,3
+interval >1.5 to 3 mm,bridging gap,,inference,358,1145,31.26637555,28.5079929,34.09295102,cohort_stratified_participant_percentile,,,,,,3
+interval >1.5 to 3 mm,bridging gap,,inference minus native,63,1145,5.502183406,4.11558669,6.938421509,cohort_stratified_participant_percentile,25.76419214,31.26637555,65,2,1.293754269e-13,3
+interval >1.5 to 3 mm,bridging gap,5,native,206,1145,17.99126638,15.75282855,20.35246189,cohort_stratified_participant_percentile,,,,,,
+interval >1.5 to 3 mm,bridging gap,5,inference,217,1145,18.95196507,16.62360034,21.35924446,cohort_stratified_participant_percentile,,,,,,
+interval >1.5 to 3 mm,bridging gap,5,inference minus native,11,1145,0.96069869,0.3546099291,1.588737646,cohort_stratified_participant_percentile,17.99126638,18.95196507,12,1,0.002699796063,
+interval >1.5 to 3 mm,bridging gap,,native,235,1145,20.52401747,18.15834207,22.97535211,cohort_stratified_participant_percentile,,,,,,5
+interval >1.5 to 3 mm,bridging gap,,inference,217,1145,18.95196507,16.62360034,21.35924446,cohort_stratified_participant_percentile,,,,,,5
+interval >1.5 to 3 mm,bridging gap,,inference minus native,-18,1145,-1.572052402,-2.464788732,-0.7738440844,cohort_stratified_participant_percentile,20.52401747,18.95196507,4,22,0.002195574055,5
+interval >1.5 to 3 mm,bridging gap,10,native,101,1145,8.820960699,7.20558622,10.53555751,cohort_stratified_participant_percentile,,,,,,
+interval >1.5 to 3 mm,bridging gap,10,inference,106,1145,9.257641921,7.624890447,11.02294505,cohort_stratified_participant_percentile,,,,,,
+interval >1.5 to 3 mm,bridging gap,10,inference minus native,5,1145,0.4366812227,-0.08606037291,0.9640666082,cohort_stratified_participant_percentile,8.820960699,9.257641921,7,2,0.06788915486,
+interval >1.5 to 3 mm,bridging gap,,native,107,1145,9.344978166,7.698961938,11.11111111,cohort_stratified_participant_percentile,,,,,,10
+interval >1.5 to 3 mm,bridging gap,,inference,106,1145,9.257641921,7.624890447,11.02294505,cohort_stratified_participant_percentile,,,,,,10
+interval >1.5 to 3 mm,bridging gap,,inference minus native,-1,1145,-0.08733624454,-0.6129597198,0.4366907656,cohort_stratified_participant_percentile,9.344978166,9.257641921,4,5,0.861804433,10
+interval >1.5 to 3 mm,dominant gap,0,native,893,1145,77.99126638,75.43395295,80.52881136,cohort_stratified_participant_percentile,,,,,,
+interval >1.5 to 3 mm,dominant gap,0,inference,980,1145,85.58951965,83.42102979,87.72084806,cohort_stratified_participant_percentile,,,,,,
+interval >1.5 to 3 mm,dominant gap,0,inference minus native,87,1145,7.598253275,6.100767271,9.153713299,cohort_stratified_participant_percentile,77.99126638,85.58951965,87,0,7.55927074e-20,
+interval >1.5 to 3 mm,dominant gap,1.5,native,860,1145,75.10917031,72.41681261,77.75786686,cohort_stratified_participant_percentile,,,,,,
+interval >1.5 to 3 mm,dominant gap,1.5,inference,801,1145,69.95633188,67.13529433,72.74336283,cohort_stratified_participant_percentile,,,,,,
+interval >1.5 to 3 mm,dominant gap,1.5,inference minus native,-59,1145,-5.152838428,-6.778169014,-3.559027778,cohort_stratified_participant_percentile,75.10917031,69.95633188,17,76,5.111141492e-09,
+interval >1.5 to 3 mm,dominant gap,,native,860,1145,75.10917031,72.41681261,77.75786686,cohort_stratified_participant_percentile,,,,,,1.5
+interval >1.5 to 3 mm,dominant gap,,inference,980,1145,85.58951965,83.42102979,87.72084806,cohort_stratified_participant_percentile,,,,,,1.5
+interval >1.5 to 3 mm,dominant gap,,inference minus native,120,1145,10.48034934,8.729386042,12.28222997,cohort_stratified_participant_percentile,75.10917031,85.58951965,120,0,1.996589261e-26,1.5
+interval >1.5 to 3 mm,dominant gap,3,native,571,1145,49.86899563,46.78221974,52.96773595,cohort_stratified_participant_percentile,,,,,,
+interval >1.5 to 3 mm,dominant gap,3,inference,627,1145,54.75982533,51.71187831,57.80141844,cohort_stratified_participant_percentile,,,,,,
+interval >1.5 to 3 mm,dominant gap,3,inference minus native,56,1145,4.890829694,3.200622882,6.637554585,cohort_stratified_participant_percentile,49.86899563,54.75982533,78,22,1.964291196e-07,
+interval >1.5 to 3 mm,dominant gap,,native,588,1145,51.35371179,48.28789662,54.41702237,cohort_stratified_participant_percentile,,,,,,3
+interval >1.5 to 3 mm,dominant gap,,inference,690,1145,60.26200873,57.23102704,63.26530612,cohort_stratified_participant_percentile,,,,,,3
+interval >1.5 to 3 mm,dominant gap,,inference minus native,102,1145,8.908296943,7.086614173,10.84656085,cohort_stratified_participant_percentile,51.35371179,60.26200873,115,13,2.757009326e-17,3
+interval >1.5 to 3 mm,dominant gap,5,native,389,1145,33.97379913,31.14754098,36.89657439,cohort_stratified_participant_percentile,,,,,,
+interval >1.5 to 3 mm,dominant gap,5,inference,418,1145,36.50655022,33.59784879,39.44153578,cohort_stratified_participant_percentile,,,,,,
+interval >1.5 to 3 mm,dominant gap,5,inference minus native,29,1145,2.532751092,1.414677277,3.706898454,cohort_stratified_participant_percentile,33.97379913,36.50655022,37,8,1.824331111e-05,
+interval >1.5 to 3 mm,dominant gap,,native,444,1145,38.77729258,35.83403229,41.76211454,cohort_stratified_participant_percentile,,,,,,5
+interval >1.5 to 3 mm,dominant gap,,inference,418,1145,36.50655022,33.59784879,39.44153578,cohort_stratified_participant_percentile,,,,,,5
+interval >1.5 to 3 mm,dominant gap,,inference minus native,-26,1145,-2.270742358,-3.822392401,-0.7846385359,cohort_stratified_participant_percentile,38.77729258,36.50655022,25,51,0.003819377596,5
+interval >1.5 to 3 mm,dominant gap,10,native,179,1145,15.63318777,13.50871497,17.85102942,cohort_stratified_participant_percentile,,,,,,
+interval >1.5 to 3 mm,dominant gap,10,inference,189,1145,16.50655022,14.36215305,18.76103649,cohort_stratified_participant_percentile,,,,,,
+interval >1.5 to 3 mm,dominant gap,10,inference minus native,10,1145,0.8733624454,0.08833922261,1.660839161,cohort_stratified_participant_percentile,15.63318777,16.50655022,15,5,0.03036847223,
+interval >1.5 to 3 mm,dominant gap,,native,185,1145,16.15720524,14.03186076,18.43722564,cohort_stratified_participant_percentile,,,,,,10
+interval >1.5 to 3 mm,dominant gap,,inference,189,1145,16.50655022,14.36215305,18.76103649,cohort_stratified_participant_percentile,,,,,,10
+interval >1.5 to 3 mm,dominant gap,,inference minus native,4,1145,0.3493449782,-0.4332755633,1.128496733,cohort_stratified_participant_percentile,16.15720524,16.50655022,12,8,0.3710933695,10
+interval >3 mm,bridging gap,0,native,260,452,57.52212389,53.09734513,61.94690265,cohort_stratified_participant_percentile,,,,,,
+interval >3 mm,bridging gap,0,inference,321,452,71.01769912,66.81415929,75,cohort_stratified_participant_percentile,,,,,,
+interval >3 mm,bridging gap,0,inference minus native,61,452,13.49557522,10.39823009,16.81415929,cohort_stratified_participant_percentile,57.52212389,71.01769912,63,2,3.845403736e-14,
+interval >3 mm,bridging gap,1.5,native,251,452,55.53097345,51.10619469,59.95575221,cohort_stratified_participant_percentile,,,,,,
+interval >3 mm,bridging gap,1.5,inference,262,452,57.96460177,53.31858407,62.38938053,cohort_stratified_participant_percentile,,,,,,
+interval >3 mm,bridging gap,1.5,inference minus native,11,452,2.433628319,0,4.867256637,cohort_stratified_participant_percentile,55.53097345,57.96460177,22,11,0.0555110981,
+interval >3 mm,bridging gap,,native,251,452,55.53097345,51.10619469,59.95575221,cohort_stratified_participant_percentile,,,,,,1.5
+interval >3 mm,bridging gap,,inference,321,452,71.01769912,66.81415929,75,cohort_stratified_participant_percentile,,,,,,1.5
+interval >3 mm,bridging gap,,inference minus native,70,452,15.48672566,12.16814159,18.80530973,cohort_stratified_participant_percentile,55.53097345,71.01769912,70,0,5.93044585e-17,1.5
+interval >3 mm,bridging gap,3,native,237,452,52.43362832,47.78761062,57.07964602,cohort_stratified_participant_percentile,,,,,,
+interval >3 mm,bridging gap,3,inference,213,452,47.12389381,42.47787611,51.7699115,cohort_stratified_participant_percentile,,,,,,
+interval >3 mm,bridging gap,3,inference minus native,-24,452,-5.309734513,-7.96460177,-2.876106195,cohort_stratified_participant_percentile,52.43362832,47.12389381,7,31,9.888398175e-05,
+interval >3 mm,bridging gap,,native,237,452,52.43362832,47.78761062,57.07964602,cohort_stratified_participant_percentile,,,,,,3
+interval >3 mm,bridging gap,,inference,249,452,55.08849558,50.44247788,59.51327434,cohort_stratified_participant_percentile,,,,,,3
+interval >3 mm,bridging gap,,inference minus native,12,452,2.654867257,0.4424778761,5.088495575,cohort_stratified_participant_percentile,52.43362832,55.08849558,21,9,0.02845973692,3
+interval >3 mm,bridging gap,5,native,153,452,33.84955752,29.42477876,38.05309735,cohort_stratified_participant_percentile,,,,,,
+interval >3 mm,bridging gap,5,inference,177,452,39.15929204,34.73451327,43.5840708,cohort_stratified_participant_percentile,,,,,,
+interval >3 mm,bridging gap,5,inference minus native,24,452,5.309734513,3.097345133,7.522123894,cohort_stratified_participant_percentile,33.84955752,39.15929204,26,2,5.744711919e-06,
+interval >3 mm,bridging gap,,native,211,452,46.68141593,42.03539823,51.32743363,cohort_stratified_participant_percentile,,,,,,5
+interval >3 mm,bridging gap,,inference,177,452,39.15929204,34.73451327,43.5840708,cohort_stratified_participant_percentile,,,,,,5
+interval >3 mm,bridging gap,,inference minus native,-34,452,-7.522123894,-10.17699115,-4.867256637,cohort_stratified_participant_percentile,46.68141593,39.15929204,3,37,7.621291296e-08,5
+interval >3 mm,bridging gap,10,native,89,452,19.69026549,16.15044248,23.45132743,cohort_stratified_participant_percentile,,,,,,
+interval >3 mm,bridging gap,10,inference,103,452,22.78761062,19.02654867,26.54867257,cohort_stratified_participant_percentile,,,,,,
+interval >3 mm,bridging gap,10,inference minus native,14,452,3.097345133,1.548672566,4.867256637,cohort_stratified_participant_percentile,19.69026549,22.78761062,14,0,0.000182810633,
+interval >3 mm,bridging gap,,native,117,452,25.88495575,21.90265487,29.86725664,cohort_stratified_participant_percentile,,,,,,10
+interval >3 mm,bridging gap,,inference,103,452,22.78761062,19.02654867,26.54867257,cohort_stratified_participant_percentile,,,,,,10
+interval >3 mm,bridging gap,,inference minus native,-14,452,-3.097345133,-5.088495575,-1.327433628,cohort_stratified_participant_percentile,25.88495575,22.78761062,2,16,0.0009674284502,10
+interval >3 mm,dominant gap,0,native,359,452,79.42477876,75.66371681,82.96460177,cohort_stratified_participant_percentile,,,,,,
+interval >3 mm,dominant gap,0,inference,406,452,89.82300885,86.94690265,92.47787611,cohort_stratified_participant_percentile,,,,,,
+interval >3 mm,dominant gap,0,inference minus native,47,452,10.39823009,7.743362832,13.27433628,cohort_stratified_participant_percentile,79.42477876,89.82300885,47,0,7.098670445e-12,
+interval >3 mm,dominant gap,1.5,native,348,452,76.99115044,73.2300885,80.75221239,cohort_stratified_participant_percentile,,,,,,
+interval >3 mm,dominant gap,1.5,inference,374,452,82.74336283,79.20353982,86.0619469,cohort_stratified_participant_percentile,,,,,,
+interval >3 mm,dominant gap,1.5,inference minus native,26,452,5.752212389,3.318584071,8.185840708,cohort_stratified_participant_percentile,76.99115044,82.74336283,31,5,1.468684767e-05,
+interval >3 mm,dominant gap,,native,348,452,76.99115044,73.2300885,80.75221239,cohort_stratified_participant_percentile,,,,,,1.5
+interval >3 mm,dominant gap,,inference,406,452,89.82300885,86.94690265,92.47787611,cohort_stratified_participant_percentile,,,,,,1.5
+interval >3 mm,dominant gap,,inference minus native,58,452,12.83185841,9.955752212,15.92920354,cohort_stratified_participant_percentile,76.99115044,89.82300885,58,0,2.621177826e-14,1.5
+interval >3 mm,dominant gap,3,native,328,452,72.56637168,68.36283186,76.54867257,cohort_stratified_participant_percentile,,,,,,
+interval >3 mm,dominant gap,3,inference,340,452,75.22123894,71.23893805,79.20353982,cohort_stratified_participant_percentile,,,,,,
+interval >3 mm,dominant gap,3,inference minus native,12,452,2.654867257,0,5.309734513,cohort_stratified_participant_percentile,72.56637168,75.22123894,25,13,0.05157586362,
+interval >3 mm,dominant gap,,native,328,452,72.56637168,68.36283186,76.54867257,cohort_stratified_participant_percentile,,,,,,3
+interval >3 mm,dominant gap,,inference,356,452,78.76106195,74.77876106,82.52212389,cohort_stratified_participant_percentile,,,,,,3
+interval >3 mm,dominant gap,,inference minus native,28,452,6.194690265,3.761061947,8.849557522,cohort_stratified_participant_percentile,72.56637168,78.76106195,33,5,5.567024237e-06,3
+interval >3 mm,dominant gap,5,native,238,452,52.65486726,48.00884956,57.30088496,cohort_stratified_participant_percentile,,,,,,
+interval >3 mm,dominant gap,5,inference,269,452,59.51327434,54.86725664,63.9380531,cohort_stratified_participant_percentile,,,,,,
+interval >3 mm,dominant gap,5,inference minus native,31,452,6.85840708,4.203539823,9.734513274,cohort_stratified_participant_percentile,52.65486726,59.51327434,36,5,1.289362361e-06,
+interval >3 mm,dominant gap,,native,289,452,63.9380531,59.51327434,68.36283186,cohort_stratified_participant_percentile,,,,,,5
+interval >3 mm,dominant gap,,inference,269,452,59.51327434,54.86725664,63.9380531,cohort_stratified_participant_percentile,,,,,,5
+interval >3 mm,dominant gap,,inference minus native,-20,452,-4.424778761,-7.300884956,-1.548672566,cohort_stratified_participant_percentile,63.9380531,59.51327434,13,33,0.003189699706,5
+interval >3 mm,dominant gap,10,native,147,452,32.52212389,28.31858407,36.94690265,cohort_stratified_participant_percentile,,,,,,
+interval >3 mm,dominant gap,10,inference,162,452,35.84070796,31.63716814,40.26548673,cohort_stratified_participant_percentile,,,,,,
+interval >3 mm,dominant gap,10,inference minus native,15,452,3.318584071,1.548672566,5.309734513,cohort_stratified_participant_percentile,32.52212389,35.84070796,17,2,0.0005790632172,
+interval >3 mm,dominant gap,,native,174,452,38.49557522,34.07079646,42.92035398,cohort_stratified_participant_percentile,,,,,,10
+interval >3 mm,dominant gap,,inference,162,452,35.84070796,31.63716814,40.26548673,cohort_stratified_participant_percentile,,,,,,10
+interval >3 mm,dominant gap,,inference minus native,-12,452,-2.654867257,-5.088495575,-0.4369469027,cohort_stratified_participant_percentile,38.49557522,35.84070796,9,21,0.02845973692,10
+adequately opacified,bridging gap,0,native,162,467,34.68950749,30.42553191,39.05579399,cohort_stratified_participant_percentile,,,,,,
+adequately opacified,bridging gap,0,inference,206,467,44.11134904,39.65517241,48.52941176,cohort_stratified_participant_percentile,,,,,,
+adequately opacified,bridging gap,0,inference minus native,44,467,9.421841542,6.823027719,12.10191083,cohort_stratified_participant_percentile,34.68950749,44.11134904,45,1,2.980119258e-10,
+adequately opacified,bridging gap,1.5,native,140,467,29.97858672,25.86188476,34.25531915,cohort_stratified_participant_percentile,,,,,,
+adequately opacified,bridging gap,1.5,inference,117,467,25.05353319,21.21848739,28.874849,cohort_stratified_participant_percentile,,,,,,
+adequately opacified,bridging gap,1.5,inference minus native,-23,467,-4.925053533,-7.296137339,-2.608695652,cohort_stratified_participant_percentile,29.97858672,25.05353319,5,28,7.431548664e-05,
+adequately opacified,bridging gap,,native,140,467,29.97858672,25.86188476,34.25531915,cohort_stratified_participant_percentile,,,,,,1.5
+adequately opacified,bridging gap,,inference,206,467,44.11134904,39.65517241,48.52941176,cohort_stratified_participant_percentile,,,,,,1.5
+adequately opacified,bridging gap,,inference minus native,66,467,14.13276231,11.11111111,17.27078891,cohort_stratified_participant_percentile,29.97858672,44.11134904,66,0,1.412348323e-15,1.5
+adequately opacified,bridging gap,3,native,83,467,17.77301927,14.40677966,21.27659574,cohort_stratified_participant_percentile,,,,,,
+adequately opacified,bridging gap,3,inference,81,467,17.34475375,13.97849462,20.85106383,cohort_stratified_participant_percentile,,,,,,
+adequately opacified,bridging gap,3,inference minus native,-2,467,-0.4282655246,-1.695005218,0.6507592191,cohort_stratified_participant_percentile,17.77301927,17.34475375,3,5,0.3007656136,
+adequately opacified,bridging gap,,native,86,467,18.41541756,14.95726496,21.98340333,cohort_stratified_participant_percentile,,,,,,3
+adequately opacified,bridging gap,,inference,106,467,22.69807281,19.00647948,26.59574468,cohort_stratified_participant_percentile,,,,,,3
+adequately opacified,bridging gap,,inference minus native,20,467,4.282655246,2.558635394,6.196912919,cohort_stratified_participant_percentile,18.41541756,22.69807281,20,0,1.178397336e-05,3
+adequately opacified,bridging gap,5,native,50,467,10.70663812,7.974137931,13.64605544,cohort_stratified_participant_percentile,,,,,,
+adequately opacified,bridging gap,5,inference,55,467,11.77730193,8.932461874,14.78302234,cohort_stratified_participant_percentile,,,,,,
+adequately opacified,bridging gap,5,inference minus native,5,467,1.070663812,0,2.192982456,cohort_stratified_participant_percentile,10.70663812,11.77730193,6,1,0.05878172136,
+adequately opacified,bridging gap,,native,60,467,12.84796574,9.894680249,15.95744681,cohort_stratified_participant_percentile,,,,,,5
+adequately opacified,bridging gap,,inference,55,467,11.77730193,8.932461874,14.78302234,cohort_stratified_participant_percentile,,,,,,5
+adequately opacified,bridging gap,,inference minus native,-5,467,-1.070663812,-2.575107296,0.4282655246,cohort_stratified_participant_percentile,12.84796574,11.77730193,4,9,0.1985427937,5
+adequately opacified,bridging gap,10,native,14,467,2.997858672,1.51187905,4.631683513,cohort_stratified_participant_percentile,,,,,,
+adequately opacified,bridging gap,10,inference,17,467,3.640256959,2.105263158,5.387931034,cohort_stratified_participant_percentile,,,,,,
+adequately opacified,bridging gap,10,inference minus native,3,467,0.6423982869,-0.2150537634,1.680672269,cohort_stratified_participant_percentile,2.997858672,3.640256959,4,1,0.08955507441,
+adequately opacified,bridging gap,,native,17,467,3.640256959,2.114164905,5.387931034,cohort_stratified_participant_percentile,,,,,,10
+adequately opacified,bridging gap,,inference,17,467,3.640256959,2.105263158,5.387931034,cohort_stratified_participant_percentile,,,,,,10
+adequately opacified,bridging gap,,inference minus native,0,467,0,-0.8602150538,0.8565310493,cohort_stratified_participant_percentile,3.640256959,3.640256959,2,2,0.781511295,10
+adequately opacified,dominant gap,0,native,321,467,68.7366167,64.25531915,73.00258763,cohort_stratified_participant_percentile,,,,,,
+adequately opacified,dominant gap,0,inference,361,467,77.30192719,73.27586207,81.15631692,cohort_stratified_participant_percentile,,,,,,
+adequately opacified,dominant gap,0,inference minus native,40,467,8.565310493,6.170212766,11.18283107,cohort_stratified_participant_percentile,68.7366167,77.30192719,40,0,5.210099493e-10,
+adequately opacified,dominant gap,1.5,native,294,467,62.95503212,58.38733204,67.52150538,cohort_stratified_participant_percentile,,,,,,
+adequately opacified,dominant gap,1.5,inference,275,467,58.88650964,54.11237184,63.57894737,cohort_stratified_participant_percentile,,,,,,
+adequately opacified,dominant gap,1.5,inference minus native,-19,467,-4.068522484,-6.60797648,-1.713062099,cohort_stratified_participant_percentile,62.95503212,58.88650964,8,27,0.001695163072,
+adequately opacified,dominant gap,,native,294,467,62.95503212,58.38733204,67.52150538,cohort_stratified_participant_percentile,,,,,,1.5
+adequately opacified,dominant gap,,inference,361,467,77.30192719,73.27586207,81.15631692,cohort_stratified_participant_percentile,,,,,,1.5
+adequately opacified,dominant gap,,inference minus native,67,467,14.34689507,11.1827957,17.68421053,cohort_stratified_participant_percentile,62.95503212,77.30192719,67,0,1.362647804e-15,1.5
+adequately opacified,dominant gap,3,native,191,467,40.8993576,36.42241379,45.31590414,cohort_stratified_participant_percentile,,,,,,
+adequately opacified,dominant gap,3,inference,211,467,45.18201285,40.63829787,49.68152866,cohort_stratified_participant_percentile,,,,,,
+adequately opacified,dominant gap,3,inference minus native,20,467,4.282655246,1.894736842,6.794055202,cohort_stratified_participant_percentile,40.8993576,45.18201285,27,7,0.001600345815,
+adequately opacified,dominant gap,,native,195,467,41.75588865,37.25910064,46.27224411,cohort_stratified_participant_percentile,,,,,,3
+adequately opacified,dominant gap,,inference,229,467,49.03640257,44.3254818,53.67965368,cohort_stratified_participant_percentile,,,,,,3
+adequately opacified,dominant gap,,inference minus native,34,467,7.280513919,4.516129032,10.06564551,cohort_stratified_participant_percentile,41.75588865,49.03640257,39,5,9.509294352e-07,3
+adequately opacified,dominant gap,5,native,115,467,24.62526767,20.76271186,28.47969127,cohort_stratified_participant_percentile,,,,,,
+adequately opacified,dominant gap,5,inference,128,467,27.40899358,23.46723044,31.39815964,cohort_stratified_participant_percentile,,,,,,
+adequately opacified,dominant gap,5,inference minus native,13,467,2.78372591,1.068376068,4.690831557,cohort_stratified_participant_percentile,24.62526767,27.40899358,16,3,0.004955732317,
+adequately opacified,dominant gap,,native,132,467,28.26552463,24.23563954,32.32104121,cohort_stratified_participant_percentile,,,,,,5
+adequately opacified,dominant gap,,inference,128,467,27.40899358,23.46723044,31.39815964,cohort_stratified_participant_percentile,,,,,,5
+adequately opacified,dominant gap,,inference minus native,-4,467,-0.8565310493,-3.177966102,1.312910284,cohort_stratified_participant_percentile,28.26552463,27.40899358,13,17,0.2964512487,5
+adequately opacified,dominant gap,10,native,47,467,10.06423983,7.37527115,12.92372881,cohort_stratified_participant_percentile,,,,,,
+adequately opacified,dominant gap,10,inference,50,467,10.70663812,7.974137931,13.60691145,cohort_stratified_participant_percentile,,,,,,
+adequately opacified,dominant gap,10,inference minus native,3,467,0.6423982869,-0.4301075269,1.739130435,cohort_stratified_participant_percentile,10.06423983,10.70663812,5,2,0.256839258,
+adequately opacified,dominant gap,,native,49,467,10.49250535,7.741935484,13.37579618,cohort_stratified_participant_percentile,,,,,,10
+adequately opacified,dominant gap,,inference,50,467,10.70663812,7.974137931,13.60691145,cohort_stratified_participant_percentile,,,,,,10
+adequately opacified,dominant gap,,inference minus native,1,467,0.2141327623,-1.070663812,1.495726496,cohort_stratified_participant_percentile,10.49250535,10.70663812,5,4,0.7388826804,10
+not adequately opacified,bridging gap,0,native,730,1406,51.92034139,49.19625323,54.60385439,cohort_stratified_participant_percentile,,,,,,
+not adequately opacified,bridging gap,0,inference,889,1406,63.22901849,60.61692341,65.83823685,cohort_stratified_participant_percentile,,,,,,
+not adequately opacified,bridging gap,0,inference minus native,159,1406,11.3086771,9.619526202,13.07149798,cohort_stratified_participant_percentile,51.92034139,63.22901849,160,1,1.288814459e-34,
+not adequately opacified,bridging gap,1.5,native,663,1406,47.15504979,44.49182658,49.78694691,cohort_stratified_participant_percentile,,,,,,
+not adequately opacified,bridging gap,1.5,inference,615,1406,43.74110953,41.11341136,46.39027877,cohort_stratified_participant_percentile,,,,,,
+not adequately opacified,bridging gap,1.5,inference minus native,-48,1406,-3.413940256,-4.789135096,-2.077326721,cohort_stratified_participant_percentile,47.15504979,43.74110953,24,72,3.553979693e-06,
+not adequately opacified,bridging gap,,native,664,1406,47.22617354,44.54739843,49.89185292,cohort_stratified_participant_percentile,,,,,,1.5
+not adequately opacified,bridging gap,,inference,889,1406,63.22901849,60.61692341,65.83823685,cohort_stratified_participant_percentile,,,,,,1.5
+not adequately opacified,bridging gap,,inference minus native,225,1406,16.00284495,14.07924919,17.99286851,cohort_stratified_participant_percentile,47.22617354,63.22901849,225,0,2.986685256e-49,1.5
+not adequately opacified,bridging gap,3,native,507,1406,36.05974395,33.56988266,38.59776535,cohort_stratified_participant_percentile,,,,,,
+not adequately opacified,bridging gap,3,inference,484,1406,34.42389758,31.90271817,36.98152449,cohort_stratified_participant_percentile,,,,,,
+not adequately opacified,bridging gap,3,inference minus native,-23,1406,-1.635846373,-2.789749494,-0.4919098459,cohort_stratified_participant_percentile,36.05974395,34.42389758,22,45,0.002342419116,
+not adequately opacified,bridging gap,,native,522,1406,37.12660028,34.58267786,39.68816442,cohort_stratified_participant_percentile,,,,,,3
+not adequately opacified,bridging gap,,inference,580,1406,41.25177809,38.68660065,43.85596247,cohort_stratified_participant_percentile,,,,,,3
+not adequately opacified,bridging gap,,inference minus native,58,1406,4.125177809,2.871397438,5.357142857,cohort_stratified_participant_percentile,37.12660028,41.25177809,69,11,6.741709278e-10,3
+not adequately opacified,bridging gap,5,native,348,1406,24.75106686,22.49106042,27.08628006,cohort_stratified_participant_percentile,,,,,,
+not adequately opacified,bridging gap,5,inference,378,1406,26.88477952,24.5389743,29.23859003,cohort_stratified_participant_percentile,,,,,,
+not adequately opacified,bridging gap,5,inference minus native,30,1406,2.13371266,1.349407875,2.991452991,cohort_stratified_participant_percentile,24.75106686,26.88477952,33,3,6.740453042e-07,
+not adequately opacified,bridging gap,,native,427,1406,30.36984353,27.94004916,32.79157663,cohort_stratified_participant_percentile,,,,,,5
+not adequately opacified,bridging gap,,inference,378,1406,26.88477952,24.5389743,29.23859003,cohort_stratified_participant_percentile,,,,,,5
+not adequately opacified,bridging gap,,inference minus native,-49,1406,-3.485064011,-4.526246983,-2.49821556,cohort_stratified_participant_percentile,30.36984353,26.88477952,3,52,1.169552121e-10,5
+not adequately opacified,bridging gap,10,native,194,1406,13.79800853,12.02791696,15.6272972,cohort_stratified_participant_percentile,,,,,,
+not adequately opacified,bridging gap,10,inference,210,1406,14.93598862,13.09600104,16.79720972,cohort_stratified_participant_percentile,,,,,,
+not adequately opacified,bridging gap,10,inference minus native,16,1406,1.137980085,0.5689900427,1.755648821,cohort_stratified_participant_percentile,13.79800853,14.93598862,17,1,0.0002099064692,
+not adequately opacified,bridging gap,,native,225,1406,16.00284495,14.13110431,17.93603783,cohort_stratified_participant_percentile,,,,,,10
+not adequately opacified,bridging gap,,inference,210,1406,14.93598862,13.09600104,16.79720972,cohort_stratified_participant_percentile,,,,,,10
+not adequately opacified,bridging gap,,inference minus native,-15,1406,-1.06685633,-1.758118132,-0.426742532,cohort_stratified_participant_percentile,16.00284495,14.93598862,4,19,0.001761701921,10
+not adequately opacified,dominant gap,0,native,1167,1406,83.00142248,80.88015178,84.95703523,cohort_stratified_participant_percentile,,,,,,
+not adequately opacified,dominant gap,0,inference,1261,1406,89.68705548,87.98561151,91.31994261,cohort_stratified_participant_percentile,,,,,,
+not adequately opacified,dominant gap,0,inference minus native,94,1406,6.685633001,5.436337625,8.017179671,cohort_stratified_participant_percentile,83.00142248,89.68705548,94,0,1.091200583e-21,
+not adequately opacified,dominant gap,1.5,native,1115,1406,79.3029872,77.11186946,81.43973415,cohort_stratified_participant_percentile,,,,,,
+not adequately opacified,dominant gap,1.5,inference,1090,1406,77.52489331,75.31822367,79.716362,cohort_stratified_participant_percentile,,,,,,
+not adequately opacified,dominant gap,1.5,inference minus native,-25,1406,-1.778093883,-3.26243192,-0.3515805056,cohort_stratified_participant_percentile,79.3029872,77.52489331,42,67,0.04496036027,
+not adequately opacified,dominant gap,,native,1116,1406,79.37411095,77.16535433,81.49217286,cohort_stratified_participant_percentile,,,,,,1.5
+not adequately opacified,dominant gap,,inference,1261,1406,89.68705548,87.98561151,91.31994261,cohort_stratified_participant_percentile,,,,,,1.5
+not adequately opacified,dominant gap,,inference minus native,145,1406,10.31294452,8.757062147,11.90144986,cohort_stratified_participant_percentile,79.37411095,89.68705548,145,0,2.292795136e-32,1.5
+not adequately opacified,dominant gap,3,native,866,1406,61.59317212,58.94718244,64.22413793,cohort_stratified_participant_percentile,,,,,,
+not adequately opacified,dominant gap,3,inference,915,1406,65.07823613,62.51798304,67.6702509,cohort_stratified_participant_percentile,,,,,,
+not adequately opacified,dominant gap,3,inference minus native,49,1406,3.485064011,2.007168459,4.986038895,cohort_stratified_participant_percentile,61.59317212,65.07823613,78,29,5.228653643e-06,
+not adequately opacified,dominant gap,,native,886,1406,63.01564723,60.37584374,65.61151079,cohort_stratified_participant_percentile,,,,,,3
+not adequately opacified,dominant gap,,inference,985,1406,70.056899,67.54820159,72.53218884,cohort_stratified_participant_percentile,,,,,,3
+not adequately opacified,dominant gap,,inference minus native,99,1406,7.041251778,5.519182611,8.609797904,cohort_stratified_participant_percentile,63.01564723,70.056899,113,14,3.76858554e-17,3
+not adequately opacified,dominant gap,5,native,608,1406,43.24324324,40.58897542,45.90881891,cohort_stratified_participant_percentile,,,,,,
+not adequately opacified,dominant gap,5,inference,653,1406,46.44381223,43.78531073,49.10778016,cohort_stratified_participant_percentile,,,,,,
+not adequately opacified,dominant gap,5,inference minus native,45,1406,3.20056899,2.066999287,4.375975234,cohort_stratified_participant_percentile,43.24324324,46.44381223,58,13,6.243156926e-08,
+not adequately opacified,dominant gap,,native,698,1406,49.64438122,46.9912961,52.28579604,cohort_stratified_participant_percentile,,,,,,5
+not adequately opacified,dominant gap,,inference,653,1406,46.44381223,43.78531073,49.10778016,cohort_stratified_participant_percentile,,,,,,5
+not adequately opacified,dominant gap,,inference minus native,-45,1406,-3.20056899,-4.581327568,-1.793400287,cohort_stratified_participant_percentile,49.64438122,46.44381223,26,71,1.296449433e-05,5
+not adequately opacified,dominant gap,10,native,317,1406,22.54623044,20.37166097,24.70198509,cohort_stratified_participant_percentile,,,,,,
+not adequately opacified,dominant gap,10,inference,340,1406,24.18207681,21.93548387,26.39091737,cohort_stratified_participant_percentile,,,,,,
+not adequately opacified,dominant gap,10,inference minus native,23,1406,1.635846373,0.8577555397,2.470007057,cohort_stratified_participant_percentile,22.54623044,24.18207681,28,5,7.431548664e-05,
+not adequately opacified,dominant gap,,native,349,1406,24.82219061,22.54826564,27.03285696,cohort_stratified_participant_percentile,,,,,,10
+not adequately opacified,dominant gap,,inference,340,1406,24.18207681,21.93548387,26.39091737,cohort_stratified_participant_percentile,,,,,,10
+not adequately opacified,dominant gap,,inference minus native,-9,1406,-0.640113798,-1.561391057,0.2159866116,cohort_stratified_participant_percentile,24.82219061,24.18207681,16,25,0.1598536748,10

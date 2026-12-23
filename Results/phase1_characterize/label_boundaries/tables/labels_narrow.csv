@@ -1,0 +1,21 @@
+vessel,source,group,quantity,n,median,q1,q3,lo,hi,events,pct,method,p,groups,rho
+vein,annotation,all with a result,narrowing,258,44.72695505,20.63800299,74.97124931,41.82235113,54.86740744,,,,,,
+vein,annotation,all with a result,narrowing above 50 percent,258,,,,40.90002032,52.98941183,121,46.89922481,Wilson_independent_case_proxies,,,
+vein,annotation,both with a result,narrowing,180,38.79630485,17.76459512,62.1925023,33.41743593,44.45640474,,,,,,
+vein,annotation,both with a result,narrowing above 50 percent,180,,,,32.07031945,46.17180273,70,38.88888889,Wilson_independent_case_proxies,,,
+vein,prediction,all with a result,narrowing,235,86.46706587,70.28267234,94.33185357,83.19818359,89.21538928,,,,,,
+vein,prediction,all with a result,narrowing above 50 percent,235,,,,88.72156625,95.43467739,218,92.76595745,Wilson_independent_case_proxies,,,
+vein,prediction,both with a result,narrowing,180,84.75460408,70.661092,93.65483349,81.32231405,88.92304309,,,,,,
+vein,prediction,both with a result,narrowing above 50 percent,180,,,,87.36927799,95.31065774,166,92.22222222,Wilson_independent_case_proxies,,,
+vein,prediction minus annotation,both with a result,change of narrowing,180,40.97291422,16.54182551,64.77752309,35.28209008,46.1826239,,,,3.435663832e-24,,
+vein,rank correlation,both with a result,narrowing,180,,,,-0.167503096,0.130853454,,,,,180,-0.02306251874
+artery,annotation,all with a result,narrowing,522,4.998830871,-0.3828407045,12.2332745,4.157782516,5.868405453,,,,,,
+artery,annotation,all with a result,narrowing above 50 percent,522,,,,3.264760084,6.974344863,25,4.789272031,Wilson_independent_case_proxies,,,
+artery,annotation,both with a result,narrowing,508,4.943507061,-0.3900357035,12.18663515,4.073394975,5.693720796,,,,,,
+artery,annotation,both with a result,narrowing above 50 percent,508,,,,2.877081097,6.469848113,22,4.330708661,Wilson_independent_case_proxies,,,
+artery,prediction,all with a result,narrowing,530,7.009507117,0.65982238,18.39574151,6.189945357,8.466257669,,,,,,
+artery,prediction,all with a result,narrowing above 50 percent,530,,,,5.106963304,9.474418029,37,6.981132075,Wilson_independent_case_proxies,,,
+artery,prediction,both with a result,narrowing,508,6.715821446,0.5653844364,17.54529323,5.925885476,8.170538984,,,,,,
+artery,prediction,both with a result,narrowing above 50 percent,508,,,,4.332062499,8.531580664,31,6.102362205,Wilson_independent_case_proxies,,,
+artery,prediction minus annotation,both with a result,change of narrowing,508,0.7393650437,-1.711738981,5.197349838,0.2243143861,1.063962307,,,,4.315387874e-06,,
+artery,rank correlation,both with a result,narrowing,508,,,,0.5857396678,0.7275445712,,,,,508,0.658775228

@@ -1,0 +1,9 @@
+cohort,recorded,estimated,events,n,pct
+SAROS,arterial,portal venous or later,74,101,73.26732673
+SAROS,arterial,late arterial,25,101,24.75247525
+SAROS,arterial,early arterial,2,101,1.98019802
+SAROS,venous,portal venous or later,62,62,100
+autoPET,arterial,late arterial,1,1,100
+autoPET,portal venous,portal venous or later,944,952,99.15966387
+autoPET,portal venous,late arterial,8,952,0.8403361345
+autoPET,unenhanced,unenhanced,61,61,100
