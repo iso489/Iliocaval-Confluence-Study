@@ -61,7 +61,8 @@ This rewrites the tables in `Results/phase1_characterize/summary/`, with `RESULT
 annotations' arterial masks from Zenodo. The measurement steps need the CT images and the
 TotalSegmentator masks; their code is in `Code/phase1_characterize/`.
 
-`Results/phase1_characterize/class_score_resampling/` holds the class-score experiment (Table S5).
+`Results/phase1_characterize/class_score_resampling/` holds the class-score experiment, in which scores instead
+of labels are carried to the grid of the CT.
 `class_score_resampling.py` wrote its per-examination table and needs a GPU, the CT images and
 TotalSegmentator 2.17.0; the intervals are computed from that table alone:
 

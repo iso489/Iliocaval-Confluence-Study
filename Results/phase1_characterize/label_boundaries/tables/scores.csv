@@ -1,0 +1,195 @@
+quantity,group,events,n,pct,lo,hi,method,median,q1,q3
+same class as the standard run,All,1869,1873,99.78643887,99.56685345,99.94708995,cohort_stratified_participant_percentile,,,
+joined when the vein scores are added,disconnected,7,1098,0.6375227687,0.1831501832,1.169091055,cohort_stratified_participant_percentile,,,
+joined at a vein score of at least 0.5,disconnected,4,1098,0.364298725,0.09017132552,0.7359705612,cohort_stratified_participant_percentile,,,
+"volume added at a vein score of at least 0.5, percent",disconnected,,1098,,0.006195468321,0.007110164436,,0.006601764684,0.003541830334,0.01173297729
+joined at a vein score of at least 0.3,disconnected,174,1098,15.84699454,13.71111488,18.00904977,cohort_stratified_participant_percentile,,,
+"volume added at a vein score of at least 0.3, percent",disconnected,,1098,,2.362632548,2.44762623,,2.409465249,2.103072354,2.821774926
+joined at a vein score of at least 0.2,disconnected,236,1098,21.49362477,19.11221788,23.91904324,cohort_stratified_participant_percentile,,,
+"volume added at a vein score of at least 0.2, percent",disconnected,,1098,,3.882024016,4.018124528,,3.945160487,3.471266157,4.636574203
+joined at a vein score of at least 0.1,disconnected,322,1098,29.32604736,26.71544552,31.90519599,cohort_stratified_participant_percentile,,,
+"volume added at a vein score of at least 0.1, percent",disconnected,,1098,,6.280148594,6.487160309,,6.387949264,5.592309373,7.635293791
+joined at a vein score of at least 0.05,disconnected,393,1098,35.79234973,33.00702943,38.5597083,cohort_stratified_participant_percentile,,,
+"volume added at a vein score of at least 0.05, percent",disconnected,,1098,,8.618725525,8.881829733,,8.757899327,7.649349967,10.5679538
+joined at a vein score of at least 0.01,disconnected,530,1098,48.26958106,45.35500615,51.23062899,cohort_stratified_participant_percentile,,,
+"volume added at a vein score of at least 0.01, percent",disconnected,,1098,,14.27539464,14.85023937,,14.58660071,12.56412523,18.11688019
+best route has a vein score below 0.1,disconnected,776,1098,70.67395264,68.09480401,73.28455448,cohort_stratified_participant_percentile,,,
+best route has a vein score below 0.01,disconnected,568,1098,51.73041894,48.76937101,54.64499385,cohort_stratified_participant_percentile,,,
+"vein score of the weakest point of the best route, percent",disconnected,,1098,,0.5179119625,1.118645046,,0.8413184286,0.01084808123,14.75104467
+background won most of the gap,disconnected,1097,1098,99.90892532,99.72401104,100,cohort_stratified_participant_percentile,,,
+another structure won most of the gap,disconnected,1,1098,0.09107468124,0,0.2759889604,cohort_stratified_participant_percentile,,,
+background score of at least 0.9 in most of the gap,disconnected,1084,1098,98.72495446,98.01444043,99.35897436,cohort_stratified_participant_percentile,,,
+"mean background score in the gap, percent",disconnected,,1098,,98.18586707,98.52895737,,98.3909905,96.14817649,99.39662963
+"mean vein score in the gap, percent",disconnected,,1098,,1.225795038,1.454931996,,1.346142823,0.4930059193,3.10209482
+"mean other score in the gap, percent",disconnected,,1098,,0.004283185262,0.005366126443,,0.004765600352,0.001930169947,0.01392142149
+"mean background score beside the gap, percent",disconnected,,1098,,82.14756548,84.19811932,,83.19745302,71.47909378,92.59005924
+"mean vein score beside the gap, percent",disconnected,,1098,,0.5802355247,0.724924108,,0.6335365137,0.1308092607,1.537793594
+joined when the vein scores are added,adequately opacified,2,206,0.9708737864,0,2.463054187,cohort_stratified_participant_percentile,,,
+joined at a vein score of at least 0.5,adequately opacified,2,206,0.9708737864,0,2.463054187,cohort_stratified_participant_percentile,,,
+"volume added at a vein score of at least 0.5, percent",adequately opacified,,206,,0.004663417819,0.006526440405,,0.005239775021,0.002704379086,0.00992360014
+joined at a vein score of at least 0.3,adequately opacified,46,206,22.33009709,16.98113208,27.80487805,cohort_stratified_participant_percentile,,,
+"volume added at a vein score of at least 0.3, percent",adequately opacified,,206,,2.051197227,2.153580365,,2.087531104,1.910056349,2.3191826
+joined at a vein score of at least 0.2,adequately opacified,65,206,31.55339806,25.56876175,37.74509804,cohort_stratified_participant_percentile,,,
+"volume added at a vein score of at least 0.2, percent",adequately opacified,,206,,3.335680376,3.510534649,,3.418136821,3.130867717,3.801344159
+joined at a vein score of at least 0.1,adequately opacified,85,206,41.26213592,35.09615385,47.57281553,cohort_stratified_participant_percentile,,,
+"volume added at a vein score of at least 0.1, percent",adequately opacified,,206,,5.379731729,5.66861876,,5.541172952,5.051861497,6.140447413
+joined at a vein score of at least 0.05,adequately opacified,96,206,46.60194175,40.09661836,53.17151268,cohort_stratified_participant_percentile,,,
+"volume added at a vein score of at least 0.05, percent",adequately opacified,,206,,7.318034585,7.670073602,,7.481795176,6.852098176,8.37569282
+joined at a vein score of at least 0.01,adequately opacified,123,206,59.70873786,53.62232161,65.85365854,cohort_stratified_participant_percentile,,,
+"volume added at a vein score of at least 0.01, percent",adequately opacified,,206,,11.93394024,12.57884203,,12.20792972,11.29566482,13.80446127
+best route has a vein score below 0.1,adequately opacified,121,206,58.73786408,52.42718447,64.90384615,cohort_stratified_participant_percentile,,,
+best route has a vein score below 0.01,adequately opacified,83,206,40.29126214,34.14634146,46.37767839,cohort_stratified_participant_percentile,,,
+"vein score of the weakest point of the best route, percent",adequately opacified,,206,,1.998619124,6.560089922,,3.233195444,0.05066513349,26.42851021
+background won most of the gap,adequately opacified,206,206,100,98.16336723,100,exact_participants,,,
+another structure won most of the gap,adequately opacified,0,206,0,0,1.836632769,exact_participants,,,
+background score of at least 0.9 in most of the gap,adequately opacified,201,206,97.57281553,95.19230769,99.51219512,cohort_stratified_participant_percentile,,,
+"mean background score in the gap, percent",adequately opacified,,206,,97.41260059,98.67652059,,98.23165536,94.48768944,99.45704341
+"mean vein score in the gap, percent",adequately opacified,,206,,0.8569349535,1.746201701,,1.195300976,0.3502664913,3.366900701
+"mean other score in the gap, percent",adequately opacified,,206,,0.004905161404,0.008217199502,,0.00651016453,0.00296004564,0.02363156855
+"mean background score beside the gap, percent",adequately opacified,,206,,82.83059479,86.61953453,,84.0537067,73.14364013,93.48635434
+"mean vein score beside the gap, percent",adequately opacified,,206,,0.6191033945,1.087609197,,0.9275157188,0.1338046818,1.861971596
+joined when the vein scores are added,gap has the attenuation of the vein,2,204,0.9803921569,0,2.487562189,cohort_stratified_participant_percentile,,,
+joined at a vein score of at least 0.5,gap has the attenuation of the vein,2,204,0.9803921569,0,2.487562189,cohort_stratified_participant_percentile,,,
+"volume added at a vein score of at least 0.5, percent",gap has the attenuation of the vein,,204,,0.004761678015,0.00674384624,,0.005503633404,0.002950317262,0.01062656126
+joined at a vein score of at least 0.3,gap has the attenuation of the vein,49,204,24.01960784,18.62745098,29.61165049,cohort_stratified_participant_percentile,,,
+"volume added at a vein score of at least 0.3, percent",gap has the attenuation of the vein,,204,,2.052304688,2.156461514,,2.090910369,1.935177113,2.318266954
+joined at a vein score of at least 0.2,gap has the attenuation of the vein,66,204,32.35294118,26.10837438,38.53745645,cohort_stratified_participant_percentile,,,
+"volume added at a vein score of at least 0.2, percent",gap has the attenuation of the vein,,204,,3.337966381,3.524285576,,3.42793141,3.151675261,3.795553507
+joined at a vein score of at least 0.1,gap has the attenuation of the vein,87,204,42.64705882,36.31840796,49.02912621,cohort_stratified_participant_percentile,,,
+"volume added at a vein score of at least 0.1, percent",gap has the attenuation of the vein,,204,,5.379880613,5.639333533,,5.536565411,5.116584632,6.063736385
+joined at a vein score of at least 0.05,gap has the attenuation of the vein,99,204,48.52941176,41.87192118,55.17241379,cohort_stratified_participant_percentile,,,
+"volume added at a vein score of at least 0.05, percent",gap has the attenuation of the vein,,204,,7.340039718,7.655388807,,7.47450765,6.900113627,8.18375699
+joined at a vein score of at least 0.01,gap has the attenuation of the vein,127,204,62.25490196,56.09756098,68.29328665,cohort_stratified_participant_percentile,,,
+"volume added at a vein score of at least 0.01, percent",gap has the attenuation of the vein,,204,,11.93378756,12.48404088,,12.13401838,11.32726704,13.63827686
+best route has a vein score below 0.1,gap has the attenuation of the vein,117,204,57.35294118,50.97087379,63.68159204,cohort_stratified_participant_percentile,,,
+best route has a vein score below 0.01,gap has the attenuation of the vein,77,204,37.74509804,31.70671335,43.90243902,cohort_stratified_participant_percentile,,,
+"vein score of the weakest point of the best route, percent",gap has the attenuation of the vein,,204,,2.51682682,8.878380227,,3.964365058,0.117851917,28.35374159
+background won most of the gap,gap has the attenuation of the vein,204,204,100,98.16336723,100,exact_participants,,,
+another structure won most of the gap,gap has the attenuation of the vein,0,204,0,0,1.836632769,exact_participants,,,
+background score of at least 0.9 in most of the gap,gap has the attenuation of the vein,198,204,97.05882353,94.55445545,99.02912621,cohort_stratified_participant_percentile,,,
+"mean background score in the gap, percent",gap has the attenuation of the vein,,204,,97.28743434,98.6751318,,98.19734097,94.60196197,99.39234406
+"mean vein score in the gap, percent",gap has the attenuation of the vein,,204,,0.9546342306,1.777692884,,1.317961933,0.3743539681,4.013503995
+"mean other score in the gap, percent",gap has the attenuation of the vein,,204,,0.005070314728,0.008607263953,,0.00651016453,0.002933668338,0.02139475509
+"mean background score beside the gap, percent",gap has the attenuation of the vein,,204,,80.92468727,85.54947045,,83.29647168,70.84646843,92.71495643
+"mean vein score beside the gap, percent",gap has the attenuation of the vein,,204,,0.6790992896,1.087609197,,0.9275157188,0.1696960654,1.944188215
+joined when the vein scores are added,bridging gap of 3 mm or less,7,533,1.313320826,0.3780718336,2.420856611,cohort_stratified_participant_percentile,,,
+joined at a vein score of at least 0.5,bridging gap of 3 mm or less,4,533,0.7504690432,0.1858736059,1.515151515,cohort_stratified_participant_percentile,,,
+"volume added at a vein score of at least 0.5, percent",bridging gap of 3 mm or less,,533,,0.005842486562,0.007110242786,,0.006487187804,0.003471740036,0.01071122536
+joined at a vein score of at least 0.3,bridging gap of 3 mm or less,174,533,32.64540338,28.7054409,36.72316384,cohort_stratified_participant_percentile,,,
+"volume added at a vein score of at least 0.3, percent",bridging gap of 3 mm or less,,533,,2.233597022,2.310532039,,2.276949754,2.052030896,2.556544207
+joined at a vein score of at least 0.2,bridging gap of 3 mm or less,235,533,44.09005629,39.92467043,48.29545455,cohort_stratified_participant_percentile,,,
+"volume added at a vein score of at least 0.2, percent",bridging gap of 3 mm or less,,533,,3.653427183,3.820678671,,3.738158023,3.370095685,4.216912312
+joined at a vein score of at least 0.1,bridging gap of 3 mm or less,316,533,59.28705441,55.14018692,63.31471136,cohort_stratified_participant_percentile,,,
+"volume added at a vein score of at least 0.1, percent",bridging gap of 3 mm or less,,533,,5.911695488,6.13458828,,6.040738507,5.382938821,6.822133896
+joined at a vein score of at least 0.05,bridging gap of 3 mm or less,379,533,71.10694184,67.29323308,74.90566038,cohort_stratified_participant_percentile,,,
+"volume added at a vein score of at least 0.05, percent",bridging gap of 3 mm or less,,533,,8.05952381,8.362864721,,8.188793304,7.370373722,9.377877827
+joined at a vein score of at least 0.01,bridging gap of 3 mm or less,480,533,90.05628518,87.38229755,92.5093633,cohort_stratified_participant_percentile,,,
+"volume added at a vein score of at least 0.01, percent",bridging gap of 3 mm or less,,533,,13.13619135,13.70585455,,13.37146729,11.98139857,15.39977477
+best route has a vein score below 0.1,bridging gap of 3 mm or less,217,533,40.71294559,36.68528864,44.85981308,cohort_stratified_participant_percentile,,,
+best route has a vein score below 0.01,bridging gap of 3 mm or less,53,533,9.943714822,7.490636704,12.61770245,cohort_stratified_participant_percentile,,,
+"vein score of the weakest point of the best route, percent",bridging gap of 3 mm or less,,533,,12.24976912,18.35361332,,15.4014296,3.476952282,34.97044606
+background won most of the gap,bridging gap of 3 mm or less,533,533,100,99.29580924,100,exact_participants,,,
+another structure won most of the gap,bridging gap of 3 mm or less,0,533,0,0,0.7041907629,exact_participants,,,
+background score of at least 0.9 in most of the gap,bridging gap of 3 mm or less,522,533,97.93621013,96.63551402,99.06015038,cohort_stratified_participant_percentile,,,
+"mean background score in the gap, percent",bridging gap of 3 mm or less,,533,,98.08562994,98.57478142,,98.38960767,96.02022767,99.45211411
+"mean vein score in the gap, percent",bridging gap of 3 mm or less,,533,,1.345669199,1.79876443,,1.465468388,0.5143200047,3.655746579
+"mean other score in the gap, percent",bridging gap of 3 mm or less,,533,,0.005436999709,0.006998548633,,0.006311716425,0.002579934699,0.01547252177
+"mean background score beside the gap, percent",bridging gap of 3 mm or less,,533,,73.63012075,78.0154336,,74.97604638,66.35590039,87.48685292
+"mean vein score beside the gap, percent",bridging gap of 3 mm or less,,533,,0.8071215805,1.09262081,,0.9450674406,0.160937511,2.134336993
+joined when the vein scores are added,bridging gap above 3 mm,0,565,0,0,0.6770492724,exact_participants,,,
+joined at a vein score of at least 0.5,bridging gap above 3 mm,0,565,0,0,0.6770492724,exact_participants,,,
+"volume added at a vein score of at least 0.5, percent",bridging gap above 3 mm,,565,,0.006150439756,0.007457121551,,0.006830134554,0.003644846187,0.01291113909
+joined at a vein score of at least 0.3,bridging gap above 3 mm,0,565,0,0,0.6770492724,exact_participants,,,
+"volume added at a vein score of at least 0.3, percent",bridging gap above 3 mm,,565,,2.529405175,2.65785691,,2.593834404,2.215719064,3.103850642
+joined at a vein score of at least 0.2,bridging gap above 3 mm,1,565,0.1769911504,0,0.5347593583,cohort_stratified_participant_percentile,,,
+"volume added at a vein score of at least 0.2, percent",bridging gap above 3 mm,,565,,4.176520459,4.392292941,,4.25463336,3.659481544,5.121408469
+joined at a vein score of at least 0.1,bridging gap above 3 mm,6,565,1.061946903,0.1792114695,2.237521515,cohort_stratified_participant_percentile,,,
+"volume added at a vein score of at least 0.1, percent",bridging gap above 3 mm,,565,,6.759269631,7.131967919,,6.943512679,5.92772612,8.564974877
+joined at a vein score of at least 0.05,bridging gap above 3 mm,14,565,2.477876106,1.236749117,3.921568627,cohort_stratified_participant_percentile,,,
+"volume added at a vein score of at least 0.05, percent",bridging gap above 3 mm,,565,,9.357002941,9.972053045,,9.585542036,8.150208041,11.85940687
+joined at a vein score of at least 0.01,bridging gap above 3 mm,50,565,8.849557522,6.491109531,11.42857143,cohort_stratified_participant_percentile,,,
+"volume added at a vein score of at least 0.01, percent",bridging gap above 3 mm,,565,,16.10439509,17.20112924,,16.60552012,13.57009116,21.01702313
+best route has a vein score below 0.1,bridging gap above 3 mm,559,565,98.9380531,97.76247849,99.82078853,cohort_stratified_participant_percentile,,,
+best route has a vein score below 0.01,bridging gap above 3 mm,515,565,91.15044248,88.57142857,93.50889047,cohort_stratified_participant_percentile,,,
+"vein score of the weakest point of the best route, percent",bridging gap above 3 mm,,565,,0.009299847235,0.01910823734,,0.01272909018,0.001089434007,0.1700316562
+background won most of the gap,bridging gap above 3 mm,564,565,99.82300885,99.46140036,100,cohort_stratified_participant_percentile,,,
+another structure won most of the gap,bridging gap above 3 mm,1,565,0.1769911504,0,0.5385996409,cohort_stratified_participant_percentile,,,
+background score of at least 0.9 in most of the gap,bridging gap above 3 mm,562,565,99.46902655,98.7654321,100,cohort_stratified_participant_percentile,,,
+"mean background score in the gap, percent",bridging gap above 3 mm,,565,,98.1740173,98.56629059,,98.39237332,96.191293,99.364537
+"mean vein score in the gap, percent",bridging gap above 3 mm,,565,,1.023673359,1.366047292,,1.191163436,0.4756169859,2.585094422
+"mean other score in the gap, percent",bridging gap above 3 mm,,565,,0.002953375952,0.003887710773,,0.003313544948,0.001491832154,0.01089576763
+"mean background score beside the gap, percent",bridging gap above 3 mm,,565,,86.44909412,89.27140262,,87.69654206,79.34224134,94.57383277
+"mean vein score beside the gap, percent",bridging gap above 3 mm,,565,,0.3907286532,0.5474295276,,0.4571919217,0.1130618304,1.073829623
+joined when the vein scores are added,AMOS,3,377,0.7957559682,0.2709905289,2.313144836,Wilson_independent_case_proxies,,,
+joined at a vein score of at least 0.5,AMOS,2,377,0.5305039788,0.1456040855,1.91337837,Wilson_independent_case_proxies,,,
+"volume added at a vein score of at least 0.5, percent",AMOS,,377,,0.007671064744,0.009817396426,,0.008483922966,0.004108294647,0.01476450613
+joined at a vein score of at least 0.3,AMOS,29,377,7.692307692,5.409015894,10.82909511,Wilson_independent_case_proxies,,,
+"volume added at a vein score of at least 0.3, percent",AMOS,,377,,2.556978752,2.69146975,,2.641586707,2.21054869,3.134589057
+joined at a vein score of at least 0.2,AMOS,38,377,10.0795756,7.431935375,13.53255181,Wilson_independent_case_proxies,,,
+"volume added at a vein score of at least 0.2, percent",AMOS,,377,,4.203559091,4.441433303,,4.273727513,3.613648968,5.1789393
+joined at a vein score of at least 0.1,AMOS,54,377,14.32360743,11.14681192,18.22012181,Wilson_independent_case_proxies,,,
+"volume added at a vein score of at least 0.1, percent",AMOS,,377,,6.793211464,7.272045731,,6.993836723,5.9936407,8.644859813
+joined at a vein score of at least 0.05,AMOS,79,377,20.95490716,17.14990602,25.34585043,Wilson_independent_case_proxies,,,
+"volume added at a vein score of at least 0.05, percent",AMOS,,377,,9.421874401,10.04846434,,9.716775599,8.229520574,11.91518883
+joined at a vein score of at least 0.01,AMOS,122,377,32.36074271,27.83652352,37.24080803,Wilson_independent_case_proxies,,,
+"volume added at a vein score of at least 0.01, percent",AMOS,,377,,16.13988053,17.61202496,,16.68170774,13.79672488,21.257256
+best route has a vein score below 0.1,AMOS,323,377,85.67639257,81.77987819,88.85318808,Wilson_independent_case_proxies,,,
+best route has a vein score below 0.01,AMOS,255,377,67.63925729,62.75919197,72.16347648,Wilson_independent_case_proxies,,,
+"vein score of the weakest point of the best route, percent",AMOS,,377,,0.03301469393,0.1782157345,,0.08294547998,0.002900436614,2.797153556
+background won most of the gap,AMOS,377,377,100,98.99132336,100,Wilson_independent_case_proxies,,,
+another structure won most of the gap,AMOS,0,377,0,0,1.008676637,Wilson_independent_case_proxies,,,
+background score of at least 0.9 in most of the gap,AMOS,372,377,98.67374005,96.93335254,99.43220628,Wilson_independent_case_proxies,,,
+"mean background score in the gap, percent",AMOS,,377,,98.29529613,98.74148965,,98.53920937,96.82308435,99.45211411
+"mean vein score in the gap, percent",AMOS,,377,,0.9203689173,1.346616447,,1.133335941,0.4529674072,2.457361482
+"mean other score in the gap, percent",AMOS,,377,,0.002352204501,0.003017205927,,0.002582411616,0.001213665928,0.006465914339
+"mean background score beside the gap, percent",AMOS,,377,,84.6607849,87.69654206,,86.07634823,78.13872231,94.08496753
+"mean vein score beside the gap, percent",AMOS,,377,,0.3712026349,0.6300270047,,0.5067409107,0.1086207788,1.240655942
+joined when the vein scores are added,SAROS,0,223,0,0,1.69345535,Wilson_independent_case_proxies,,,
+joined at a vein score of at least 0.5,SAROS,0,223,0,0,1.69345535,Wilson_independent_case_proxies,,,
+"volume added at a vein score of at least 0.5, percent",SAROS,,223,,0.005093724531,0.006719075455,,0.006045949214,0.002431358169,0.01016823825
+joined at a vein score of at least 0.3,SAROS,31,223,13.90134529,9.969263073,19.05605671,Wilson_independent_case_proxies,,,
+"volume added at a vein score of at least 0.3, percent",SAROS,,223,,2.409484304,2.715042013,,2.526125855,2.128892133,2.905203906
+joined at a vein score of at least 0.2,SAROS,43,223,19.28251121,14.64245193,24.9629444,Wilson_independent_case_proxies,,,
+"volume added at a vein score of at least 0.2, percent",SAROS,,223,,3.980038576,4.388194982,,4.155117544,3.521323571,4.785420768
+joined at a vein score of at least 0.1,SAROS,59,223,26.4573991,21.10201552,32.61014956,Wilson_independent_case_proxies,,,
+"volume added at a vein score of at least 0.1, percent",SAROS,,223,,6.443070141,7.143844453,,6.826325848,5.629405981,7.913578194
+joined at a vein score of at least 0.05,SAROS,74,223,33.1838565,27.33440823,39.60285254,Wilson_independent_case_proxies,,,
+"volume added at a vein score of at least 0.05, percent",SAROS,,223,,8.802572124,9.97334518,,9.462580844,7.690706685,10.98972474
+joined at a vein score of at least 0.01,SAROS,110,223,49.32735426,42.83268255,55.84480788,Wilson_independent_case_proxies,,,
+"volume added at a vein score of at least 0.01, percent",SAROS,,223,,14.42551196,16.86210066,,16.0943435,12.64894452,19.50373184
+best route has a vein score below 0.1,SAROS,164,223,73.5426009,67.38985044,78.89798448,Wilson_independent_case_proxies,,,
+best route has a vein score below 0.01,SAROS,113,223,50.67264574,44.15519212,57.16731745,Wilson_independent_case_proxies,,,
+"vein score of the weakest point of the best route, percent",SAROS,,223,,0.3765088132,1.930523305,,0.9124416015,0.01956322584,12.1589705
+background won most of the gap,SAROS,223,223,100,98.30654465,100,Wilson_independent_case_proxies,,,
+another structure won most of the gap,SAROS,0,223,0,0,1.69345535,Wilson_independent_case_proxies,,,
+background score of at least 0.9 in most of the gap,SAROS,223,223,100,98.30654465,100,Wilson_independent_case_proxies,,,
+"mean background score in the gap, percent",SAROS,,223,,98.18358421,98.74997139,,98.51418734,96.37189209,99.39105213
+"mean vein score in the gap, percent",SAROS,,223,,1.178503502,1.693304069,,1.390830427,0.5805830471,3.463631868
+"mean other score in the gap, percent",SAROS,,223,,0.003615040259,0.006390345516,,0.005139610221,0.001988716303,0.01216500423
+"mean background score beside the gap, percent",SAROS,,223,,78.1346947,84.99565838,,82.740172,68.89736366,91.94892334
+"mean vein score beside the gap, percent",SAROS,,223,,0.5045834929,0.8012136837,,0.6324520817,0.1216255237,1.551542396
+joined when the vein scores are added,autoPET,4,498,0.8032128514,0.1968407252,1.652892562,cohort_stratified_participant_percentile,,,
+joined at a vein score of at least 0.5,autoPET,2,498,0.4016064257,0,1.018329939,cohort_stratified_participant_percentile,,,
+"volume added at a vein score of at least 0.5, percent",autoPET,,498,,0.005354833433,0.006458418549,,0.005858177588,0.003412917089,0.009790005726
+joined at a vein score of at least 0.3,autoPET,114,498,22.89156627,19.19191919,26.69322709,cohort_stratified_participant_percentile,,,
+"volume added at a vein score of at least 0.3, percent",autoPET,,498,,2.238577124,2.318065566,,2.276738031,2.048904373,2.52749669
+joined at a vein score of at least 0.2,autoPET,155,498,31.12449799,26.99013716,35.27083401,cohort_stratified_participant_percentile,,,
+"volume added at a vein score of at least 0.2, percent",autoPET,,498,,3.685371496,3.820693842,,3.750933683,3.396826922,4.180478787
+joined at a vein score of at least 0.1,autoPET,209,498,41.96787149,37.62371413,46.43620669,cohort_stratified_participant_percentile,,,
+"volume added at a vein score of at least 0.1, percent",autoPET,,498,,5.933333333,6.147283283,,6.035031742,5.486364555,6.735017345
+joined at a vein score of at least 0.05,autoPET,240,498,48.19277108,43.68932039,52.7837933,cohort_stratified_participant_percentile,,,
+"volume added at a vein score of at least 0.05, percent",autoPET,,498,,8.077834257,8.376944055,,8.197191963,7.471346725,9.226317827
+joined at a vein score of at least 0.01,autoPET,298,498,59.83935743,55.31062124,64.31451613,cohort_stratified_participant_percentile,,,
+"volume added at a vein score of at least 0.01, percent",autoPET,,498,,13.18801589,13.78650164,,13.44629134,12.13043469,15.34381051
+best route has a vein score below 0.1,autoPET,289,498,58.03212851,53.56379331,62.37628587,cohort_stratified_participant_percentile,,,
+best route has a vein score below 0.01,autoPET,200,498,40.16064257,35.68548387,44.68937876,cohort_stratified_participant_percentile,,,
+"vein score of the weakest point of the best route, percent",autoPET,,498,,2.467906604,6.947031838,,3.603377199,0.09535687105,28.24466926
+background won most of the gap,autoPET,497,498,99.79919679,99.38398357,100,cohort_stratified_participant_percentile,,,
+another structure won most of the gap,autoPET,1,498,0.2008032129,0,0.6160164271,cohort_stratified_participant_percentile,,,
+background score of at least 0.9 in most of the gap,autoPET,489,498,98.19277108,96.95121951,99.20634921,cohort_stratified_participant_percentile,,,
+"mean background score in the gap, percent",autoPET,,498,,97.70618081,98.44477773,,98.16975296,95.1185897,99.37114269
+"mean vein score in the gap, percent",autoPET,,498,,1.295470579,1.729189791,,1.452520257,0.5047903745,3.484998085
+"mean other score in the gap, percent",autoPET,,498,,0.006237512571,0.008781324868,,0.006968131129,0.002987840435,0.02536087704
+"mean background score beside the gap, percent",autoPET,,498,,78.39984298,82.56518878,,80.60448949,68.51547409,91.0496749
+"mean vein score beside the gap, percent",autoPET,,498,,0.6268515747,0.9239178242,,0.7793188119,0.1685409274,1.725519071
+"mean vein score at the contact, percent",directly connected,,249,,87.05758698,87.8716886,,87.5067234,85.09047627,89.94379044

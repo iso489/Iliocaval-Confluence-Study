@@ -11,7 +11,7 @@ and what a diameter measured across the boundary returns. They use the functions
 | 1 | `examination_measures.py` | CTs, label maps on both grids | gaps, diameters, attenuation, and the cut masks; one JSON line per examination |
 | 2 | `arterial_control.py` | the same | the same diameter measurement in the left iliac artery and the right iliac vein |
 | 3 | `reference_checks.py`, `reference_measurement.py` | CTs, the public AMOS and SAROS labels | scan coverage; the AMOS vena cava label against the predicted one; the diameter with either label |
-| 4 | `gpu_variants.py`, `vista3d_run.py` | CTs, model weights, a GPU | the repeated run, resampled CTs, the fast mode, the released CTs, examinations without an export, VISTA3D |
+| 4 | `gpu_variants.py`, `gap_scores.py`, `vista3d_run.py` | CTs, model weights, a GPU | the repeated run, resampled CTs, the fast mode, the released CTs, examinations without an export, the class scores of the network inside the gap, VISTA3D |
 | 5 | `repeat_difference.py` | label maps of the repeated and the standard run | voxels that only one of the two runs labels |
 | 6 | `annotation_junctions.py`, `structure_junctions.py` | the released TotalSegmentator dataset, label maps | 21 junctions between labels, in the annotations and in the predictions |
 | 7 | `gap_origin.py`, `boundary_profile.py`, `contact_area.py` | the released dataset, the label maps predicted for its CTs (step 4) | gap, width at the boundary, and contact area, in the annotation and the prediction of the same CT |

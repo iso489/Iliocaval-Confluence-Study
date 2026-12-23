@@ -35,6 +35,30 @@ def frame(states):
                          "inference_corridor_hu": [119.0, 40.0, 119.0, np.nan][:n], "distinct": True})
 
 
+def test_the_shifted_controls_are_weighted_by_their_voxels():
+    row = NA.flat(record("c0"))
+    assert row["beside_background"] == pytest.approx((1 * 1.0 + 3 * 0.6) / 4)
+    assert row["gap_background"] == pytest.approx(0.95)
+    assert np.isnan(row["contact_vein"])
+
+
+def test_scores_count_the_disconnected_examinations():
+    states = ["disconnected", "disconnected", "disconnected", "direct"]
+    rows = [record("c0"), record("c1", merged=True, bottleneck=0.45, background=0.55), record("c2", bottleneck=0.004), record("c3", "direct", bottleneck=1.0)]
+    t = NA.scores(frame(states), pd.DataFrame([NA.flat(r) for r in rows])).set_index(["quantity", "group"])
+    assert tuple(t.loc[("joined when the vein scores are added", "disconnected"), ["events", "n"]]) == (1, 3)
+    assert tuple(t.loc[("joined at a vein score of at least 0.3", "disconnected"), ["events", "n"]]) == (1, 3)
+    assert tuple(t.loc[("best route has a vein score below 0.01", "disconnected"), ["events", "n"]]) == (1, 3)
+    assert tuple(t.loc[("background score of at least 0.9 in most of the gap", "disconnected"), ["events", "n"]]) == (2, 3)
+    assert t.loc[("joined when the vein scores are added", "gap has the attenuation of the vein"), "n"] == 2
+    assert t.loc[("mean vein score at the contact, percent", "directly connected"), "median"] == pytest.approx(90)
+
+
+def test_a_measurable_examination_without_scores_is_refused():
+    with pytest.raises(ValueError, match="have no scores"):
+        NA.scores(frame(["disconnected", "direct"]), pd.DataFrame([NA.flat(record("c0"))]))
+
+
 def test_the_reference_label_is_compared_within_examinations():
     def source(narrowing):
         return {"class26": "disconnected", "path": False} if narrowing is None else {"class26": "direct", "path": True, "narrowing_pct": narrowing, "minimum_d_mm": 10 - narrowing / 10,

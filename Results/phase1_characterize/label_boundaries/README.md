@@ -38,6 +38,7 @@ sex, scanner, and series descriptions of single participants are left out; the s
 | `cohort.csv`, `characteristics.csv` | the cohorts; disconnection by sex, age, and interval | `supporting.py` |
 | `phase.csv`, `phase_agreement.csv` | contrast phase, estimated and recorded | `supporting.py` |
 | `amos_reference.csv`, `coverage.csv`, `absent.csv` | the public AMOS vena cava labels; scan coverage; absent labels | `supporting.py` |
+| `scores.csv` | the class scores of the network inside the gap, and which gaps close at a lower score | `network_analyses.py` |
 | `class_score.csv` | class scores interpolated instead of labels copied | `supporting.py` |
 | `acquisition_summary.csv`, `acquisition_details.csv` | scanners and acquisition, as totals | `acquisition_table.py`, `supporting.py` |
 | `further.csv`, `models.csv`, `evidence.csv`, `examples.csv` | narrowing by interval, the check of a mask, regression models, evidence on the gap, typical examinations | `further_analyses.py` |
@@ -65,7 +66,7 @@ gunzip -kr Results/phase1_characterize/label_boundaries/records
 D=Results/phase1_characterize/label_boundaries; R=$D/records; C=Code/phase1_characterize/label_boundaries; mkdir -p out
 python $C/analyse.py --examinations $D/cases/examinations.csv.gz --known-truth $D/cases/known_truth.csv.gz \
     --sampling $D/cases/sampling.csv --ct15 $D/cases/ct15.csv --out out
-python $C/network_analyses.py --reference $R/reference_measurement.jsonl --annotations $R/annotation_junctions.jsonl --out out
+python $C/network_analyses.py --examinations $D/cases/examinations.csv.gz --scores $R/class_scores --reference $R/reference_measurement.jsonl --annotations $R/annotation_junctions.jsonl --out out
 python $C/mechanism_analyses.py --examinations $D/cases/examinations.csv.gz --structures $R/structures \
     --annotation-classes $R/annotation_classes.jsonl --released $R/released.jsonl --meta meta.csv \
     --released-narrowing $R/released_narrowing.jsonl --gap-origin $R/gap_origin.jsonl \

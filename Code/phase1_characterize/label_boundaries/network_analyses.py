@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Tables of the diameter with a reference vena cava label, and of the junctions in the released annotations.
+"""Tables of what the network assigned to the gap, and of the diameter with a reference vena cava label.
 
-    python network_analyses.py --reference JSONL --annotations JSONL --out OUTDIR
+    python network_analyses.py --examinations EX --scores DIR --reference JSONL --annotations JSONL --out OUTDIR
 
+scores.csv                  class scores of the cardiac network inside the gap, from the records of gap_scores.py
 reference_measurement.csv   path and apparent narrowing in AMOS with the predicted vena cava label, with the reference
                             label in its place, and with both, from the records of reference_measurement.py
 annotation_junctions.csv    the junctions in the released annotations, from the records of annotation_junctions.py
@@ -21,7 +22,76 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import further_analyses as FA  # noqa: E402
 
 AN, RS, KEY = FA.AN, FA.RS, FA.KEY
+THRESHOLDS = ("0.5", "0.3", "0.2", "0.1", "0.05", "0.01")
 SOURCES = ("predicted", "reference", "both")
+
+
+def flat(record):
+    """One row of numbers from one record of gap_scores.py; the four shifted controls are averaged over their voxels."""
+    row = {k: record.get(k) for k in KEY + ["class26", "merged_joined", "merged_added", "bottleneck", "bridging_gap_mm", "voxels_that_differ"]}
+    for t in THRESHOLDS:
+        value = record.get("threshold", {}).get(t, {})
+        row[f"joined_{t}"], row[f"added_{t}"] = value.get("joined"), value.get("added")
+    sites = {"gap": [record.get("gap", {"n": 0})], "beside": record.get("beside", []), "contact": [record.get("contact", {"n": 0})]}
+    for site, parts in sites.items():
+        n = sum(p["n"] for p in parts)
+        for key in ("background", "vein", "other", "won_by_background", "won_by_other", "background_at_least_90", "merged_vein"):
+            row[f"{site}_{key}"] = sum(p["n"] * p[key] for p in parts if p["n"]) / n if n else np.nan
+    return row
+
+
+def read_scores(folder):
+    rows = [json.loads(line) for path in sorted(pathlib.Path(folder).glob("*.jsonl")) for line in open(path)]
+    bad = [r["case"] for r in rows if r["status"] != "ok"]
+    if bad:
+        raise ValueError(f"failed examinations: {bad[:5]}")
+    frame = pd.DataFrame([flat(r) for r in rows])
+    if frame.duplicated(KEY).any():
+        raise ValueError("an examination was processed twice")
+    return frame
+
+
+def scores(m, s):
+    """m: the measurable examinations; s: one row per examination from read_scores. All on the inference grid."""
+    x = m.merge(s, on=KEY, how="left", validate="one_to_one", suffixes=("", "_scores"))
+    if x.class26.isna().any():
+        raise ValueError(f"{int(x.class26.isna().sum())} measurable examinations have no scores")
+    rows = [{"quantity": "same class as the standard run", "group": "All", **RS.rate(x, x.class26 == x.inference_class26)}]
+    opened = x[x.class26.eq("disconnected")].reset_index(drop=True)
+    low, high = FA.limits(opened)
+    hu = opened.inference_corridor_hu
+    groups = {"disconnected": np.ones(len(opened), bool), "adequately opacified": opened.vein_core_hu >= 100,
+              "gap has the attenuation of the vein": opened.distinct & (hu >= low) & (hu <= high),
+              "bridging gap of 3 mm or less": opened.bridging_gap_mm <= 3 + 1e-3, "bridging gap above 3 mm": opened.bridging_gap_mm > 3 + 1e-3,
+              **{cohort: opened.cohort.eq(cohort) for cohort in AN.COHORTS}}
+    for name, chosen in groups.items():
+        part = opened[np.asarray(chosen)].reset_index(drop=True)
+        if part.empty:
+            continue
+
+        def add(quantity, value):
+            rows.append({"quantity": quantity, "group": name, **RS.rate(part, value.astype(bool))})  # noqa: B023
+
+        def middle(quantity, column, scale=100.0):
+            rows.append({"quantity": quantity, "group": name, **RS.median(part.assign(value=scale * part[column].astype(float)), "value")})  # noqa: B023
+
+        add("joined when the vein scores are added", part.merged_joined)
+        for t in THRESHOLDS:
+            add(f"joined at a vein score of at least {t}", part[f"joined_{t}"])
+            middle(f"volume added at a vein score of at least {t}, percent", f"added_{t}")
+        add("best route has a vein score below 0.1", part.bottleneck < 0.1)
+        add("best route has a vein score below 0.01", part.bottleneck < 0.01)
+        middle("vein score of the weakest point of the best route, percent", "bottleneck")
+        add("background won most of the gap", part.gap_won_by_background > 0.5)
+        add("another structure won most of the gap", part.gap_won_by_other > 0.5)
+        add("background score of at least 0.9 in most of the gap", part.gap_background_at_least_90 > 0.5)
+        for key in ("background", "vein", "other"):
+            middle(f"mean {key} score in the gap, percent", f"gap_{key}")
+        for key in ("background", "vein"):
+            middle(f"mean {key} score beside the gap, percent", f"beside_{key}")
+    contact = x[x.contact_vein.notna()].assign(value=lambda d: 100 * d.contact_vein)
+    rows.append({"quantity": "mean vein score at the contact, percent", "group": "directly connected", **RS.median(contact.reset_index(drop=True), "value")})
+    return pd.DataFrame(rows)
 
 
 def reference_measurement(records):
@@ -85,11 +155,18 @@ def annotation_junctions(records):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--examinations", required=True)
+    parser.add_argument("--scores")
     parser.add_argument("--reference")
     parser.add_argument("--annotations")
     parser.add_argument("--out", required=True)
     args = parser.parse_args()
     out = pathlib.Path(args.out)
+    if args.scores:
+        _, m = AN.load(args.examinations)
+        table = scores(m, read_scores(args.scores))
+        table.to_csv(out / "scores.csv", index=False, float_format="%.10g")
+        print("wrote scores", len(table))
     if args.reference:
         table = reference_measurement([json.loads(line) for line in open(args.reference)])
         table.to_csv(out / "reference_measurement.csv", index=False, float_format="%.10g")
