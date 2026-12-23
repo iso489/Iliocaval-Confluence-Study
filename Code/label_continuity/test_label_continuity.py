@@ -140,3 +140,8 @@ def test_an_oblique_or_turned_grid_is_refused():
     for affine, message in ((turned, "along the body"), (sheared, "not orthogonal")):
         with pytest.raises(ValueError, match=message):
             pair(v, affine=affine)
+
+
+def test_the_published_list_of_pairs_is_the_one_that_the_program_uses():
+    published = json.loads((pathlib.Path(LC.__file__).parent / "pairs_totalsegmentator.json").read_text())
+    assert published == LC.PAIRS and len(published) == 21

@@ -1,0 +1,23 @@
+[
+ {"first": "inferior_vena_cava", "second": "iliac_vena_left", "through": ["iliac_vena_right"], "diameter": true},
+ {"first": "inferior_vena_cava", "second": "iliac_vena_right", "through": ["iliac_vena_left"], "diameter": true},
+ {"first": "aorta", "second": "iliac_artery_left", "through": ["iliac_artery_right"], "diameter": true},
+ {"first": "aorta", "second": "iliac_artery_right", "through": ["iliac_artery_left"], "diameter": true},
+ {"first": "superior_vena_cava", "second": "brachiocephalic_vein_left", "through": [], "diameter": false},
+ {"first": "superior_vena_cava", "second": "brachiocephalic_vein_right", "through": [], "diameter": false},
+ {"first": "aorta", "second": "brachiocephalic_trunk", "through": [], "diameter": false},
+ {"first": "aorta", "second": "common_carotid_artery_left", "through": [], "diameter": false},
+ {"first": "aorta", "second": "subclavian_artery_left", "through": [], "diameter": false},
+ {"first": "brachiocephalic_trunk", "second": "common_carotid_artery_right", "through": [], "diameter": false},
+ {"first": "brachiocephalic_trunk", "second": "subclavian_artery_right", "through": [], "diameter": false},
+ {"first": "heart", "second": "aorta", "through": [], "diameter": false},
+ {"first": "heart", "second": "superior_vena_cava", "through": [], "diameter": false},
+ {"first": "heart", "second": "inferior_vena_cava", "through": [], "diameter": false},
+ {"first": "heart", "second": "pulmonary_vein", "through": [], "diameter": false},
+ {"first": "heart", "second": "atrial_appendage_left", "through": [], "diameter": false},
+ {"first": "esophagus", "second": "stomach", "through": [], "diameter": false},
+ {"first": "stomach", "second": "duodenum", "through": [], "diameter": false},
+ {"first": "duodenum", "second": "small_bowel", "through": [], "diameter": false},
+ {"first": "small_bowel", "second": "colon", "through": [], "diameter": false},
+ {"first": "brain", "second": "spinal_cord", "through": [], "diameter": false}
+]

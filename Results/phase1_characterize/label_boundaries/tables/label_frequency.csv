@@ -1,0 +1,85 @@
+tree,group,source,quantity,n,value,lo,hi
+vein,all,annotation,"labeled at the center, percent",549,22.0401,18.3971,25.3188
+vein,all,annotation,"labeled most often in the plane of the boundary, percent",549,79.9636,76.867,83.6066
+vein,all,annotation,"majority region at the boundary, mm",549,9.02703,8.59348,9.57627
+vein,all,annotation,"majority region beside it, mm",549,15.21,14.9518,15.536
+vein,all,annotation,"majority region, boundary as percent of beside",549,59.3495,56.8727,62.8646
+vein,all,annotation,"median width of single masks at the boundary, mm",549,10.0925,,
+vein,all,annotation,"median width of single masks beside it, mm",549,16.6412,,
+vein,all,prediction,"labeled at the center, percent",549,17.4863,14.5719,20.5829
+vein,all,prediction,"labeled most often in the plane of the boundary, percent",549,83.0601,80.3233,86.1612
+vein,all,prediction,"majority region at the boundary, mm",549,9.30485,8.88487,9.90149
+vein,all,prediction,"majority region beside it, mm",549,15.2766,15.0098,15.5652
+vein,all,prediction,"majority region, boundary as percent of beside",549,60.9092,57.8877,64.8289
+vein,all,prediction,"median width of single masks at the boundary, mm",549,10.5248,,
+vein,all,prediction,"median width of single masks beside it, mm",549,16.6942,,
+vein,all,"prediction, own frame","labeled at the center, percent",549,6.73953,4.73588,8.74317
+vein,all,"prediction, own frame","labeled most often in the plane of the boundary, percent",549,85.7924,83.4199,88.7067
+vein,all,"prediction, own frame","majority region at the boundary, mm",549,9.23618,8.88307,9.70668
+vein,all,"prediction, own frame","majority region beside it, mm",549,15.4191,15.2184,15.7179
+vein,all,"prediction, own frame","majority region, boundary as percent of beside",549,59.9008,57.3613,62.6571
+vein,all,"prediction, own frame","median width of single masks at the boundary, mm",549,10.28,,
+vein,all,"prediction, own frame","median width of single masks beside it, mm",549,16.8365,,
+vein,annotation joined,annotation,"labeled at the center, percent",263,44.1065,37.6426,50.1901
+vein,annotation joined,annotation,"labeled most often in the plane of the boundary, percent",263,95.4373,93.5361,98.0989
+vein,annotation joined,annotation,"majority region at the boundary, mm",263,12.0478,11.672,12.2573
+vein,annotation joined,annotation,"majority region beside it, mm",263,16.5703,16.3315,16.9896
+vein,annotation joined,annotation,"majority region, boundary as percent of beside",263,72.7069,69.7895,73.9326
+vein,annotation joined,annotation,"median width of single masks at the boundary, mm",263,12.4634,,
+vein,annotation joined,annotation,"median width of single masks beside it, mm",263,17.5901,,
+vein,annotation joined,prediction,"labeled at the center, percent",263,25.0951,20.1521,30.4182
+vein,annotation joined,prediction,"labeled most often in the plane of the boundary, percent",263,95.4373,93.9164,98.0989
+vein,annotation joined,prediction,"majority region at the boundary, mm",263,11.3401,11.0558,11.672
+vein,annotation joined,prediction,"majority region beside it, mm",263,16.2206,15.9423,16.6049
+vein,annotation joined,prediction,"majority region, boundary as percent of beside",263,69.9115,67.5895,72.2903
+vein,annotation joined,prediction,"median width of single masks at the boundary, mm",263,11.9416,,
+vein,annotation joined,prediction,"median width of single masks beside it, mm",263,17.3825,,
+vein,annotation joined,"prediction, own frame","labeled at the center, percent",263,9.88593,6.46388,13.6882
+vein,annotation joined,"prediction, own frame","labeled most often in the plane of the boundary, percent",263,95.057,93.1559,97.7186
+vein,annotation joined,"prediction, own frame","majority region at the boundary, mm",263,11.2838,10.7641,11.5624
+vein,annotation joined,"prediction, own frame","majority region beside it, mm",263,16.538,16.3062,16.9867
+vein,annotation joined,"prediction, own frame","majority region, boundary as percent of beside",263,68.2295,64.562,69.9363
+vein,annotation joined,"prediction, own frame","median width of single masks at the boundary, mm",263,11.5073,,
+vein,annotation joined,"prediction, own frame","median width of single masks beside it, mm",263,17.487,,
+artery,all,annotation,"labeled at the center, percent",558,92.6523,90.1434,94.8029
+artery,all,annotation,"labeled most often in the plane of the boundary, percent",558,92.6523,90.681,94.8029
+artery,all,annotation,"majority region at the boundary, mm",558,16.0769,15.9177,16.4294
+artery,all,annotation,"majority region beside it, mm",558,15.2519,15.1188,15.494
+artery,all,annotation,"majority region, boundary as percent of beside",558,105.409,104.203,107.236
+artery,all,annotation,"median width of single masks at the boundary, mm",558,15.7771,,
+artery,all,annotation,"median width of single masks beside it, mm",558,15.8783,,
+artery,all,prediction,"labeled at the center, percent",558,94.8029,93.0107,96.595
+artery,all,prediction,"labeled most often in the plane of the boundary, percent",558,96.0574,94.6237,97.6702
+artery,all,prediction,"majority region at the boundary, mm",558,15.389,15.1388,15.5945
+artery,all,prediction,"majority region beside it, mm",558,15.1825,14.9801,15.3474
+artery,all,prediction,"majority region, boundary as percent of beside",558,101.361,100.023,102.641
+artery,all,prediction,"median width of single masks at the boundary, mm",558,15.0121,,
+artery,all,prediction,"median width of single masks beside it, mm",558,15.7744,,
+artery,all,"prediction, own frame","labeled at the center, percent",558,91.9355,89.7849,94.086
+artery,all,"prediction, own frame","labeled most often in the plane of the boundary, percent",558,92.8315,91.2142,94.9821
+artery,all,"prediction, own frame","majority region at the boundary, mm",558,15.1808,14.9696,15.4716
+artery,all,"prediction, own frame","majority region beside it, mm",558,15.2777,15.1108,15.5784
+artery,all,"prediction, own frame","majority region, boundary as percent of beside",558,99.3659,97.9297,100.339
+artery,all,"prediction, own frame","median width of single masks at the boundary, mm",558,14.8415,,
+artery,all,"prediction, own frame","median width of single masks beside it, mm",558,15.7914,,
+artery,annotation joined,annotation,"labeled at the center, percent",526,98.0989,96.7681,99.2395
+artery,annotation joined,annotation,"labeled most often in the plane of the boundary, percent",526,98.0989,97.1483,99.2395
+artery,annotation joined,annotation,"majority region at the boundary, mm",526,16.4294,16.1165,16.6985
+artery,annotation joined,annotation,"majority region beside it, mm",526,15.3476,15.1999,15.68
+artery,annotation joined,annotation,"majority region, boundary as percent of beside",526,107.049,105.055,108.042
+artery,annotation joined,annotation,"median width of single masks at the boundary, mm",526,15.9975,,
+artery,annotation joined,annotation,"median width of single masks beside it, mm",526,15.9215,,
+artery,annotation joined,prediction,"labeled at the center, percent",526,97.7186,96.3878,99.0494
+artery,annotation joined,prediction,"labeled most often in the plane of the boundary, percent",526,99.0494,98.0989,99.8099
+artery,annotation joined,prediction,"majority region at the boundary, mm",526,15.5126,15.3061,15.7165
+artery,annotation joined,prediction,"majority region beside it, mm",526,15.2261,15.0681,15.4769
+artery,annotation joined,prediction,"majority region, boundary as percent of beside",526,101.882,100.573,102.925
+artery,annotation joined,prediction,"median width of single masks at the boundary, mm",526,15.1388,,
+artery,annotation joined,prediction,"median width of single masks beside it, mm",526,15.8222,,
+artery,annotation joined,"prediction, own frame","labeled at the center, percent",526,94.2966,92.3954,96.2025
+artery,annotation joined,"prediction, own frame","labeled most often in the plane of the boundary, percent",526,95.2471,93.7262,97.1483
+artery,annotation joined,"prediction, own frame","majority region at the boundary, mm",526,15.389,15.1388,15.6353
+artery,annotation joined,"prediction, own frame","majority region beside it, mm",526,15.4242,15.2505,15.6879
+artery,annotation joined,"prediction, own frame","majority region, boundary as percent of beside",526,99.7723,98.1432,100.484
+artery,annotation joined,"prediction, own frame","median width of single masks at the boundary, mm",526,15.0121,,
+artery,annotation joined,"prediction, own frame","median width of single masks beside it, mm",526,15.8994,,

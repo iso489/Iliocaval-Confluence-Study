@@ -58,6 +58,8 @@ Give the numbers of the labels and the pairs in two small JSON files:
 python label_continuity.py mask.nii.gz --labels labels.json --pairs pairs.json
 ```
 
+The 21 pairs of the `total` task are in `pairs_totalsegmentator.json`, in the same format, for use with other programs or as a template.
+
 `through` lists labels that may also carry the path, such as the opposite iliac vein at the iliocaval confluence. Set `diameter` to `true` only for a trunk that lies above its branch, as at the iliac junctions. The path is measured along the long axis of the body.
 
 ## Tests

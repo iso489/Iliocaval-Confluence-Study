@@ -21,7 +21,7 @@ no reference standard, and has its own [instructions](Code/label_continuity/READ
 | `Code/phase1_characterize/` | The measurement, statistics and model-grid code, with its tests |
 | `Code/phase1_characterize/summary/` | The code that builds the summary tables behind the reported numbers |
 | `Code/phase1_characterize/label_boundaries/` | The boundaries between labels: 21 junctions, annotations against predictions of the same CTs, diameters, the width of the vessel on the CT, other settings, and a second model ([order of the scripts](Code/phase1_characterize/label_boundaries/README.md)) |
-| `Code/label_continuity/` | A program that checks whether labels that belong together meet, for any label map |
+| `Code/label_continuity/` | A program that checks whether labels that belong together meet, for any label map, with the list of the 21 pairs of TotalSegmentator labels (`pairs_totalsegmentator.json`) |
 | `Code/common/` | Shared configuration, statistics and file helpers |
 | `Results/phase1_characterize/` | The per-examination tables derived from the TotalSegmentator 2.17.0 masks, keyed to the public case identifiers, and the summary tables (`summary/t1_*.csv`, described in `summary/RESULTS_SUMMARY.md`) |
 | `Results/phase1_characterize/label_boundaries/` | The tables of the boundary analyses: summary tables, tables by examination, and the measurements behind them ([description](Results/phase1_characterize/label_boundaries/README.md)) |
@@ -83,7 +83,7 @@ measurements without images. The commands are in
 | SAROS | doi:10.25737/SZ96-ZG60 | CC BY 4.0 (the source CT collections keep their own terms) |
 | autoPET (FDG-PET-CT-Lesions) | doi:10.7937/gkr0-xv29 | CC BY 4.0, under The Cancer Imaging Archive's access policy |
 | TotalSegmentator dataset v2.0.1 | doi:10.5281/zenodo.10047292 | CC BY 4.0 |
-| FLARE22 challenge | doi:10.5281/zenodo.7860267 | see the record |
+| FLARE22 challenge | doi:10.5281/zenodo.7860267 | CC BY 4.0 |
 
 ## License
 
