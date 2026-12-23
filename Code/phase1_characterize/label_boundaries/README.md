@@ -1,0 +1,44 @@
+# Boundaries between labels: where two labels of one vessel meet
+
+These scripts ask whether labels that divide one structure meet, how wide the mask is where they do, where a gap comes from,
+and what a diameter measured across the boundary returns. They use the functions of `Code/phase1_characterize/` and
+`Code/common/`.
+
+## Order
+
+| Step | Script | Needs | Writes |
+|---|---|---|---|
+| 1 | `examination_measures.py` | CTs, label maps on both grids | gaps, diameters, attenuation, and the cut masks; one JSON line per examination |
+| 2 | `arterial_control.py` | the same | the same diameter measurement in the left iliac artery and the right iliac vein |
+| 3 | `reference_checks.py`, `reference_measurement.py` | CTs, the public AMOS and SAROS labels | scan coverage; the AMOS vena cava label against the predicted one; the diameter with either label |
+| 4 | `gpu_variants.py`, `vista3d_run.py` | CTs, model weights, a GPU | the repeated run, resampled CTs, the fast mode, the released CTs, examinations without an export, VISTA3D |
+| 5 | `repeat_difference.py` | label maps of the repeated and the standard run | voxels that only one of the two runs labels |
+| 6 | `annotation_junctions.py`, `structure_junctions.py` | the released TotalSegmentator dataset, label maps | 21 junctions between labels, in the annotations and in the predictions |
+| 7 | `gap_origin.py`, `boundary_profile.py`, `contact_area.py` | the released dataset, the label maps predicted for its CTs (step 4) | gap, width at the boundary, and contact area, in the annotation and the prediction of the same CT |
+| 8 | `second_reference.py` | FLARE22 and a GPU, or the label maps of step 4 | the diameter with the FLARE22 vena cava label, in the released annotations, and with other settings |
+| 9 | `ct_lumen.py`, `lumen_simulation.py` | CTs, label maps on the native grid; nothing for the simulation | the width of the vessel on the CT; a test of that width in simulated vessels |
+| 10 | `overlap_fingerprints.py`, `overlap_compare.py` | label maps, the released dataset | a search for examinations shared by the cohorts and the released dataset |
+| 11 | `acquisition_headers.py`, `phase_estimate.py`, `acquisition_table.py` | public DICOM headers, dataset metadata, step 1 | recorded acquisition and estimated contrast phase |
+| 12 | `build_tables.py` | step 1 | one row per examination, one row per cut mask |
+| 13 | `sampling_experiment.py` | label maps on the native grid | planes kept at wider intervals; one row per examination, interval, and offset |
+| 14 | `variants.py`, `analyse.py`, `supporting.py`, `further_analyses.py`, `network_analyses.py`, `mechanism_analyses.py` | the records above | the summary tables |
+| 15 | `source_data.py` | steps 12 and 13 | the source data of the charts |
+
+`boundary_statistics.py` holds the statistics: resampling of participants within cohorts, the clustered McNemar test, and
+Holm's adjustment. `coverage_sheet.py` draws the examinations excluded for coverage, and `validate_tool.py` compares the program in
+`Code/label_continuity/` with these measurements. Every script describes its input and output at the top and with `--help`.
+
+## Inputs
+
+A manifest is a JSON list with one entry per examination (`cohort`, `case`, and the paths of its images). `--grid-root` is the
+folder with the two label maps of each examination, `native_multilabel.nii.gz` and `internal_multilabel.nii.gz`. Images,
+masks, and model weights are not distributed. Besides the packages in `environment.yml`, steps 4 and 8 need TotalSegmentator
+2.17.0 with PyTorch, and `vista3d_run.py` needs MONAI and safetensors.
+
+## Tests
+
+```bash
+python -m pytest -q Code/phase1_characterize/label_boundaries Code/label_continuity
+```
+
+The tests use synthetic shapes and tables only.

@@ -1,13 +1,17 @@
 # Iliocaval label disconnection in TotalSegmentator CT segmentation
 
-Analysis code and derived data for the manuscript "Iliocaval Label Disconnection in TotalSegmentator
-CT Segmentation and Its Dependence on the Sampling Grid: A Multicohort Retrospective Study".
+Analysis code and derived data for a multicohort study of the boundaries between vessel labels in
+automated CT segmentation.
 
 TotalSegmentator 2.17.0 labels the inferior vena cava (IVC) and both common iliac veins. For 1,873
 measurable CT examinations from AMOS (493), SAROS (366) and autoPET (1,014), the code tests whether
 the largest IVC and left iliac components are joined by a path through venous voxels, on the native CT
 grid and on the network's 1.5-mm inference grid, and audits the 600 measurable released
-TotalSegmentator annotations the same way.
+TotalSegmentator annotations the same way. It then asks where the gaps come from, how wide the masks
+are where two labels meet, and what a diameter measured across the boundary returns.
+
+To check your own masks, use `Code/label_continuity/label_continuity.py`. It is one file, needs no CT and
+no reference standard, and has its own [instructions](Code/label_continuity/README.md).
 
 ## What is here
 
@@ -16,6 +20,8 @@ TotalSegmentator annotations the same way.
 | `Code/phase0_data/` | The case rosters, the autoPET identifier crosswalk, and the export of the venous and vertebral masks from TotalSegmentator's output |
 | `Code/phase1_characterize/` | The measurement, statistics and model-grid code, with its tests |
 | `Code/phase1_characterize/summary/` | The code that builds the summary tables behind the reported numbers |
+| `Code/phase1_characterize/label_boundaries/` | The boundaries between labels: 21 junctions, annotations against predictions of the same CTs, diameters, the width of the vessel on the CT, other settings, and a second model ([order of the scripts](Code/phase1_characterize/label_boundaries/README.md)) |
+| `Code/label_continuity/` | A program that checks whether labels that belong together meet, for any label map |
 | `Code/common/` | Shared configuration, statistics and file helpers |
 | `Results/phase1_characterize/` | The per-examination tables derived from the TotalSegmentator 2.17.0 masks, keyed to the public case identifiers, and the summary tables (`summary/t1_*.csv`, described in `summary/RESULTS_SUMMARY.md`) |
 | `METADATA/` | Where to put the three source metadata tables, which are not distributed (`METADATA/README.md`) |
@@ -62,6 +68,9 @@ TotalSegmentator 2.17.0; the intervals are computed from that table alone:
 python Code/phase1_characterize/summary/class_score_intervals.py
 ```
 
+The scripts in `Code/phase1_characterize/label_boundaries/` start from the CT images and label maps. Their
+README lists the order and the inputs.
+
 ## Data sources
 
 | Dataset | Persistent identifier | License |
@@ -70,6 +79,7 @@ python Code/phase1_characterize/summary/class_score_intervals.py
 | SAROS | doi:10.25737/SZ96-ZG60 | CC BY 4.0 (the source CT collections keep their own terms) |
 | autoPET (FDG-PET-CT-Lesions) | doi:10.7937/gkr0-xv29 | CC BY 4.0, under The Cancer Imaging Archive's access policy |
 | TotalSegmentator dataset v2.0.1 | doi:10.5281/zenodo.10047292 | CC BY 4.0 |
+| FLARE22 challenge | doi:10.5281/zenodo.7860267 | see the record |
 
 ## License
 
