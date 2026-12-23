@@ -1,11 +1,11 @@
 cohort,item,text
-AMOS,scanners,"Aquilion ONE, 136; SOMATOM Force, 126; Brilliance16, 111; Optima CT660, 63; Optima CT540, 57 (recorded in 493)"
+AMOS,scanners,"Aquilion ONE (136), SOMATOM Force (126), Brilliance16 (111), Optima CT660 (63), Optima CT540 (57). Recorded in 493."
 AMOS,tube voltage (kV),not released
 AMOS,reconstruction kernel,not released
 AMOS,contrast agent,not released
-SAROS,scanners,"Sensation 64, 49; SOMATOM Definition AS+, 35; Sensation 16, 28; SOMATOM Definition Flash, 26; SOMATOM Definition Edge, 24; 43 others, 189 (recorded in 351)"
-SAROS,tube voltage (kV),"120, 234; 140, 48; 130, 39; 100, 35; 110, 2 (recorded in 358)"
-SAROS,reconstruction kernel,"STANDARD, 56; B30f, 52; B31f, 41; SOFT, 29; I40f, 23; 29 others, 157 (recorded in 358)"
+SAROS,scanners,"Sensation 64 (49), SOMATOM Definition AS+ (35), Sensation 16 (28), SOMATOM Definition Flash (26), SOMATOM Definition Edge (24), 43 others (189). Recorded in 351."
+SAROS,tube voltage (kV),"120 (234), 140 (48), 130 (39), 100 (35), 110 (2). Recorded in 358."
+SAROS,reconstruction kernel,"STANDARD (56), B30f (52), B31f (41), SOFT (29), I40f (23), 29 others (157). Recorded in 358."
 SAROS,contrast agent,named or marked as given in 183 of 392 headers
 autoPET,scanners,Siemens Biograph mCT (one scanner)
 autoPET,tube voltage (kV),120

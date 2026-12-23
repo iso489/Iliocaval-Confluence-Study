@@ -198,3 +198,14 @@ def test_the_origin_of_the_gaps_is_read_from_both_label_maps():
 
 def test_the_content_of_a_gap_uses_the_range_of_both_trunks():
     assert [MA.content_of(hu, (150.0, 120.0), (5.0, 6.0)) for hu in (99.0, 100.0, 170.0, 171.0, -21.0)] == ["darker", "vein-like", "vein-like", "brighter", "fat"]
+
+
+def test_examinations_of_one_participant_are_resampled_together():
+    def record(k):  # noqa: E306
+        return {"variant": "v", "cohort": "AMOS", "case": f"a{k}", "status": "ok", "vein": {"class26": "direct", "path": k % 40 >= 20, "narrowing_pct": 80.0 if k % 40 >= 20 else None},
+                "artery": {"status": "empty label"}}
+    records = [record(k) for k in range(40)]
+    alone = pick(MA.variant_narrowing(records), vessel="vein", quantity="no path")
+    grouped = pick(MA.variant_narrowing(records, {("AMOS", f"a{k}"): f"p{k // 10}" for k in range(40)}), vessel="vein", quantity="no path")
+    assert (alone.events, alone.n) == (grouped.events, grouped.n) == (20, 40)
+    assert grouped.hi - grouped.lo > 1.5 * (alone.hi - alone.lo)

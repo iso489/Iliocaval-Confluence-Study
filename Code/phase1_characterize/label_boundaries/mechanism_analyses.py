@@ -257,12 +257,15 @@ def rank_correlation(a, b, groups=None, n_boot=2000):
     return {"n": len(a), "groups": len(members), "rho": float(sps.spearmanr(a, b).statistic), "lo": float(np.quantile(boot, 0.025)), "hi": float(np.quantile(boot, 0.975))}
 
 
-def variant_narrowing(records):
-    """The diameter measurement on the labels of another setting or model, on the grid of that network."""
+def variant_narrowing(records, people=None):
+    """The diameter measurement on the labels of another setting or model, on the grid of that network.
+
+    `people` maps (cohort, case) to the participant; without it every examination counts as its own participant."""
+    people = people or {}
     rows = []
     for variant in dict.fromkeys(r["variant"] for r in records):
         for vessel in ("vein", "artery"):
-            d = pd.DataFrame([{"cohort": r["cohort"], "participant": f"{r['cohort']}:{r['case']}", "present": r[vessel].get("class26", r[vessel].get("status")) not in ("nonmeasurable", "empty label", "the parent vessel lies outside the crop"),
+            d = pd.DataFrame([{"cohort": r["cohort"], "participant": people.get((r["cohort"], r["case"]), f"{r['cohort']}:{r['case']}"), "present": r[vessel].get("class26", r[vessel].get("status")) not in ("nonmeasurable", "empty label", "the parent vessel lies outside the crop"),
                                "path": r[vessel].get("path"), "narrowing": r[vessel].get("narrowing_pct")} for r in records if r["variant"] == variant])
             d = d[d.present].reset_index(drop=True)
             d["narrowing"] = d.narrowing.astype(float)
@@ -546,7 +549,8 @@ def main(argv=None):
     if args.released_narrowing:
         tables["labels_narrow"] = labels_narrow(checked(rows_of(args.released_narrowing), "released narrowing"))
     if args.variant_narrowing:
-        tables["variant_narrowing"] = variant_narrowing([r for path in args.variant_narrowing.split(",") for r in checked(rows_of(path), path)])
+        tables["variant_narrowing"] = variant_narrowing([r for path in args.variant_narrowing.split(",") for r in checked(rows_of(path), path)],
+                                                         None if m is None else dict(zip(zip(m.cohort, m.case), m.participant)))
     if args.lumen:
         widths = checked(rows_of(args.lumen), "lumen")
         tables["lumen"], tables["profile"] = lumen(m, widths), profile(m, widths)

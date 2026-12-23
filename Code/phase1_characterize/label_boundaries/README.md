@@ -8,20 +8,21 @@ and what a diameter measured across the boundary returns. They use the functions
 
 | Step | Script | Needs | Writes |
 |---|---|---|---|
-| 1 | `examination_measures.py` | CTs, label maps on both grids | gaps, diameters, attenuation, and the cut masks; one JSON line per examination |
+| 1 | `examination_measures.py` | CTs, label maps on both grids | gaps, diameters, attenuation, and the cut masks, as one JSON line per examination |
 | 2 | `arterial_control.py` | the same | the same diameter measurement in the left iliac artery and the right iliac vein |
-| 3 | `reference_checks.py`, `reference_measurement.py` | CTs, the public AMOS and SAROS labels | scan coverage; the AMOS vena cava label against the predicted one; the diameter with either label |
+| 2 | `other_confluences.py` | the same, and the released dataset with the label maps of step 4 | the same diameter measurement at five junctions of the chest and neck |
+| 3 | `reference_checks.py`, `reference_measurement.py` | CTs, the public AMOS and SAROS labels | scan coverage, the AMOS vena cava label against the predicted one, and the diameter with either label |
 | 4 | `gpu_variants.py`, `gap_scores.py`, `vista3d_run.py` | CTs, model weights, a GPU | the repeated run, resampled CTs, the fast mode, the released CTs, examinations without an export, the class scores of the network inside the gap, VISTA3D |
 | 5 | `repeat_difference.py` | label maps of the repeated and the standard run | voxels that only one of the two runs labels |
 | 6 | `annotation_junctions.py`, `structure_junctions.py` | the released TotalSegmentator dataset, label maps | 21 junctions between labels, in the annotations and in the predictions |
 | 7 | `gap_origin.py`, `boundary_profile.py`, `contact_area.py` | the released dataset, the label maps predicted for its CTs (step 4) | gap, width at the boundary, and contact area, in the annotation and the prediction of the same CT |
 | 8 | `second_reference.py` | FLARE22 and a GPU, or the label maps of step 4 | the diameter with the FLARE22 vena cava label, in the released annotations, and with other settings |
-| 9 | `ct_lumen.py`, `lumen_simulation.py` | CTs, label maps on the native grid; nothing for the simulation | the width of the vessel on the CT; a test of that width in simulated vessels |
+| 9 | `ct_lumen.py`, `lumen_simulation.py` | CTs, label maps on the native grid (the simulation needs no input) | the width of the vessel on the CT, and a test of that width in simulated vessels |
 | 10 | `overlap_fingerprints.py`, `overlap_compare.py` | label maps, the released dataset | a search for examinations shared by the cohorts and the released dataset |
 | 11 | `acquisition_headers.py`, `phase_estimate.py`, `acquisition_table.py` | public DICOM headers, dataset metadata, step 1 | recorded acquisition and estimated contrast phase |
 | 12 | `build_tables.py` | step 1 | one row per examination, one row per cut mask |
-| 13 | `sampling_experiment.py` | label maps on the native grid | planes kept at wider intervals; one row per examination, interval, and offset |
-| 14 | `variants.py`, `analyse.py`, `supporting.py`, `further_analyses.py`, `network_analyses.py`, `mechanism_analyses.py` | the records above | the summary tables |
+| 13 | `sampling_experiment.py` | label maps on the native grid | planes kept at wider intervals, with one row per examination, interval, and offset |
+| 14 | `variants.py`, `analyse.py`, `supporting.py`, `further_analyses.py`, `network_analyses.py`, `mechanism_analyses.py`, `confluence_tables.py` | the records above | the summary tables |
 | 15 | `source_data.py` | steps 12 and 13 | the source data of the charts |
 
 `boundary_statistics.py` holds the statistics: resampling of participants within cohorts, the clustered McNemar test, and

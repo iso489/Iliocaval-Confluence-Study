@@ -56,15 +56,15 @@ python Code/phase1_characterize/summary/summary_tables.py
 ```
 
 This rewrites the tables in `Results/phase1_characterize/summary/`, with `RESULTS_SUMMARY.md` and
-`run_record.json`, from the per-examination tables; afterwards `git status` should show no change.
+`run_record.json`, from the per-examination tables. Afterwards `git status` should show no change.
 `t1_reference_arterial.csv` comes from `reference_arterial.py`, which downloads the released
 annotations' arterial masks from Zenodo. The measurement steps need the CT images and the
-TotalSegmentator masks; their code is in `Code/phase1_characterize/`.
+TotalSegmentator masks. Their code is in `Code/phase1_characterize/`.
 
 `Results/phase1_characterize/class_score_resampling/` holds the class-score experiment, in which scores instead
 of labels are carried to the grid of the CT.
 `class_score_resampling.py` wrote its per-examination table and needs a GPU, the CT images and
-TotalSegmentator 2.17.0; the intervals are computed from that table alone:
+TotalSegmentator 2.17.0. The intervals are computed from that table alone:
 
 ```bash
 python Code/phase1_characterize/summary/class_score_intervals.py
@@ -72,7 +72,7 @@ python Code/phase1_characterize/summary/class_score_intervals.py
 
 The scripts in `Code/phase1_characterize/label_boundaries/` start from the CT images and label maps. Their
 README lists the order and the inputs. The main summary tables can be recomputed from the published
-measurements without images; the commands are in
+measurements without images. The commands are in
 [`Results/phase1_characterize/label_boundaries/README.md`](Results/phase1_characterize/label_boundaries/README.md).
 
 ## Data sources

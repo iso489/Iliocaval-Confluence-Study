@@ -78,6 +78,10 @@ def compare(name, v, full):
             rows.append({**base, "measure": "same class as the standard run", **RS.rate(part, part[f"v_{grid}_class26"].eq(part[f"{grid}_class26"]))})
             same = part[f"v_{grid}_class26"].eq("disconnected") & part[f"{grid}_disc"]
             rows.append({**base, "measure": "disconnected in both runs", **RS.rate(part, same)})
+            before = part[f"{grid}_disc"]
+            if before.any() and not before.all():
+                rows.append({**base, "measure": "disconnected, this run, where the standard run was disconnected", **RS.rate(part[before].reset_index(drop=True), new[before])})
+                rows.append({**base, "measure": "disconnected, this run, where the standard run was joined", **RS.rate(part[~before].reset_index(drop=True), new[~before])})
             wide = part[new].reset_index(drop=True)
             rows.append({**base, "measure": "gap (mm) when disconnected, this run", **RS.median(wide, f"v_{grid}_bridging_gap_mm")})
         a, b = both.v_native_class26.eq("disconnected"), both.v_inference_class26.eq("disconnected")

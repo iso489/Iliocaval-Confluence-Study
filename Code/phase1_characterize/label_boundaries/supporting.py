@@ -374,8 +374,8 @@ def acquisition_details(acquisition):
             if not len(v):
                 return "not released"
             top = v.value_counts()
-            head = "; ".join(f"{unit(k)}, {n}" for k, n in top.head(keep).items())
-            return head + (f"; {len(top) - keep} others, {top.iloc[keep:].sum()}" if len(top) > keep else "") + f" (recorded in {len(v)})"
+            head = ", ".join(f"{unit(k)} ({n})" for k, n in top.head(keep).items())
+            return head + (f", {len(top) - keep} others ({top.iloc[keep:].sum()})" if len(top) > keep else "") + f". Recorded in {len(v)}."
         items = {"scanners": listed("model", 5), "tube voltage (kV)": listed("kvp", 5, lambda v: f"{float(v):.0f}"),
                  "reconstruction kernel": listed("kernel", 5, lambda v: re.sub(r"[\[\]']", "", str(v)).split(",")[0]),
                  "contrast agent": "not released" if not a.agent.notna().any() else f"named or marked as given in {int(a.agent.notna().sum())} of {len(a)} headers"}

@@ -26,9 +26,9 @@ The report has one row for each mask and pair. A summary for the whole collectio
 
 | Column | Meaning |
 |---|---|
-| `status` | `joined`, `apart`, `absent` (one of the two labels has no voxel), or `failed` (the mask could not be read; the reason is in `note`) |
+| `status` | `joined`, `apart`, `absent` (one of the two labels has no voxel), or `failed` (the mask could not be read, for the reason given in `note`) |
 | `direct` | whether the two labels are joined without a third label |
-| `gap_mm` | the smallest distance that has to be spanned to join the two labels; 0 when they are joined |
+| `gap_mm` | the smallest distance that has to be spanned to join the two labels, or 0 when they are joined |
 | `end_mm` | the distance from the gap to the end of the scan |
 | `smallest_mm`, `farther_mm` | for the iliac vessels, the smallest diameter at the junction and the diameter farther along |
 | `narrowing_pct` | the reduction of the first from the second, in percent |
@@ -58,7 +58,7 @@ Give the numbers of the labels and the pairs in two small JSON files:
 python label_continuity.py mask.nii.gz --labels labels.json --pairs pairs.json
 ```
 
-`through` lists labels that may also carry the path, such as the opposite iliac vein at the iliocaval confluence. Set `diameter` to `true` only for a trunk that lies above its branch, as at the iliac junctions; the path is measured along the long axis of the body.
+`through` lists labels that may also carry the path, such as the opposite iliac vein at the iliocaval confluence. Set `diameter` to `true` only for a trunk that lies above its branch, as at the iliac junctions. The path is measured along the long axis of the body.
 
 ## Tests
 
@@ -66,4 +66,4 @@ python label_continuity.py mask.nii.gz --labels labels.json --pairs pairs.json
 python -m pytest Code/label_continuity/test_label_continuity.py
 ```
 
-The tests use synthetic vessels. Some of them compare the program with the code of the analysis; these need the rest of the repository.
+The tests use synthetic vessels. Some of them compare the program with the code of the analysis. These need the rest of the repository.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The diameter profile of two other junctions, as controls for the left iliac vein.
+"""The diameter profile of other junctions, as controls for the left iliac vein.
 
     python arterial_control.py --manifest cases.json --grid-root ROOT --out FILE --vessel left_artery|right_vein
 
@@ -7,6 +7,9 @@ Same network output, same grids and same functions as the left venous path (cent
 narrowing across the junction); only the three labels differ. left_artery is the aorta with the left common
 iliac artery: labels that meet across the full width of the vessel should show little narrowing. right_vein is
 the inferior vena cava with the right iliac vein, which the right common iliac artery does not press on the spine.
+
+The junctions of the upper body (UPPER) are measured by the same functions after the body axis is reversed, because
+their branches lie above the parent vessel and not below it. other_confluences.py runs them.
 """
 from __future__ import annotations
 
@@ -35,10 +38,25 @@ def _module(name):
 EM2, BT = _module("examination_measures"), _module("build_tables")
 VESSELS = {"left_artery": ("aorta", "iliac_artery_left", "iliac_artery_right"),
            "right_vein": ("inferior_vena_cava", "iliac_vena_right", "iliac_vena_left")}
+UPPER = {"left_brachiocephalic_vein": ("superior_vena_cava", "brachiocephalic_vein_left", "brachiocephalic_vein_right"),
+         "right_brachiocephalic_vein": ("superior_vena_cava", "brachiocephalic_vein_right", "brachiocephalic_vein_left"),
+         "brachiocephalic_trunk": ("aorta", "brachiocephalic_trunk", "common_carotid_artery_left"),
+         "left_carotid_artery": ("aorta", "common_carotid_artery_left", "brachiocephalic_trunk"),
+         "right_carotid_artery": ("brachiocephalic_trunk", "common_carotid_artery_right", "subclavian_artery_right")}
+VESSELS.update(UPPER)
 ABOVE_MM = 70.0          # part of the parent vessel kept above the iliac labels
 
 
+def reversed_axis(volume, affine):
+    """The same labels with the body axis reversed: what was above is below, and every distance is unchanged."""
+    flip = np.eye(4)
+    flip[2, 2], flip[2, 3] = -1.0, volume.shape[2] - 1
+    return volume[:, :, ::-1], np.diag([1.0, 1.0, -1.0, 1.0]) @ np.asarray(affine, float) @ flip
+
+
 def one_grid(volume, index, affine, vessel="left_artery"):
+    if vessel in UPPER:
+        volume, affine = reversed_axis(volume, affine)
     spacing = EM2.GC.spacing_from_affine(affine)
     codes = [index[n] for n in VESSELS[vessel]]
     iliac = np.isin(volume, codes[1:])
