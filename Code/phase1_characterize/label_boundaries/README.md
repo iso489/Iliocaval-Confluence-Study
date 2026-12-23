@@ -16,7 +16,7 @@ and what a diameter measured across the boundary returns. They use the functions
 | 5 | `repeat_difference.py` | label maps of the repeated and the standard run | voxels that only one of the two runs labels |
 | 6 | `annotation_junctions.py`, `structure_junctions.py` | the released TotalSegmentator dataset, label maps | 21 junctions between labels, in the annotations and in the predictions |
 | 7 | `gap_origin.py`, `boundary_profile.py`, `contact_area.py` | the released dataset, the label maps predicted for its CTs (step 4) | gap, width at the boundary, and contact area, in the annotation and the prediction of the same CT |
-| 7 | `topology_metrics.py`, `label_frequency.py` | the same | overlap and topology scores of the merged vessel labels, and how often the annotations label each place around the boundary |
+| 7 | `topology_metrics.py`, `pinch_scores.py`, `label_frequency.py` | the same, and the stored scores of `gap_scores.py --released-zip` | overlap and topology scores of the merged vessel labels, the vein scores where the prediction leaves out annotated vein, and how often the annotations label each place around the boundary |
 | 7 | `arterial_crossing.py` | label maps on the inference grid | the distance from the boundary of the vein labels to the right common iliac artery and to its crossing |
 | 8 | `second_reference.py` | FLARE22 and a GPU, or the label maps of step 4 | the diameter with the FLARE22 vena cava label, in the released annotations, and with other settings |
 | 9 | `ct_lumen.py`, `lumen_simulation.py` | CTs, label maps on the native grid (the simulation needs no input) | the width of the vessel on the CT, and a test of that width in simulated vessels |

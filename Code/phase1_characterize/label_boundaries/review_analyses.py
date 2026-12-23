@@ -2,7 +2,7 @@
 """Further checks of the main results. Every input except the first is optional.
 
     python review_analyses.py --examinations EX --out review.csv [--measures DIR] [--lumen DIR] [--acquisition CSV] [--structures CSV] [--vista DIR]
-        [--topology JSONL] [--crossing JSONL] [--released JSONL --split META --released-v3 JSONL]
+        [--topology JSONL] [--crossing JSONL] [--pinch JSONL] [--released JSONL --split META --released-v3 JSONL]
 
 One long table; the column `topic` names the question:
 
@@ -14,6 +14,7 @@ collections     The rate in SAROS with whole collections resampled
 vista           VISTA3D and TotalSegmentator without AMOS, on which VISTA3D was trained
 topology        Overlap and topology of the merged labels against the annotation of the same CT (topology_metrics.py)
 crossing        The boundary of the labels and the crossing of the right common iliac artery (arterial_crossing.py)
+pinch           The scores of the network where the annotation has vein at the boundary and the prediction has none (pinch_scores.py)
 released_v3     Version 3 of the network on the released CTs, against the same annotations
 """
 from __future__ import annotations
@@ -178,6 +179,23 @@ def crossing(m, records):
     return rows
 
 
+def pinch(records):
+    rows, d = [], [r for r in MA.checked(records, "pinch") if r.get("state") == "ok"]
+    for group, use in (("all", d), ("prediction joined", [r for r in d if r["prediction_joined"]]), ("prediction apart", [r for r in d if not r["prediction_joined"]])):
+        for place in ("boundary", "elsewhere"):
+            for kind in ("missed", "missed, inside", "found", "annotated"):
+                key = f"{place}, {kind}"
+                part = pd.DataFrame([{"cohort": "released", "case": r["case"], "participant": r["case"], "voxels": r[key]["n"], **{k: 100 * r[key][k] for k in ("median", "between_20_and_80", "below_10")}}
+                                     for r in use if r[key]["n"] >= 10])
+                if len(part) < 10:
+                    continue
+                base = {"topic": "pinch", "group": f"{group}, {key}"}
+                rows.append({**base, "quantity": "voxels", **RS.median(part, "voxels")})
+                for column, name in (("median", "median vein score, percent"), ("between_20_and_80", "voxels with a score of 20 to 80 percent, percent"), ("below_10", "voxels with a score below 10 percent, percent")):
+                    rows.append({**base, "quantity": name, **RS.median(part.rename(columns={"median": "middle"}), "middle" if column == "median" else column)})
+    return rows
+
+
 def released_v3(old, new, split):
     """Both versions of the network on the released CTs, in the CTs in which the annotation and both predictions hold both labels."""
     kind = lambda r, source: r[source]["class26"]  # noqa: E731
@@ -200,7 +218,7 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--examinations", required=True)
     parser.add_argument("--out", required=True)
-    for name in ("measures", "lumen", "acquisition", "structures", "vista", "topology", "crossing", "released", "split", "released-v3"):
+    for name in ("measures", "lumen", "acquisition", "structures", "vista", "topology", "crossing", "pinch", "released", "split", "released-v3"):
         parser.add_argument(f"--{name}")
     args = parser.parse_args(argv)
     m = MA.AN.load(args.examinations)[1].reset_index(drop=True)
@@ -220,6 +238,8 @@ def main(argv=None):
         rows += topology(MA.checked(MA.rows_of(args.topology), "topology"))
     if args.crossing:
         rows += crossing(m, MA.rows_of(args.crossing))
+    if args.pinch:
+        rows += pinch(MA.rows_of(args.pinch))
     if args.released_v3:
         meta = pd.read_csv(args.split, sep=";", encoding="utf-8-sig")
         rows += released_v3(MA.checked(MA.rows_of(args.released), "released"), MA.rows_of(args.released_v3), dict(zip(meta.image_id, meta.split)))

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """What the network assigned to the gap: a seam between vein labels, or no vein at all.
 
-    python gap_scores.py --manifest M --out OUTDIR --shard I --shards N
+    python gap_scores.py --manifest M --out OUTDIR --shard I --shards N [--released-zip ZIP]
 
 The cardiac submodel (dataset 293) of TotalSegmentator 2.17.0 predicts a score for each of its 18 vessels and for the
 background at every voxel, and the label is the class with the highest score. Three questions are asked on the
@@ -13,6 +13,8 @@ bottleneck  The largest value t for which A and B are joined through voxels whos
             A value near 0.5 is a near miss; a value near 0 means that no route with even a weak vein score exists.
 gap         The mean scores of the voxels on the straight segments between A and B, and the class that won there.
             The contact zone of joined labels and the same voxels moved by 10 mm are the controls.
+
+With --released-zip, the CTs are those of the released TotalSegmentator dataset; pinch_scores.py reads their stored scores.
 
 The scores are taken in memory from the predictor that TotalSegmentator calls; the package is not modified. The label
 map that follows from them must equal the one that TotalSegmentator returns, or the examination is refused.
@@ -28,6 +30,7 @@ import pathlib
 import tarfile
 import time
 import traceback
+import zipfile
 
 import nibabel as nib
 import numpy as np
@@ -177,8 +180,11 @@ def boxed_scores(logits, plans, properties, labels, box):
     return p, differs
 
 
-def run_case(row, capture, scores, lut):
-    image = nib.load(row["ct_path"])
+def run_case(row, capture, scores, lut, archive=None):
+    if archive is None:
+        image = nib.load(row["ct_path"])
+    else:
+        image = GV.member(archive, next(n for n in archive.namelist() if n.endswith(f"{row['case']}/ct.nii.gz")))
     scores.kept.clear()
     _, inference = GV.predict_cardiac(image, capture)
     logits, plans, properties = scores.take()
@@ -212,6 +218,7 @@ def main(argv=None):
     parser.add_argument("--shard", type=int, default=0)
     parser.add_argument("--shards", type=int, default=1)
     parser.add_argument("--limit", type=int, default=0)
+    parser.add_argument("--released-zip", default="")
     args = parser.parse_args(argv)
     from totalsegmentator import map_to_binary as maps
     if tuple(maps.class_map_5_parts["class_map_part_cardiac"][k] for k in range(1, len(NAMES))) != NAMES[1:]:
@@ -226,15 +233,16 @@ def main(argv=None):
     out.mkdir(parents=True, exist_ok=True)
     stem = f"scores_{args.shard:03d}of{args.shards:03d}"
     capture, scores, failed = GV.Capture(), Scores(), 0
+    archive = zipfile.ZipFile(args.released_zip) if args.released_zip else None
     with open(out / f"{stem}.jsonl.partial", "w") as stream, tarfile.open(out / f"{stem}.tar.partial", "w") as tar:
         for k, row in enumerate(rows, 1):
             started = time.time()
-            record = {"cohort": row["cohort"], "case": row["case"]}
+            record = {"cohort": row.get("cohort", "released"), "case": row["case"]}
             try:
-                values, kept = run_case(row, capture, scores, lut)
+                values, kept = run_case(row, capture, scores, lut, archive)
                 record.update(values, status="ok")
                 if kept is not None:
-                    store(tar, f"{row['cohort']}/{row['case']}.npz", kept)
+                    store(tar, f"{record['cohort']}/{row['case']}.npz", kept)
             except Exception as error:   # kept by case and counted; never hidden
                 capture.image = None
                 failed += 1

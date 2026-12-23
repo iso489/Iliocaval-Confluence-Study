@@ -1,4 +1,4 @@
-"""Known-answer tests for the topology metrics, the arterial crossing, and the label frequency."""
+"""Known-answer tests for the topology metrics, the arterial crossing, the scores at the boundary, and the label frequency."""
 import importlib.util
 import pathlib
 
@@ -16,7 +16,7 @@ def load(name):
     return module
 
 
-TM, AX, LF = (load(name) for name in ("topology_metrics", "arterial_crossing", "label_frequency"))
+TM, AX, PS, LF = (load(name) for name in ("topology_metrics", "arterial_crossing", "pinch_scores", "label_frequency"))
 SPACING = np.array([1.5, 1.5, 1.5])
 
 
@@ -96,6 +96,25 @@ def test_an_artery_that_does_not_cross_is_not_given_a_crossing():
     assert AX.measure(right, index, affine)["state"] == "the artery begins to the right of the boundary"
     left[left == 4] = 0
     assert AX.measure(left, index, affine)["state"] == "the artery label is absent"
+
+
+def test_the_scores_are_read_where_the_annotation_has_vein_and_the_prediction_has_none():
+    truth = tube(1, 2)
+    predicted = truth.copy()
+    predicted[:, :, 29:31] = 0
+    predicted[10, 10:18, 5:12] = 0                                  # an ordinary edge, 27 mm and more from the boundary
+    score = np.where(predicted > 0, 0.98, 0.0).astype(np.float32)
+    score[10:18, 10:18, 29:31], score[10, 10:18, 5:12] = 0.05, 0.5
+    score[10, 10, 5] = np.nan
+    row = PS.measure(truth, predicted, score, SPACING)
+    assert row["state"] == "ok" and not row["prediction_joined"]
+    near, far = row["boundary, missed"], row["elsewhere, missed"]
+    assert near["n"] == 128 and near["median"] == pytest.approx(0.05) and near["below_10"] == 1 and near["between_20_and_80"] == 0
+    assert far["n"] == 55 and far["without_score"] == 1 and far["between_20_and_80"] == 1
+    assert row["boundary, missed, inside"]["n"] == 72 and row["elsewhere, missed, inside"]["n"] == 0
+    apart = truth.copy()
+    apart[:, :, 29:31] = 0
+    assert PS.measure(apart, truth, score, SPACING)["state"] == "the annotation is not joined"
 
 
 def test_the_label_frequency_is_read_in_the_frame_of_the_boundary():
