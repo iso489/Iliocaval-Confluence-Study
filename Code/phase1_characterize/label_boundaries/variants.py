@@ -3,7 +3,7 @@
 
     python variants.py --examinations examinations.csv.gz --runs DIR --out DIR
 
-DIR holds one folder per run (control, ct15, fast, vista3d, released, unprocessed) with one JSON line per examination
+DIR holds one folder per run (control, v3, cubic, ct15, fast, vista3d, released, unprocessed) with one JSON line per examination
 (gpu_variants.py, vista3d_run.py). Every comparison is paired with the standard run and uses the examinations
 that are measurable in both; the number that lost a label is given beside it. Writes variants.csv,
 variant_overlap.csv, released_pairs.csv and ct15.csv (one row per examination, the input of analyse.py --ct15).
@@ -183,7 +183,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     for name in ("examinations", "runs", "out"):
         parser.add_argument(f"--{name}", required=True)
-    parser.add_argument("--only", default="control,ct15,fast,vista3d,released,unprocessed")
+    parser.add_argument("--only", default="control,v3,cubic,ct15,fast,vista3d,released,unprocessed")
     args = parser.parse_args()
     full = pd.read_csv(args.examinations, low_memory=False)
     _, m = AN.load(args.examinations)

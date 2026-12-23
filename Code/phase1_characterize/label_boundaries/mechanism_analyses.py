@@ -257,24 +257,47 @@ def rank_correlation(a, b, groups=None, n_boot=2000):
     return {"n": len(a), "groups": len(members), "rho": float(sps.spearmanr(a, b).statistic), "lo": float(np.quantile(boot, 0.025)), "hi": float(np.quantile(boot, 0.975))}
 
 
-def variant_narrowing(records, people=None):
+def variant_narrowing(records, people=None, main=None):
     """The diameter measurement on the labels of another setting or model, on the grid of that network.
 
-    `people` maps (cohort, case) to the participant; without it every examination counts as its own participant."""
+    `people` maps (cohort, case) to the participant; without it every examination counts as its own participant.
+    `main` holds the columns `path`, `narrowing`, `distal`, and `smallest` of the main run on its inference grid, by cohort and
+    case. The left iliac vein is then also compared with the main run within each examination."""
     people = people or {}
     rows = []
     for variant in dict.fromkeys(r["variant"] for r in records):
         for vessel in ("vein", "artery"):
-            d = pd.DataFrame([{"cohort": r["cohort"], "participant": people.get((r["cohort"], r["case"]), f"{r['cohort']}:{r['case']}"), "present": r[vessel].get("class26", r[vessel].get("status")) not in ("nonmeasurable", "empty label", "the parent vessel lies outside the crop"),
-                               "path": r[vessel].get("path"), "narrowing": r[vessel].get("narrowing_pct")} for r in records if r["variant"] == variant])
+            d = pd.DataFrame([{"cohort": r["cohort"], "case": r["case"], "participant": people.get((r["cohort"], r["case"]), f"{r['cohort']}:{r['case']}"), "present": r[vessel].get("class26", r[vessel].get("status")) not in ("nonmeasurable", "empty label", "the parent vessel lies outside the crop"),
+                               "path": r[vessel].get("path"), "narrowing": r[vessel].get("narrowing_pct"), "from_change": r[vessel].get("lowest_to_label_change_mm"),
+                               "distal": r[vessel].get("reference_d_mm"), "smallest": r[vessel].get("minimum_d_mm")} for r in records if r["variant"] == variant])
             d = d[d.present].reset_index(drop=True)
-            d["narrowing"] = d.narrowing.astype(float)
+            d[["narrowing", "from_change", "distal", "smallest"]] = d[["narrowing", "from_change", "distal", "smallest"]].astype(float)
             known = d[d.narrowing.notna()].reset_index(drop=True)
             base = {"variant": variant, "vessel": vessel}
             rows += [{**base, "quantity": "no path", **RS.rate(d, d.path.ne(True))}, {**base, "quantity": "narrowing", **RS.median(known, "narrowing")},
                      {**base, "quantity": "narrowing above 50 percent", **RS.rate(known, known.narrowing > 50)},
                      {**base, "quantity": "no path or narrowing above 50 percent", **RS.rate(d, d.path.ne(True) | (d.narrowing > 50))}]
+            place = known[known.from_change.notna()].reset_index(drop=True)
+            if len(place):
+                rows.append({**base, "quantity": "narrowest point within 3 mm of a label boundary", **RS.rate(place, place.from_change <= 3)})
+            if main is not None and vessel == "vein":
+                rows += [{**base, **row} for row in against_main(d, main)]
     return pd.DataFrame(rows)
+
+
+def against_main(d, main):
+    """This run and the main run in the same examinations: failure of the measurement in all, and narrowing where both had a path."""
+    both = d.merge(main[main.present][["cohort", "case", "path", "narrowing", "distal", "smallest"]], on=["cohort", "case"], suffixes=("", "_main"), validate="one_to_one")
+    failed = lambda path, narrowing: path.ne(True) | (narrowing > 50)  # noqa: E731
+    before, after = failed(both.path_main, both.narrowing_main), failed(both.path, both.narrowing)
+    pair = both[both.narrowing.notna() & both.narrowing_main.notna()].reset_index(drop=True)
+    pair["difference"] = pair.narrowing - pair.narrowing_main
+    return [{"quantity": "no path or narrowing above 50 percent, main run", **RS.rate(both, before)},
+            {"quantity": "no path or narrowing above 50 percent, this run minus main run", **RS.change(both, before, after)},
+            *({"quantity": f"{name}, both with a result, {run} run", **RS.median(pair, column + end)}
+              for name, column in (("narrowing", "narrowing"), ("smallest diameter (mm)", "smallest"), ("distal diameter (mm)", "distal")) for run, end in (("main", "_main"), ("this", ""))),
+            {"quantity": "narrowing, this run minus main run", **RS.paired_median(pair, "difference")},
+            {"quantity": "narrowing above 50 percent, both with a result, this run minus main run", **RS.change(pair, pair.narrowing_main > 50, pair.narrowing > 50)}]
 
 
 def labels_narrow(records):
@@ -550,7 +573,9 @@ def main(argv=None):
         tables["labels_narrow"] = labels_narrow(checked(rows_of(args.released_narrowing), "released narrowing"))
     if args.variant_narrowing:
         tables["variant_narrowing"] = variant_narrowing([r for path in args.variant_narrowing.split(",") for r in checked(rows_of(path), path)],
-                                                         None if m is None else dict(zip(zip(m.cohort, m.case), m.participant)))
+                                                         None if m is None else dict(zip(zip(m.cohort, m.case), m.participant)),
+                                                         None if m is None else m[["cohort", "case"]].assign(present=m.inference_class26.ne("nonmeasurable"), path=m.inference_cl_path.eq(True), narrowing=m.inference_narrowing_pct,
+                                                                                                                  distal=m.inference_reference_d_mm, smallest=m.inference_minimum_d_mm))
     if args.lumen:
         widths = checked(rows_of(args.lumen), "lumen")
         tables["lumen"], tables["profile"] = lumen(m, widths), profile(m, widths)

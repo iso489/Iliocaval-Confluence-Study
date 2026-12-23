@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """The diameter measurement at the junctions of the upper body, summarized.
 
-    python confluence_tables.py --examinations examinations.csv.gz --cohorts DIR --released released.jsonl --out DIR
+    python confluence_tables.py --examinations examinations.csv.gz --cohorts DIR --released released.jsonl
+                                [--labels v3.jsonl] --out DIR
 
 Reads the records of other_confluences.py and writes other_confluences.csv: for every junction and every source of labels,
 the examinations that have both labels, the share without a path, the distal diameter, the narrowing, the share above 50%,
@@ -78,6 +79,7 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     for name in ("examinations", "cohorts", "released", "out"):
         parser.add_argument(f"--{name}", required=True)
+    parser.add_argument("--labels")
     args = parser.parse_args(argv)
     m = pd.read_csv(args.examinations, low_memory=False)
     cohorts, released = records(args.cohorts), records(args.released)
@@ -90,6 +92,9 @@ def main(argv=None):
         rows += summarize(d, grid) + against_the_left_iliac_vein(d, m[KEY + [f"{grid}_narrowing_pct"]].rename(columns={f"{grid}_narrowing_pct": "left"}), grid)
     for source in ("annotation", "prediction"):
         rows += summarize(frame(released, source), source)
+    if args.labels:
+        people = dict(zip(zip(m.cohort, m.case), m.participant))
+        rows += summarize(frame([{**r, "participant": people[r["cohort"], r["case"]]} for r in records(args.labels)], "inference"), "version 3")
     table = pd.DataFrame(rows)
     table.to_csv(pathlib.Path(args.out) / "other_confluences.csv", index=False, float_format="%.10g")
     print(table[table.quantity.isin(["no path", "narrowing_pct", "narrowing above 50 percent"])][["vessel", "source", "quantity", "n", "pct", "median"]].to_string())

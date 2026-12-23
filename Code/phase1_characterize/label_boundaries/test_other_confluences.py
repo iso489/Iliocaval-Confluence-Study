@@ -84,14 +84,14 @@ def test_the_same_shape_gives_the_same_result_above_and_below():
 def test_kept_label_maps_are_measured_and_named(tmp_path):
     names = AC.UPPER["left_brachiocephalic_vein"]
     data = gzip.compress(nib.Nifti1Image(upper(names), AFFINE).to_bytes())
-    with tarfile.open(tmp_path / "ct15_000of001.tar", "w") as tar:
-        info = tarfile.TarInfo("ct15/AMOS/case_1.nii.gz")
+    with tarfile.open(tmp_path / "v3_000of001.tar", "w") as tar:
+        info = tarfile.TarInfo("v3/AMOS/case_1.nii.gz")
         info.size = len(data)
         tar.addfile(info, io.BytesIO(data))
     out = tmp_path / "out.jsonl"
     assert OC.main(["labels", "--predictions", str(tmp_path), "--out", str(out)]) == 0
     record = json.loads(out.read_text())
-    assert (record["variant"], record["cohort"], record["case"], record["status"]) == ("ct15", "AMOS", "case_1", "ok")
+    assert (record["variant"], record["cohort"], record["case"], record["status"]) == ("v3", "AMOS", "case_1", "ok")
     assert record["inference"]["left_brachiocephalic_vein"]["path"] and record["inference"]["brachiocephalic_trunk"] == {"status": "empty label"}
 
 

@@ -12,7 +12,7 @@ and what a diameter measured across the boundary returns. They use the functions
 | 2 | `arterial_control.py` | the same | the same diameter measurement in the left iliac artery and the right iliac vein |
 | 2 | `other_confluences.py` | the same, and the released dataset with the label maps of step 4 | the same diameter measurement at five junctions of the chest and neck |
 | 3 | `reference_checks.py`, `reference_measurement.py` | CTs, the public AMOS and SAROS labels | scan coverage, the AMOS vena cava label against the predicted one, and the diameter with either label |
-| 4 | `gpu_variants.py`, `gap_scores.py`, `vista3d_run.py` | CTs, model weights, a GPU | the repeated run, resampled CTs, the fast mode, the released CTs, examinations without an export, the class scores of the network inside the gap, VISTA3D |
+| 4 | `gpu_variants.py`, `gap_scores.py`, `vista3d_run.py` | CTs, model weights, a GPU | the repeated run, TotalSegmentator 3.0.1, its CT interpolation with the network of version 2.17.0, resampled CTs, the fast mode, the released CTs, examinations without an export, the class scores of the network inside the gap, VISTA3D |
 | 5 | `repeat_difference.py` | label maps of the repeated and the standard run | voxels that only one of the two runs labels |
 | 6 | `annotation_junctions.py`, `structure_junctions.py` | the released TotalSegmentator dataset, label maps | 21 junctions between labels, in the annotations and in the predictions |
 | 7 | `gap_origin.py`, `boundary_profile.py`, `contact_area.py` | the released dataset, the label maps predicted for its CTs (step 4) | gap, width at the boundary, and contact area, in the annotation and the prediction of the same CT |
@@ -39,7 +39,7 @@ The resulting tables, and the commands that recompute them from the published me
 A manifest is a JSON list with one entry per examination (`cohort`, `case`, and the paths of its images). `--grid-root` is the
 folder with the two label maps of each examination, `native_multilabel.nii.gz` and `internal_multilabel.nii.gz`. Images,
 masks, and model weights are not distributed. Besides the packages in `environment.yml`, steps 4 and 8 need TotalSegmentator
-2.17.0 with PyTorch, and `vista3d_run.py` needs MONAI and safetensors.
+2.17.0 with PyTorch, the variants `v3` and `released_v3` of `gpu_variants.py` need TotalSegmentator 3.0.1, and `vista3d_run.py` needs MONAI and safetensors.
 
 ## Tests
 

@@ -2,7 +2,7 @@
 """Further checks of the main results. Every input except the first is optional.
 
     python review_analyses.py --examinations EX --out review.csv [--measures DIR] [--lumen DIR] [--acquisition CSV] [--structures CSV] [--vista DIR]
-        [--topology JSONL] [--crossing JSONL]
+        [--topology JSONL] [--crossing JSONL] [--released JSONL --split META --released-v3 JSONL]
 
 One long table; the column `topic` names the question:
 
@@ -14,6 +14,7 @@ collections     The rate in SAROS with whole collections resampled
 vista           VISTA3D and TotalSegmentator without AMOS, on which VISTA3D was trained
 topology        Overlap and topology of the merged labels against the annotation of the same CT (topology_metrics.py)
 crossing        The boundary of the labels and the crossing of the right common iliac artery (arterial_crossing.py)
+released_v3     Version 3 of the network on the released CTs, against the same annotations
 """
 from __future__ import annotations
 
@@ -177,11 +178,29 @@ def crossing(m, records):
     return rows
 
 
+def released_v3(old, new, split):
+    """Both versions of the network on the released CTs, in the CTs in which the annotation and both predictions hold both labels."""
+    kind = lambda r, source: r[source]["class26"]  # noqa: E731
+    before = {r["case"]: r for r in old}
+    d = pd.DataFrame([{"cohort": "released", "case": r["case"], "participant": r["case"], "split": split.get(r["case"], ""), "annotation": kind(r, "annotation"),
+                       "new": kind(r, "inference"), "old": kind(before[r["case"]], "inference")} for r in MA.checked(new, "released, version 3")])
+    d = d[~(d[["annotation", "new", "old"]] == "nonmeasurable").any(axis=1)].reset_index(drop=True)
+    rows = []
+    for group, part in (("all", d), ("test part", d[d.split.eq("test")])):
+        for version in ("old", "new"):
+            for name, use in (("annotation open", part.annotation.eq("disconnected")), ("annotation joined", part.annotation.ne("disconnected"))):
+                p = part[use].reset_index(drop=True)
+                rows.append({"topic": "released_v3", "group": group, "quantity": f"{version}: disconnected, {name}", **RS.rate(p, p[version].eq("disconnected"))})
+            table = pd.crosstab(part.annotation.eq("disconnected"), part[version].eq("disconnected")).reindex(index=[True, False], columns=[True, False], fill_value=0).to_numpy()
+            rows.append({"topic": "released_v3", "group": group, "quantity": f"{version}: association", "n": len(part), "odds_ratio": table[0, 0] * table[1, 1] / (table[0, 1] * table[1, 0]), "p": sps.fisher_exact(table)[1]})
+    return rows
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--examinations", required=True)
     parser.add_argument("--out", required=True)
-    for name in ("measures", "lumen", "acquisition", "structures", "vista", "topology", "crossing"):
+    for name in ("measures", "lumen", "acquisition", "structures", "vista", "topology", "crossing", "released", "split", "released-v3"):
         parser.add_argument(f"--{name}")
     args = parser.parse_args(argv)
     m = MA.AN.load(args.examinations)[1].reset_index(drop=True)
@@ -201,6 +220,9 @@ def main(argv=None):
         rows += topology(MA.checked(MA.rows_of(args.topology), "topology"))
     if args.crossing:
         rows += crossing(m, MA.rows_of(args.crossing))
+    if args.released_v3:
+        meta = pd.read_csv(args.split, sep=";", encoding="utf-8-sig")
+        rows += released_v3(MA.checked(MA.rows_of(args.released), "released"), MA.rows_of(args.released_v3), dict(zip(meta.image_id, meta.split)))
     out = pd.DataFrame(rows)
     out.to_csv(args.out, index=False, float_format="%.10g")
     print(out[[c for c in ("topic", "group", "quantity", "n", "events", "pct", "lo", "hi", "median", "q1", "q3", "rho", "p", "mean") if c in out]].round(3).to_string())

@@ -1,15 +1,19 @@
 #!/usr/bin/env python3
 """TotalSegmentator 2.17.0 under other settings.
 
-    python gpu_variants.py --variant {control,ct15,fast,released,released_full,unprocessed} --manifest M --out OUTDIR --shard I --shards N
+    python gpu_variants.py --variant {control,ct15,cubic,fast,released,released_full,released_v3,unprocessed,v3} --manifest M --out OUTDIR --shard I --shards N
 
 control   the cardiac submodel (dataset 293) alone on the original CT, compared with the recorded full run;
           it shows that running this submodel alone reproduces the venous labels
+cubic     the same submodel after cubic instead of linear interpolation of the CT to 1.5 mm, the default of version 3
 ct15      the CT resampled through-plane to 1.5 mm (cubic spline) before the same submodel runs
 fast      the official 3-mm model (`fast=True`, dataset 297)
 released  the cardiac submodel on the CT of the released annotation set, compared with the annotations
 released_full  the complete task on a released CT, for the volumes of organs and bones (overlap_compare.py)
 unprocessed  the cardiac submodel on examinations that had no segmentation export, without a comparison
+v3        the same submodel of TotalSegmentator 3.0.1 (dataset 833, trained on 1,830 CTs), run by that version of the package
+          with its own default settings, on the original CT; the package must come first on PYTHONPATH
+released_v3    that submodel on the CT of the released annotation set, compared with the annotations
 
 The label map is taken on the inference grid, just before TotalSegmentator returns it to the input grid, by
 wrapping the resampling function that the package calls; the package itself is not modified. Each job writes one
@@ -132,11 +136,24 @@ class Capture:
         return image
 
 
-def predict_cardiac(image, capture):
+def predict_cardiac(image, capture, order=1):
     out, _, _ = capture.module.nnUNet_predict_image(
         image, None, [293], model="3d_fullres", folds=[0], trainer="nnUNetTrainerNoMirroring", tta=False,
         multilabel_image=True, resample=1.5, crop=None, task_name="total", nr_threads_resampling=1,
-        nr_threads_saving=2, quiet=True, skip_saving=True, device="cuda", resampling_order=1)
+        nr_threads_saving=2, quiet=True, skip_saving=True, device="cuda", resampling_order=order)
+    return out, capture.take()
+
+
+def predict_cubic(image, capture):
+    return predict_cardiac(image, capture, order=3)
+
+
+def predict_v3(image, capture):
+    """The call that TotalSegmentator 3.0.1 makes for the cardiac part of its task `total` (map_tasks_config.py)."""
+    out, _, _ = capture.module.nnUNet_predict_image(
+        image, None, [833], model="3d_fullres", folds=[0], trainer="nnUNetTrainerNoMirroring", tta=False,
+        multilabel_image=True, resample=1.5, crop=None, task_name="total", nr_threads_resampling=1,
+        nr_threads_saving=2, quiet=True, skip_saving=True, device="cuda", resampling_order=3)
     return out, capture.take()
 
 
@@ -177,8 +194,8 @@ def run_case(row, variant, capture, index, tar, archive, grid_root):
         _, inference = predict_fast(image, capture, fast=False)
         volumes = OF.fingerprint(np.asanyarray(inference.dataobj).astype(np.uint8), inference.affine, index)
         return {"volumes": {name: float(v) if np.isfinite(v) else None for name, v in volumes.items()}}
-    if variant == "released":
-        output, inference = predict_cardiac(image, capture)
+    if variant in ("released", "released_v3"):
+        output, inference = (predict_v3 if variant == "released_v3" else predict_cardiac)(image, capture)
         labels = np.asanyarray(output.dataobj).astype(np.uint8)
         record["dice"], truth = {}, np.zeros(labels.shape, np.uint8)
         for name in EM2.VEINS + ("aorta", "iliac_artery_left", "iliac_artery_right"):
@@ -190,10 +207,10 @@ def run_case(row, variant, capture, index, tar, archive, grid_root):
         image = nib.load(row["ct_path"])
         if variant == "ct15":
             image = resample_through_plane(image)
-        output, inference = (predict_fast if variant == "fast" else predict_cardiac)(image, capture)
+        output, inference = {"fast": predict_fast, "v3": predict_v3, "cubic": predict_cubic}.get(variant, predict_cardiac)(image, capture)
     record["input_grid"] = light_measure(np.asanyarray(output.dataobj).astype(np.uint8), index, np.asarray(output.affine, float))
     record["inference"] = light_measure(np.asanyarray(inference.dataobj), index, np.asarray(inference.affine, float))
-    if variant == "control":
+    if variant in ("control", "cubic", "v3"):
         folder = pathlib.Path(grid_root) / row["cohort"] / row["case"]
         recorded = np.asanyarray(nib.load(folder / "internal_multilabel.nii.gz").dataobj).astype(np.uint8)
         new = np.asanyarray(inference.dataobj)
@@ -205,7 +222,7 @@ def run_case(row, variant, capture, index, tar, archive, grid_root):
 
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--variant", required=True, choices=("control", "ct15", "fast", "released", "released_full", "unprocessed"))
+    parser.add_argument("--variant", required=True, choices=("control", "ct15", "cubic", "fast", "released", "released_full", "released_v3", "unprocessed", "v3"))
     parser.add_argument("--manifest", required=True)
     parser.add_argument("--out", required=True)
     parser.add_argument("--grid-root", default="")
@@ -216,6 +233,8 @@ def main(argv=None):
     args = parser.parse_args(argv)
     from totalsegmentator.map_to_binary import class_map
     index = {name: int(k) for k, name in class_map["total"].items()}
+    if args.variant.endswith("v3") != ("total_v2" in class_map):
+        parser.error("the variants v3 and released_v3 need version 3 of the package, and every other variant needs version 2")
     rows = json.load(open(args.manifest))[args.shard::args.shards]
     rows = rows[:args.limit] if args.limit else rows
     out = pathlib.Path(args.out)

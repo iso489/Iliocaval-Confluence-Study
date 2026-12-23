@@ -35,7 +35,7 @@ sex, scanner, and series descriptions of single participants are left out. The s
 | `repair.csv`, `known_truth.csv`, `decimation.csv` | closing and dilation, cuts of known length, and planes kept at wider intervals | `analyse.py` |
 | `connectivity.csv`, `crosstab.csv` | the three classes on both grids | `supporting.py` |
 | `controls.csv` | the same diameter measurement in the left iliac artery and the right iliac vein | `supporting.py` |
-| `other_confluences.csv` | the same diameter measurement at five junctions of the chest and neck, in the cohorts and in the released CTs, and paired with the left iliac vein | `confluence_tables.py` |
+| `other_confluences.csv` | the same diameter measurement at five junctions of the chest and neck, in the cohorts, in the released CTs and with version 3.0.1, and paired with the left iliac vein | `confluence_tables.py` |
 | `cohort.csv`, `characteristics.csv` | the cohorts, and disconnection by sex, age, and interval | `supporting.py` |
 | `phase.csv`, `phase_agreement.csv` | contrast phase, estimated and recorded | `supporting.py` |
 | `amos_reference.csv`, `coverage.csv`, `absent.csv` | the public AMOS vena cava labels, scan coverage, and absent labels | `supporting.py` |
@@ -47,12 +47,12 @@ sex, scanner, and series descriptions of single participants are left out. The s
 | `structures.csv`, `annotation_junctions.csv` | 21 junctions in annotations and predictions, and the vascular junctions in the annotations | `mechanism_analyses.py`, `network_analyses.py` |
 | `gap_origin.csv`, `inheritance.csv`, `overlap_own.csv` | annotation and prediction of the same CT: gaps, their place, and overlap | `mechanism_analyses.py` |
 | `label_ends.csv`, `contact_area.csv` | width and contact area where two labels meet, in annotation and prediction | `mechanism_analyses.py` |
-| `labels_narrow.csv`, `variant_narrowing.csv` | the diameter in the annotations, and with other settings and VISTA3D | `mechanism_analyses.py` |
+| `labels_narrow.csv`, `variant_narrowing.csv` | the diameter in the annotations, and with other settings, version 3.0.1 (`v3`) and VISTA3D, also paired with the main run | `mechanism_analyses.py` |
 | `lumen.csv`, `profile.csv`, `lumen_simulation.csv`, `lumen_simulation_added.csv` | the width of the vessel on the CT against the mask, and a test in simulated vessels, with further stenoses, thicker slices, a neighboring artery, and a displaced centerline in the last file | `mechanism_analyses.py`, `lumen_simulation.py` |
-| `review.csv` | further checks, named in the column `topic`: whether the mask shows which veins are narrowed on the CT, the position expected by chance, topology scores, the arterial crossing, VISTA3D without AMOS, and collections or groups as units | `review_analyses.py` |
+| `review.csv` | further checks, named in the column `topic`: whether the mask shows which veins are narrowed on the CT, the position expected by chance, topology scores, the arterial crossing, VISTA3D without AMOS, the gaps of both versions of TotalSegmentator against the annotations (`released_v3`), and collections or groups as units | `review_analyses.py` |
 | `label_frequency.csv` | the region around the boundary that at least half of the annotations label, for veins and arteries | `label_frequency.py` |
 | `reference_measurement.csv`, `flare.csv` | the diameter with the vena cava labels of AMOS and FLARE22 | `network_analyses.py`, `mechanism_analyses.py` |
-| `variants.csv`, `variant_overlap.csv`, `repeat_voxels.csv`, `released_pairs.csv`, `unprocessed.csv` | the repeated run, resampled CTs, the fast mode, VISTA3D, the released CTs, examinations without an export | `variants.py` |
+| `variants.csv`, `variant_overlap.csv`, `repeat_voxels.csv`, `released_pairs.csv`, `unprocessed.csv` | the repeated run, TotalSegmentator 3.0.1 (`v3`), the network of version 2.17.0 with the CT interpolation of version 3.0.1 (`cubic`), resampled CTs, the fast mode, VISTA3D, the released CTs, examinations without an export | `variants.py` |
 | `overlap.csv`, `overlap_candidates.csv` | the search for examinations shared with the released dataset. The second file has no rows because none was found | `overlap_compare.py` |
 | `tool_agreement.csv` | `label_continuity.py` against these measurements | `validate_tool.py` |
 
@@ -75,9 +75,9 @@ python $C/mechanism_analyses.py --examinations $D/cases/examinations.csv.gz --st
     --released-narrowing $R/released_narrowing.jsonl --gap-origin $R/gap_origin.jsonl \
     --boundary-profile $R/boundary_profile.jsonl --contact-area $R/contact_area.jsonl --lumen $R/ct_lumen.jsonl \
     --flare $R/flare.jsonl --out out \
-    --variant-narrowing $R/variant_diameters_control.jsonl,$R/variant_diameters_ct15.jsonl,$R/variant_diameters_vista3d.jsonl
-python $C/confluence_tables.py --examinations $D/cases/examinations.csv.gz --cohorts $R/other_confluences --released $R/other_confluences/released.jsonl --out out
-python $C/review_analyses.py --examinations $D/cases/examinations.csv.gz --lumen $R/ct_lumen.jsonl --structures $D/tables/structures.csv --vista $R/vista3d.jsonl --topology $R/topology.jsonl --crossing $R/crossing.jsonl --out out/review.csv
+    --variant-narrowing $R/variant_diameters_control.jsonl,$R/variant_diameters_ct15.jsonl,$R/variant_diameters_vista3d.jsonl,$R/variant_diameters_v3.jsonl,$R/variant_diameters_cubic.jsonl
+python $C/confluence_tables.py --examinations $D/cases/examinations.csv.gz --cohorts $R/other_confluences --released $R/other_confluences/released.jsonl --labels $R/other_confluences/version3.jsonl --out out
+python $C/review_analyses.py --examinations $D/cases/examinations.csv.gz --lumen $R/ct_lumen.jsonl --structures $D/tables/structures.csv --vista $R/vista3d.jsonl --topology $R/topology.jsonl --crossing $R/crossing.jsonl --released $R/released.jsonl --split meta.csv --released-v3 $R/released_version3.jsonl --out out/review.csv
 ```
 
 The last command gives all topics of `review.csv` except `chance`, which needs the centerlines of step 1, and `collections`, which needs the

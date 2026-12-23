@@ -76,6 +76,26 @@ def test_narrowing_of_another_setting_counts_no_path_and_absent_labels_apart():
     assert vein("no path or narrowing above 50 percent").events == 32 and pick(table, vessel="artery", quantity="no path").n == 1
 
 
+def test_another_run_is_compared_with_the_main_run_in_the_same_examinations():
+    import pandas as pd
+    def vessel(k):  # noqa: E306
+        return {"class26": "nonmeasurable"} if k == 0 else {"class26": "disconnected", "path": False} if k < 4 else {"class26": "direct", "path": True, "narrowing_pct": 40.0 if k < 9 else 60.0, "reference_d_mm": 15.0, "minimum_d_mm": 9.0 if k < 9 else 6.0, "lowest_to_label_change_mm": 1.0 if k < 7 else 9.0}
+    records = [{"variant": "v", "cohort": "AMOS", "case": f"a{i}", "status": "ok", "vein": vessel(i % 10), "artery": {"status": "empty label"}} for i in range(40)]
+    # main run: the examinations ending in 9 have no labels, those in 3 and 4 no path, and all others a narrowing of 90%
+    main = pd.DataFrame([{"cohort": "AMOS", "case": f"a{i}", "present": i % 10 != 9, "path": i % 10 not in (3, 4), "narrowing": float("nan") if i % 10 in (3, 4, 9) else 90.0, "distal": 15.0, "smallest": 1.5} for i in range(40)])
+    table = MA.variant_narrowing(records, main=main.sample(frac=1, random_state=1))
+    vein = lambda q: pick(table, vessel="vein", quantity=q)  # noqa: E731
+    assert (vein("no path or narrowing above 50 percent, main run").events, vein("no path or narrowing above 50 percent, main run").n) == (32, 32)
+    failed = vein("no path or narrowing above 50 percent, this run minus main run")
+    assert (failed.before, failed.after, failed.gained, failed.lost) == (100, 37.5, 0, 20)      # 1 to 3 have no path, 4 to 8 a narrowing of 40%
+    assert vein("narrowing, both with a result, main run").n == 16 and vein("narrowing, both with a result, main run")["median"] == 90
+    assert [vein(f"{name} diameter (mm), both with a result, {run} run")["median"] for name in ("smallest", "distal") for run in ("main", "this")] == [1.5, 9, 15, 15]
+    assert vein("narrowing, this run minus main run")["median"] == -50 and vein("narrowing, this run minus main run").p < 0.001
+    assert vein("narrowing above 50 percent, both with a result, this run minus main run").lost == 16
+    assert (vein("narrowest point within 3 mm of a label boundary").events, vein("narrowest point within 3 mm of a label boundary").n) == (12, 24)
+    assert "main" not in " ".join(MA.variant_narrowing(records).quantity)
+
+
 def test_what_is_not_judged_and_the_class_of_the_left_iliac_vein():
     record = {"cohort": "AMOS", "case": "x", "junctions": {MA.LEFT: joint(False), "a to b": joint(False, end=3.0), "c to d": joint(True, n=99)}}
     assert MA.judged(record, MA.LEFT, {("AMOS", "x"): "right_iliac_mediated"})[0] is False
