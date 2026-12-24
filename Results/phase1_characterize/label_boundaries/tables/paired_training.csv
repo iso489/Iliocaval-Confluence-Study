@@ -105,6 +105,10 @@ training,arm,vessel,quantity,events,n,pct,lo,hi,method,before,after,gained,lost,
 1,half minus intact,left_artery,narrowed by more than 50 percent,142,300,47.33333333,42,52.675,cohort_stratified_participant_percentile,0,47.33333333,142,0,9.72481449e-33,,
 1,half minus intact,left_vein,without a usable measurement,102,300,34,28.33333333,39.66666667,cohort_stratified_participant_percentile,58.66666667,92.66666667,109,7,2.786080207e-21,,
 1,half minus intact,left_artery,without a usable measurement,221,300,73.66666667,68.66666667,78.66666667,cohort_stratified_participant_percentile,13.33333333,87,222,1,1.481148681e-49,,
+1,vein minus intact,left_vein,without a usable measurement,124,300,41.33333333,36,46.66666667,cohort_stratified_participant_percentile,58.66666667,100,124,0,8.424360054e-29,,
+1,vein minus intact,left_artery,without a usable measurement,-4,300,-1.333333333,-3.666666667,0.6666666667,cohort_stratified_participant_percentile,13.33333333,12,4,8,0.248213079,,
+1,others minus intact,left_artery,without a usable measurement,259,300,86.33333333,82.33333333,90,cohort_stratified_participant_percentile,13.33333333,99.66666667,259,0,2.834613464e-58,,
+1,others minus intact,left_vein,without a usable measurement,-10,300,-3.333333333,-8,1,cohort_stratified_participant_percentile,58.66666667,55.33333333,20,30,0.1572992071,,
 1,half minus intact,left_vein minus left_artery,narrowed by more than 50 percent,-154,300,-51.33333333,-59,-43.33333333,cohort_stratified_participant_percentile,47.33333333,-4,13,145,7.853620023e-25,,
 1,half minus intact,left_vein minus left_artery,without a usable measurement,-119,300,-39.66666667,-47,-32.33333333,cohort_stratified_participant_percentile,73.66666667,34,22,135,2.350427889e-19,,
 1,vein minus intact,left_vein minus left_artery,disconnected,229,300,76.33333333,71.33333333,81.33333333,cohort_stratified_participant_percentile,-1.333333333,75,226,2,7.432137139e-49,,
@@ -119,6 +123,10 @@ training,arm,vessel,quantity,events,n,pct,lo,hi,method,before,after,gained,lost,
 2,half minus intact,left_artery,narrowed by more than 50 percent,141,300,47,41.33333333,52.66666667,cohort_stratified_participant_percentile,0.3333333333,47.33333333,142,1,4.342890802e-32,,
 2,half minus intact,left_vein,without a usable measurement,67,300,22.33333333,17.33333333,27.33333333,cohort_stratified_participant_percentile,70.66666667,93,72,5,2.251926996e-14,,
 2,half minus intact,left_artery,without a usable measurement,207,300,69,63.66666667,74.33333333,cohort_stratified_participant_percentile,15,84,208,1,1.677295006e-46,,
+2,vein minus intact,left_vein,without a usable measurement,86,300,28.66666667,23.66666667,33.66666667,cohort_stratified_participant_percentile,70.66666667,99.33333333,87,1,4.835288369e-20,,
+2,vein minus intact,left_artery,without a usable measurement,-9,300,-3,-5.333333333,-0.6666666667,cohort_stratified_participant_percentile,15,12,2,11,0.0125549186,,
+2,others minus intact,left_artery,without a usable measurement,253,300,84.33333333,80.33333333,88.33333333,cohort_stratified_participant_percentile,15,99.33333333,253,0,5.760071862e-57,,
+2,others minus intact,left_vein,without a usable measurement,-59,300,-19.66666667,-25,-14.66666667,cohort_stratified_participant_percentile,70.66666667,51,8,67,9.576165935e-12,,
 2,half minus intact,left_vein minus left_artery,narrowed by more than 50 percent,-190,300,-63.33333333,-71.66666667,-54.66666667,cohort_stratified_participant_percentile,47,-16.33333333,18,171,5.347597871e-28,,
 2,half minus intact,left_vein minus left_artery,without a usable measurement,-140,300,-46.66666667,-53.66666667,-39.66666667,cohort_stratified_participant_percentile,69,22.33333333,19,156,5.666744897e-25,,
 2,vein minus intact,left_vein minus left_artery,disconnected,224,300,74.66666667,69,80,cohort_stratified_participant_percentile,-2.333333333,72.33333333,221,4,2.844987714e-46,,
@@ -133,6 +141,10 @@ all,half minus intact,left_vein,narrowed by more than 50 percent,,2,-10.16666667
 all,half minus intact,left_artery,narrowed by more than 50 percent,,2,47.16666667,,,,,,,,,47,47.33333333
 all,half minus intact,left_vein,without a usable measurement,,2,28.16666667,,,,,,,,,22.33333333,34
 all,half minus intact,left_artery,without a usable measurement,,2,71.33333333,,,,,,,,,69,73.66666667
+all,vein minus intact,left_vein,without a usable measurement,,2,35,,,,,,,,,28.66666667,41.33333333
+all,vein minus intact,left_artery,without a usable measurement,,2,-2.166666667,,,,,,,,,-3,-1.333333333
+all,others minus intact,left_artery,without a usable measurement,,2,85.33333333,,,,,,,,,84.33333333,86.33333333
+all,others minus intact,left_vein,without a usable measurement,,2,-11.5,,,,,,,,,-19.66666667,-3.333333333
 all,half minus intact,left_vein minus left_artery,narrowed by more than 50 percent,,2,-57.33333333,,,,,,,,,-63.33333333,-51.33333333
 all,half minus intact,left_vein minus left_artery,without a usable measurement,,2,-43.16666667,,,,,,,,,-46.66666667,-39.66666667
 all,vein minus intact,left_vein minus left_artery,disconnected,,2,75.5,,,,,,,,,74.66666667,76.33333333

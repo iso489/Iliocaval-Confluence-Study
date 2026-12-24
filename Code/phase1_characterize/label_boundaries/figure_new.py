@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import glob
 import io
+import json
 import pathlib
 import tarfile
 
@@ -121,9 +122,9 @@ def figure_4(data, cases, out):
     case, w = FP.Case(cases["4a"]), 3.22
     for x, kind, title, colors in ((0.42, "vein", "Left iliac vein", {1: IVC, 2: LEFT, 3: RIGHT}), (3.82, "artery", "Left common iliac artery, same examination", {1: AORTA, 2: ARTERY, 3: ARTERY})):
         p.text(x, 0.035, title)
-        r = FP.straight(case, kind, sections=True)
+        r = FP.straight(case, kind, sections=True, outline=FP.CLEAR_OF_THE_SPINE)
         h = straight_panel(p, r, x, 0.2, w, colors)
-        FP.note("4a", case, "straightened CT and sections across the path", grid="native", vessel=kind, before_mm=30, after_mm=60, half_width_mm=15, sections_mm=[r["s"][k] for k in r["places"].values()], window_hu=(60, 400), strict_threshold_hu=r["record"]["strict_hu"])
+        FP.note("4a", case, "straightened CT and sections across the path", grid="native", vessel=kind, before_mm=30, after_mm=60, half_width_mm=15, sections_mm=[r["s"][k] for k in r["places"].values()], window_hu=(60, 400), strict_threshold_hu=r["record"]["strict_hu"], outline=json.dumps(FP.CLEAR_OF_THE_SPINE))
         for number, name in enumerate(r["places"], 1):
             across_panel(p, r, name, number, x + (number - 1) * 1.095, 0.26 + h, 1.03, colors)
     for y0, y1 in ((0.2, 0.2 + h), (0.26 + h, 1.29 + h)):
@@ -132,7 +133,7 @@ def figure_4(data, cases, out):
     y = 1.29 + h + 0.2
     a = p.blank(0.42, y, 6.6, 0.12)
     x = 0
-    for text, color, ls in (("Mask: vena cava", IVC, "-"), ("left iliac vein", LEFT, "-"), ("aorta", AORTA, "-"), ("left common iliac artery", ARTERY, "-"), ("Bright lumen on the CT", LUMEN, (0, (2.2, 1.4)))):
+    for text, color, ls in (("Mask: vena cava", IVC, "-"), ("left iliac vein", LEFT, "-"), ("right iliac vein", RIGHT, "-"), ("aorta", AORTA, "-"), ("common iliac arteries", ARTERY, "-"), ("Lumen on the CT (strict threshold)", LUMEN, (0, (2.2, 1.4)))):
         a.plot([x, x + 0.2], [0.06, 0.06], color=color, lw=1.4, ls=ls, path_effects=DARK if color == LUMEN else None)
         t = a.text(x + 0.25, 0.06, text, va="center", fontsize=6.5)
         x += 0.25 + t.get_window_extent(p.f.canvas.get_renderer()).width / p.f.dpi + 0.17
@@ -148,8 +149,8 @@ def figure_4(data, cases, out):
             a.fill_between(q.position_mm, q.q1, q.q3, color=c, alpha=face, lw=0)
             a.plot(q.position_mm, q["median"], color=c, lw=1.5, ls=ls)
             n = max(n, int(q.n.max()))
-        k = p.blank(x, y + 0.16, 1.2, 0.14)
-        for at, name, c, ls in ((0, "Mask", color, "-"), (0.6, "CT", GREY, (0, (3, 1.5)))):
+        k = p.blank(x, y + 0.16, 1.7, 0.14)
+        for at, name, c, ls in ((0, "Mask", color, "-"), (0.6, "CT (midpoint)", GREY, (0, (3, 1.5)))):
             k.plot([at, at + 0.22], [0.07, 0.07], color=c, lw=1.5, ls=ls)
             k.text(at + 0.26, 0.07, name, va="center", fontsize=6.5)
         p.text(x - (0.2 if vessel == "vein" else 0), y + 0.005, f"{title} (n = {n})")
@@ -166,7 +167,7 @@ def figure_4(data, cases, out):
         a.set_xticks(range(-20, 41, 20))
         a.set_xlabel("Position (mm)", labelpad=2)
     p.letter("c", 4.78, y)
-    p.text(4.95, y + 0.005, "Mask minus CT, same examination")
+    p.text(4.95, y + 0.005, "Mask minus CT (midpoint)")
     d = data.panel("4c")
     a = p.ax(5.2, y + 0.34, 1.8, 1.05)
     a.axhline(0, color=LINE, lw=0.8, zorder=0)
@@ -220,7 +221,7 @@ def figure_4(data, cases, out):
     severe = d.mask_narrowing_pct > 50, d.ct_narrowing_pct > 50
     for (m, c), xy, ha, text in (((True, True), (100, 118), "right", "{} on both"), ((False, True), (low + 3, 118), "left", "{} on the CT only"), ((True, False), (100, low - 14), "right", "{} on the mask only"), ((False, False), (low + 3, low - 14), "left", "{} on neither")):
         a.text(*xy, text.format(int(((severe[0] == m) & (severe[1] == c)).sum())), ha=ha, va="top" if c else "bottom", fontsize=6.2, weight="bold", zorder=4, bbox=dict(facecolor="white", edgecolor="none", pad=0.6))
-    p.text(0.22, y + 0.035, f"Left iliac veins (n = {len(d)})")
+    p.text(0.22, y + 0.035, f"{len(d)} left iliac veins (strict threshold)")
     a.set_xlim(low, 100)
     a.set_ylim(low - 16, 119)
     a.set_xticks([0, 50, 100])
@@ -230,7 +231,7 @@ def figure_4(data, cases, out):
     # f, the agreement of the two widths at two places of the same vein
     p.letter("f", 2.42, y)
     d = data.panel("4f")
-    p.text(2.59, y + 0.035, "Agreement of the widths")
+    p.text(2.59, y + 0.035, "Agreement of the widths (midpoint)")
     a = p.ax(2.86, y + 0.24, 1.72, tall)
     if d.mean_mm.max() > 24 or d.difference_mm.min() < -27 or d.difference_mm.max() > 11:
         raise ValueError("a vein lies outside the axes")
@@ -254,7 +255,7 @@ def figure_4(data, cases, out):
     # g, the share that every criterion would call narrowed
     p.letter("g", 4.78, y)
     d = data.panel("4g")
-    p.text(4.95, y + 0.035, "Every criterion for a stenosis")
+    p.text(4.95, y + 0.035, "Every criterion for a stenosis (midpoint)")
     a = p.ax(5.22, y + 0.24, 1.78, tall)
     for vessel, color in ((VESSELS[0], LEFT), (VESSELS[3], ARTERY)):
         for source, ls in (("mask", "-"), ("CT, midpoint threshold", (0, (3, 1.5)))):
@@ -262,14 +263,15 @@ def figure_4(data, cases, out):
             a.fill_between(q.narrowing_pct, q.band_lo, q.band_hi, color=color, alpha=0.18, lw=0)
             a.plot(q.narrowing_pct, q.share_pct, color=color, lw=1.2, ls=ls)
     a.axvline(50, color=INK, lw=0.6, ls=(0, (3, 2)), zorder=0)
-    for x, yy, text, color in ((62, 88, "vein,\nmask", LEFT), (28, 57, "vein, CT", LEFT), (19, 37, "artery", ARTERY)):
+    a.axvline(61, color=GREY, lw=0.6, ls=(0, (1, 1.5)), zorder=0)          # the criterion of an expert consensus for the diameter
+    for x, yy, text, color in ((65, 90, "vein,\nmask", LEFT), (28, 57, "vein, CT", LEFT), (19, 37, "artery", ARTERY)):
         a.text(x, yy, text, fontsize=6.2, color="#00674B" if color == LEFT else color, va="center", linespacing=1.05)
-    for yy, text, ls in ((36, "mask", "-"), (25, "CT", (0, (3, 1.5)))):
-        a.plot([53, 61], [yy, yy], color=INK, lw=1.2, ls=ls)
-        a.text(62.5, yy, text, fontsize=6.0, va="center")
+    for yy, text, ls in ((25, "mask", "-"), (12, "CT", (0, (3, 1.5)))):
+        a.plot([62.8, 68.2], [yy, yy], color=INK, lw=1.2, ls=ls)
+        a.text(69.2, yy, text, fontsize=6.0, va="center")
     a.set_xlim(0, 90)
     a.set_ylim(0, 100)
-    a.set_xticks([0, 25, 50, 75])
+    a.set_xticks([0, 25, 50, 61, 75])
     a.set_yticks([0, 50, 100])
     a.set_xlabel("Narrowed by more than (%)", labelpad=2)
     a.set_ylabel("Vessels (%)", labelpad=1)
@@ -528,8 +530,31 @@ def training_labels(folder):
     return {"intact": named(volume), "vein": named(vein), "others": named(artery), "half": {**named(volume), "ivc": named(vein)["ivc"], "aorta": named(artery)["aorta"]}}, affine
 
 
+ON_THE_CT = (("CT", (("CT, strict threshold", 0), ("CT, midpoint threshold", 0))), ("TotalSegmentator", (("TotalSegmentator", 0),)), ("Joined labels", (("Joined labels", 1), ("Joined labels", 2))), ("Mixed labels", (("Mixed labels", 1), ("Mixed labels", 2))))
+KINDS_OF_JUNCTION = (("Iliac veins", "vein", LEFT, "o", -1.6), ("Iliac arteries", "artery", ARTERY, "s", 1.6), ("Esophagus", "stomach", GREY, "D", 0.0))
+
+
+def shares(a, d):
+    """Training labels with a gap against predictions with a gap: one mark for each junction, network and training."""
+    a.plot([0, 100], [0, 100], color=GREY, lw=0.7, ls=(0, (3, 2)), zorder=1)
+    for _, ending, color, marker, aside in KINDS_OF_JUNCTION:
+        for r in d[d.junction.str.endswith(ending)].itertuples():
+            x = r.training_labels_pct + (aside + (0.6 if "right" in r.junction else -0.6) if 0 < r.training_labels_pct < 100 else 0)          # kinds of vessel with the same share stand side by side
+            if 0 < r.training_labels_pct < 100:
+                a.plot([x, x], [r.lo, r.hi], color=color, lw=0.6, alpha=0.45, zorder=2)
+            a.plot([x], [r.predictions_pct], marker=marker, ms=3.4, mfc=color if r.training == 1 else "white", mec=color, mew=0.8, ls="none", zorder=3 if r.training == 1 else 4, clip_on=False)
+    for share, at, side in ((0, (4, -0.5), "left"), (100, (95, 101), "right")):          # where the marks cover each other
+        a.text(*at, f"{d.training_labels_pct.eq(share).sum()} results", ha=side, va="center", fontsize=5.6, color=GREY)
+    a.set_xlim(-3, 103)
+    a.set_ylim(-3, 103)
+    a.set_xticks([0, 25, 50, 75, 100])
+    a.set_yticks([0, 25, 50, 75, 100])
+    a.set_xlabel("Training labels with a gap (%)", labelpad=2)
+    a.set_ylabel("Predictions with a gap (%)", labelpad=1)
+
+
 def figure_6(data, cases, out):
-    p = Page(6.95)
+    p = Page(8.3)
     cuts = data.panel("6a").set_index("network")[["veins_cut", "arteries_cut"]].T.to_dict("list")
     n = cuts["Vein cut"][0]
     cuts = {arm: cuts[label] for arm, label in NETWORKS[1:]}
@@ -589,34 +614,32 @@ def figure_6(data, cases, out):
     key(p, [("Inferior vena cava", "s", IVC, IVC), ("Right iliac vein", "s", RIGHT, RIGHT), ("Left iliac vein", "s", LEFT, LEFT), ("Aorta", "s", AORTA, AORTA), ("Common iliac arteries", "s", ARTERY, ARTERY)], x0, y)
     # c, the change from the joined labels in the same examinations
     y += 0.2
-    tall, down = 1.42, 0.34
+    tall, down = 1.3, 0.34
     names = [m for _, m in NETWORKS]
     p.letter("c", 0.05, y)
     d = data.panel("6c_changes")
     p.text(0.2, y + 0.005, "Change from joined labels, same examinations", fontsize=6.5)
-    a = p.ax(0.88, y + down, 1.92, tall)
-    at, ticks, labels = 0.0, [], []
-    for outcome in d.outcome.drop_duplicates():
+    arms = names[2:]                      # the networks with a cut, in the order of the figure
+    for x, outcome in zip((0.88, 1.92), d.outcome.drop_duplicates()):
         block = d[d.outcome.eq(outcome)]
-        a.text(-28, at - 0.02, outcome, fontsize=6.2, weight="bold", va="center", ha="left", bbox=dict(facecolor="white", edgecolor="none", pad=0.4), zorder=4)
-        at += 0.72
-        for name in block.network.drop_duplicates():
+        if set(block.network) != set(arms) or len(block) != 4 * len(arms):
+            raise ValueError("6c: not every network is shown for every outcome")
+        a = p.ax(x, y + down, 0.94, tall)
+        a.text(-26, -1.04, outcome.replace("diameter, ", "diameter,\n"), fontsize=6.2, weight="bold", va="top", ha="left", linespacing=1.15, bbox=dict(facecolor="white", edgecolor="none", pad=0.4), zorder=4)
+        for k, name in enumerate(arms):
             for j, (vessel, color, marker, _) in enumerate(pairs):
                 for r in block[block.network.eq(name) & block.vessel.eq(vessel)].itertuples():
-                    interval(a, at + (j - 0.5) * 0.4 + (r.training - 1.5) * 0.18, r.change_points, r.lo, r.hi, color, marker, r.training == 1, size=3.2)
-            ticks.append(at)
-            labels.append(name)
-            at += 0.86
-        at += 0.06
-    a.axvline(0, color=INK, lw=0.6, zorder=0)
-    a.set_ylim(at - 0.45, -0.35)
-    a.set_yticks(ticks, labels)
-    a.tick_params(axis="y", length=0)
-    a.set_xlim(-30, 100)
-    a.set_xticks([-25, 0, 25, 50, 75, 100], ["−25", "0", "25", "50", "75", "100"])
-    a.grid(axis="x", color=PALE, lw=0.6)
-    a.set_axisbelow(True)
-    a.set_xlabel("Percentage points", labelpad=2)
+                    interval(a, k + (j - 0.5) * 0.42 + (r.training - 1.5) * 0.19, r.change_points, r.lo, r.hi, color, marker, r.training == 1, size=3.2)
+        a.axvline(0, color=INK, lw=0.6, zorder=1)
+        a.set_ylim(2.48, -1.08)
+        a.set_yticks(range(len(arms)), arms if x < 1 else [""] * len(arms))
+        a.tick_params(axis="y", length=0)
+        a.set_xlim(-30, 102)
+        a.set_xticks([0, 50, 100])
+        a.set_xticks([-25, 25, 75], minor=True)
+        a.grid(axis="x", which="both", color=PALE, lw=0.6)
+        a.set_axisbelow(True)
+    p.text(1.87, y + down + tall + 0.2, "Percentage points", ha="center", fontsize=6.5)
     key(p, [("Vein", "o", LEFT, LEFT), ("Artery", "s", ARTERY, ARTERY), ("second training", "o", GREY, "white")], 0.88, y + 0.235, gap=0.1, size=6.2)
     # d, what the measurement returned for all 300 examinations
     p.letter("d", 3.0, y)
@@ -639,7 +662,7 @@ def figure_6(data, cases, out):
         a.set_xlabel("All 300 examinations (%)", labelpad=2)
     state_key(p, 3.2, y + 0.06, gap=0.07, size=6.2)
     # e, the narrowing where it could be measured
-    y += down + tall + 0.42
+    y += down + tall + 0.4
     p.letter("e", 0.05, y)
     p.text(1.02, y + 0.005, "Apparent narrowing where measured: bars, first training. Line, second", fontsize=6.5)
     d = data.panel("6e")
@@ -666,24 +689,34 @@ def figure_6(data, cases, out):
         a.set_xlim(-50, 100)
         a.set_xticks([-50, 0, 50, 100], ["≤−50", "0", "50", "100"])
         a.set_xlabel("Narrowing (%)", labelpad=2)
-    # f, overlap against the junction, in the same held-out CTs
+    # f, the share of training labels with a gap against the share of predictions with one
     p.letter("f", 4.92, y)
-    p.text(5.12, y + 0.005, "Held-out CTs", fontsize=6.5)
-    a = p.ax(5.36, y + down, 1.68, tall)
-    d = data.panel("6f")
-    for vessel, color, marker, _ in pairs:
-        for r in d[d.vessel.eq(vessel)].itertuples():
-            a.plot([100 * r.joined_share], [r.dice_median], marker=marker, ms=4, mfc=color if r.training == 1 else "white", mec=color, mew=0.9, ls="none", zorder=3, clip_on=False)
-    for x, text in ((0, "cut in\nall CTs"), (55, "cut in half\nof the CTs"), (100, "never\ncut")):
-        a.text(x, 0.88, text, ha={0: "left", 55: "center", 100: "right"}[x], va="top", fontsize=6.2, color=GREY, linespacing=1.15)
-    if d.dice_median.min() < 0.95:
-        raise ValueError("the text under the points no longer fits")
-    a.set_xlim(-3, 103)
-    a.set_ylim(0, 1.02)
-    a.set_xticks([0, 50, 100])
-    a.set_yticks([0, 0.5, 1])
-    a.set_yticklabels(["0", "0.5", "1"])
-    a.set_xlabel("CTs with the junction joined (%)", labelpad=2)
-    a.set_ylabel("Dice score of the trunk", labelpad=2)
-    key(p, [("Vein (vena cava)", "o", LEFT, LEFT), ("Artery (aorta)", "s", ARTERY, ARTERY)], 5.36, y + 0.22)
+    p.text(5.12, y + 0.005, "Five junctions, held-out CTs", fontsize=6.5)
+    a = p.ax(5.4, y + down, 1.62, tall)
+    shares(a, data.panel("6f"))
+    a.text(72, 65, "in proportion", rotation=np.degrees(np.arctan(tall / 1.62)), rotation_mode="anchor", ha="center", va="top", fontsize=6.0, color=GREY)
+    key(p, [(text, marker, color, color) for text, _, color, marker, _ in KINDS_OF_JUNCTION], 4.98, y + 0.22, gap=0.06, size=6.2)
+    # g, the vessels that were also measured on the CT
+    y += down + tall + 0.4
+    p.letter("g", 0.05, y)
+    p.text(1.02, y + 0.005, "Vessels also measured on the CT, narrowing from front to back (CT: bars, strict threshold. Line, midpoint threshold)", fontsize=6.5)
+    d = data.panel("6g")
+    for x, (vessel, color, _, _) in zip((1.02, 4.12), pairs):
+        a, q = p.ax(x, y + down, 1.9, 0.96), d[d.vessel.eq(vessel)]
+        p.text(x, y + 0.165, f"{'Vein' if vessel == VESSELS[0] else 'Artery'} (n = {len(q.drop_duplicates(FD.KEY))})", fontsize=6.5, weight="bold")
+        for at, text in ((2.27, "median, %"), (2.72, "no path")):
+            p.text(x + at, y + 0.165, text, fontsize=6.0, ha="right", color=GREY)
+        for k, (_, parts) in enumerate(ON_THE_CT):
+            each = [q[q.source.eq(source) & q.training.eq(training)] for source, training in parts]
+            for j, v in enumerate(each):
+                strip(a, k, v.narrowing_pct.dropna(), GREY if k == 0 else color, height=0.78, top=26 if vessel == VESSELS[0] else 46, outline=j == 1, median=False)
+            for at, column in ((2.17, [half_up(v.narrowing_pct.median(), 0) for v in each]), (2.62, [f"{v.no_path.sum()}" for v in each] if k else ["-"])):
+                a.text(at / 1.9, k, "\n".join(column).replace("-0", "0"), transform=a.get_yaxis_transform(), ha="right", va="center", fontsize=6.0, linespacing=1.15)
+        a.axvline(50, color=INK, lw=0.6, ls=(0, (3, 2)), zorder=0)
+        rows(a, [name for name, _ in ON_THE_CT] if x < 2 else [""] * len(ON_THE_CT))
+        a.axhline(0.55, color=LINE, lw=0.6)
+        a.spines["left"].set_visible(False)
+        a.set_xlim(-50, 100)
+        a.set_xticks([-50, 0, 50, 100], ["≤−50", "0", "50", "100"])
+        a.set_xlabel("Narrowing (%)", labelpad=2)
     p.save(out, "Figure_6")

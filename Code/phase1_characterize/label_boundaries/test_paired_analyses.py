@@ -170,3 +170,27 @@ def test_the_size_of_a_cut_is_taken_over_the_training_cases():
                {"role": "held out", "cut_size": size(900.0, 1000.0)}]
     d = PA.cuts(records).set_index("quantity")
     assert d.n.eq(3).all() and d["median"]["removed_mm3"] == 10.0 and d["median"]["percent of the label"] == 1.0 and d.nothing_removed.eq(1).all()
+
+
+def test_repeated_examinations_count_each_participant_once():
+    d = pd.DataFrame({"cohort": "autoPET", "participant": ["a"] * 3 + ["b"] * 2 + ["c"] * 2 + ["d"], "case": range(8)})
+    d["native_disc"] = [True, True, False, True, True, False, False, True]                 # a: one of three pairs agrees, b and c: all, d: no pair
+    d["inference_disc"] = True
+    r = pd.DataFrame(PA.repeats(d, 200)).set_index(["grid", "quantity"])
+    same, pi = "pairs of examinations of one participant with the same status, percent", "pairs of examinations of one participant: Scott's pi"
+    row = r.loc[("native", same)]
+    assert (row.n, row.participants, row.examinations) == (5, 3, 7) and np.isclose(row.value, 100 * (1 / 3 + 1 + 1) / 3) and row.lo < row.value < row.hi + 1e-9
+    share = (2 / 3 + 1 + 0) / 3
+    assert np.isclose(r.loc[("native", pi)].value, ((7 / 9) - share ** 2 - (1 - share) ** 2) / (1 - share ** 2 - (1 - share) ** 2))
+    assert r.loc[("inference", same)].value == 100
+
+
+def test_the_height_of_a_gap_is_compared_with_its_own_annotation():
+    z = np.linspace(-20, 20, 30)
+    d = pd.DataFrame({"annotation_z": z, "prediction_z": z + 1.0})
+    r = {k["quantity"].split(": ")[-1]: k for k in PA.heights(d, {"group": "x"}, np.random.default_rng(1), 500)}
+    assert np.isclose(r["same CT"]["value"], 1) and r["annotation of another CT"]["value"] > 5 and r["annotation of another CT"]["p"] == pytest.approx(1 / 501)
+    assert r["rank correlation of the two heights"]["value"] == pytest.approx(1) and r["same CT"]["n"] == 30
+    mixed = d.assign(prediction_z=np.random.default_rng(2).permutation(z))
+    r = {k["quantity"].split(": ")[-1]: k for k in PA.heights(mixed, {"group": "x"}, np.random.default_rng(1), 500)}
+    assert r["annotation of another CT"]["p"] > 0.05

@@ -1,0 +1,57 @@
+source,grid,group,quantity,events,n,pct,lo,hi,method,training
+TotalSegmentator,native,below muscle,any gap,381,525,72.57142857,68.63090018,76.34676276,cohort_stratified_participant_percentile,
+TotalSegmentator,native,below muscle,gap up to 10 mm,243,525,46.28571429,42.04545455,50.5747679,cohort_stratified_participant_percentile,
+TotalSegmentator,native,below muscle,gap above 10 to 20 mm,68,525,12.95238095,10.1532567,15.77946768,cohort_stratified_participant_percentile,
+TotalSegmentator,native,below muscle,gap above 20 mm,70,525,13.33333333,10.51625239,16.22150007,cohort_stratified_participant_percentile,
+TotalSegmentator,inference,below muscle,any gap,426,525,81.14285714,77.5862069,84.52864396,cohort_stratified_participant_percentile,
+TotalSegmentator,inference,below muscle,gap up to 10 mm,277,525,52.76190476,48.47908745,57.03564728,cohort_stratified_participant_percentile,
+TotalSegmentator,inference,below muscle,gap above 10 to 20 mm,78,525,14.85714286,11.85468451,17.88511905,cohort_stratified_participant_percentile,
+TotalSegmentator,inference,below muscle,gap above 20 mm,71,525,13.52380952,10.72796935,16.44612476,cohort_stratified_participant_percentile,
+TotalSegmentator,native,0 to below 20 HU above,any gap,168,329,51.06382979,45.48284259,56.71641791,cohort_stratified_participant_percentile,
+TotalSegmentator,native,0 to below 20 HU above,gap up to 10 mm,136,329,41.33738602,35.71428571,47.00598802,cohort_stratified_participant_percentile,
+TotalSegmentator,native,0 to below 20 HU above,gap above 10 to 20 mm,21,329,6.382978723,3.915368682,9.174924455,cohort_stratified_participant_percentile,
+TotalSegmentator,native,0 to below 20 HU above,gap above 20 mm,11,329,3.343465046,1.519756839,5.47112462,cohort_stratified_participant_percentile,
+TotalSegmentator,inference,0 to below 20 HU above,any gap,220,329,66.86930091,61.34969325,72.25609756,cohort_stratified_participant_percentile,
+TotalSegmentator,inference,0 to below 20 HU above,gap up to 10 mm,184,329,55.92705167,50.30483186,61.68321362,cohort_stratified_participant_percentile,
+TotalSegmentator,inference,0 to below 20 HU above,gap above 10 to 20 mm,25,329,7.598784195,4.87804878,10.58832692,cohort_stratified_participant_percentile,
+TotalSegmentator,inference,0 to below 20 HU above,gap above 20 mm,11,329,3.343465046,1.524390244,5.47112462,cohort_stratified_participant_percentile,
+TotalSegmentator,native,20 to below 40 HU above,any gap,174,498,34.93975904,30.66132265,39.27855711,cohort_stratified_participant_percentile,
+TotalSegmentator,native,20 to below 40 HU above,gap up to 10 mm,151,498,30.32128514,26.18110236,34.44005865,cohort_stratified_participant_percentile,
+TotalSegmentator,native,20 to below 40 HU above,gap above 10 to 20 mm,11,498,2.208835341,1.006036217,3.585657371,cohort_stratified_participant_percentile,
+TotalSegmentator,native,20 to below 40 HU above,gap above 20 mm,12,498,2.409638554,1.195219124,3.838383838,cohort_stratified_participant_percentile,
+TotalSegmentator,inference,20 to below 40 HU above,any gap,236,498,47.38955823,42.88537549,51.90380762,cohort_stratified_participant_percentile,
+TotalSegmentator,inference,20 to below 40 HU above,gap up to 10 mm,211,498,42.36947791,37.95899926,46.86868687,cohort_stratified_participant_percentile,
+TotalSegmentator,inference,20 to below 40 HU above,gap above 10 to 20 mm,13,498,2.610441767,1.37254902,4.06504065,cohort_stratified_participant_percentile,
+TotalSegmentator,inference,20 to below 40 HU above,gap above 20 mm,12,498,2.409638554,1.195219124,3.838383838,cohort_stratified_participant_percentile,
+TotalSegmentator,native,40 to below 60 HU above,any gap,122,380,32.10526316,27.5862069,36.77248677,cohort_stratified_participant_percentile,
+TotalSegmentator,native,40 to below 60 HU above,gap up to 10 mm,113,380,29.73684211,25.26595745,34.31635389,cohort_stratified_participant_percentile,
+TotalSegmentator,native,40 to below 60 HU above,gap above 10 to 20 mm,5,380,1.315789474,0.2645502646,2.604166667,cohort_stratified_participant_percentile,
+TotalSegmentator,native,40 to below 60 HU above,gap above 20 mm,4,380,1.052631579,0.2590673575,2.139037433,cohort_stratified_participant_percentile,
+TotalSegmentator,inference,40 to below 60 HU above,any gap,157,380,41.31578947,36.4116095,46.25322997,cohort_stratified_participant_percentile,
+TotalSegmentator,inference,40 to below 60 HU above,gap up to 10 mm,146,380,38.42105263,33.58973959,43.27244784,cohort_stratified_participant_percentile,
+TotalSegmentator,inference,40 to below 60 HU above,gap above 10 to 20 mm,7,380,1.842105263,0.7615227016,3.20855615,cohort_stratified_participant_percentile,
+TotalSegmentator,inference,40 to below 60 HU above,gap above 20 mm,4,380,1.052631579,0.2590673575,2.139037433,cohort_stratified_participant_percentile,
+TotalSegmentator,native,60 HU or more above,any gap,45,137,32.84671533,25.17985612,40.74074074,cohort_stratified_participant_percentile,
+TotalSegmentator,native,60 HU or more above,gap up to 10 mm,39,137,28.46715328,21.16788321,36.02941176,cohort_stratified_participant_percentile,
+TotalSegmentator,native,60 HU or more above,gap above 10 to 20 mm,5,137,3.649635036,0.7352941176,7.195547909,cohort_stratified_participant_percentile,
+TotalSegmentator,native,60 HU or more above,gap above 20 mm,1,137,0.7299270073,0,2.23880597,cohort_stratified_participant_percentile,
+TotalSegmentator,inference,60 HU or more above,any gap,53,137,38.68613139,30.4964539,46.80851064,cohort_stratified_participant_percentile,
+TotalSegmentator,inference,60 HU or more above,gap up to 10 mm,47,137,34.30656934,26.61870504,42.33576642,cohort_stratified_participant_percentile,
+TotalSegmentator,inference,60 HU or more above,gap above 10 to 20 mm,5,137,3.649635036,0.7352941176,7.195547909,cohort_stratified_participant_percentile,
+TotalSegmentator,inference,60 HU or more above,gap above 20 mm,1,137,0.7299270073,0,2.23880597,cohort_stratified_participant_percentile,
+intact,inference,adequately opacified,any gap,9,71,12.67605634,5.633802817,19.71830986,cohort_stratified_participant_percentile,1
+intact,inference,not adequately opacified,any gap,59,222,26.57657658,21.17117117,31.98198198,cohort_stratified_participant_percentile,1
+vein,inference,adequately opacified,any gap,71,71,100,94.9370592,100,exact_participants,1
+vein,inference,not adequately opacified,any gap,220,223,98.65470852,96.86098655,100,cohort_stratified_participant_percentile,1
+others,inference,adequately opacified,any gap,10,71,14.08450704,7.042253521,21.12676056,cohort_stratified_participant_percentile,1
+others,inference,not adequately opacified,any gap,65,222,29.27927928,23.42342342,35.13513514,cohort_stratified_participant_percentile,1
+half,inference,adequately opacified,any gap,32,71,45.07042254,33.8028169,56.33802817,cohort_stratified_participant_percentile,1
+half,inference,not adequately opacified,any gap,158,222,71.17117117,65.31531532,77.02702703,cohort_stratified_participant_percentile,1
+intact,inference,adequately opacified,any gap,9,71,12.67605634,5.633802817,19.71830986,cohort_stratified_participant_percentile,2
+intact,inference,not adequately opacified,any gap,63,221,28.50678733,23.07692308,33.93665158,cohort_stratified_participant_percentile,2
+vein,inference,adequately opacified,any gap,70,71,98.5915493,95.77464789,100,cohort_stratified_participant_percentile,2
+vein,inference,not adequately opacified,any gap,218,222,98.1981982,96.3963964,99.54954955,cohort_stratified_participant_percentile,2
+others,inference,adequately opacified,any gap,11,71,15.49295775,8.450704225,22.53521127,cohort_stratified_participant_percentile,2
+others,inference,not adequately opacified,any gap,56,222,25.22522523,19.81981982,31.08108108,cohort_stratified_participant_percentile,2
+half,inference,adequately opacified,any gap,35,71,49.29577465,38.02816901,60.56338028,cohort_stratified_participant_percentile,2
+half,inference,not adequately opacified,any gap,162,221,73.30316742,67.42081448,79.18552036,cohort_stratified_participant_percentile,2

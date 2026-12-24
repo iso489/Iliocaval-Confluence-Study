@@ -103,7 +103,8 @@ def figure_2(data, kept, cases, out):
     p.picture(kept["path"], 0.1, y + 0.2, 1.6)
     s = 0.56
     for k, text in enumerate(("Vena cava,\nright vein", "Right vein,\nleft vein")):
-        p.picture(kept[f"corner_{k + 1}"], 1.8, y + 0.2 + k * 0.82, s)
+        a = p.picture(kept[f"corner_{k + 1}"], 1.8, y + 0.2 + k * 0.82, s)
+        a.plot([0.5], [0.5], "o", color=TOUCH, ms=4, transform=a.transAxes, zorder=6)          # the shared corner lies in the middle of the picture
         p.text(1.8 + s / 2, y + 0.21 + s + k * 0.82, text, ha="center", fontsize=6.0, linespacing=1.1)
     p.text(0.22, y + 0.37 + h, "Two voxels are joined when they share any of these", fontsize=6.5)
     neighbors(p, 0.05, y + 0.44 + h)

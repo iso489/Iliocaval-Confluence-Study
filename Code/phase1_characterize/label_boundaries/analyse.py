@@ -331,7 +331,7 @@ def anatomy(m):
     return pd.DataFrame(rows)
 
 
-def decimation(path):
+def decimation(path, statistic=False):
     """Disconnection after keeping every k-th plane of the masks with an interval of 1.5 mm or less.
 
     Four sampling offsets per examination and interval; each examination counts once, with the share of its
@@ -347,7 +347,7 @@ def decimation(path):
                 base = e
                 rows.append({"interval_mm": "native, 1.5 or less", "bound": "lower", **RS.rate(e, e.before)})
             rows.append({"interval_mm": target, "bound": bound, **RS.rate(e, e.open, wilson=False)})
-            rows.append({"interval_mm": f"{target:g} minus native", "bound": bound, **RS.change(e, e.before, e.open)})
+            rows.append({"interval_mm": f"{target:g} minus native", "bound": bound, **RS.change(e, e.before, e.open, statistic=statistic)})
         faces = g.assign(open=(g.fixed_class6.eq("disconnected") & g.primary_label_lost.eq(0)).astype(float), before=g.baseline_class6.eq("disconnected").astype(float)).groupby(
             ["cohort", "case", "participant"], as_index=False)[["open", "before"]].mean()
         if not any(r.get("bound") == "faces only" for r in rows):
@@ -361,26 +361,26 @@ def main_comparisons(m, sampling, ct15):
     """The seven comparisons of the plan, Holm-adjusted together."""
     tests = []
     add = lambda name, r, scale="points": tests.append({"comparison": name, "scale": scale, **r})  # noqa: E731
-    add("disconnection, inference minus native grid", RS.change(m, m.native_disc, m.inference_disc))
+    add("disconnection, inference minus native grid", RS.change(m, m.native_disc, m.inference_disc, statistic=True))
     both = m[m.native_disc & m.inference_disc].reset_index(drop=True)
-    r = RS.paired_median(both.assign(difference=both.inference_bridging_gap_mm - both.native_bridging_gap_mm), "difference")
+    r = RS.paired_median(both.assign(difference=both.inference_bridging_gap_mm - both.native_bridging_gap_mm), "difference", statistic=True)
     add("bridging gap, disconnected on both grids, inference minus native grid", {**r, "difference": r["median"]}, "mm")
-    d = decimation(sampling)
+    d = decimation(sampling, statistic=True)
     r = d[d.interval_mm.eq("5 minus native") & d.bound.eq("lower")].iloc[0].drop(["interval_mm", "bound"]).to_dict()
     add("disconnection, planes 5 mm apart minus native planes", r)
     name = "aorta_iliac_artery_left"
     ok = m[m[f"native_{name}_complete"].eq(True) & m[f"inference_{name}_complete"].eq(True)].reset_index(drop=True)
-    add("disconnection, left iliac vein minus left common iliac artery, native grid", RS.change(ok, ok[f"native_{name}_linked"].eq(False), ok.native_disc))
+    add("disconnection, left iliac vein minus left common iliac artery, native grid", RS.change(ok, ok[f"native_{name}_linked"].eq(False), ok.native_disc, statistic=True))
     known = m[m.vein_core_hu.notna()].reset_index(drop=True)
-    add("disconnection, adequately opacified minus other, native grid", RS.rate_difference(known, known.native_disc, known.adequate))
+    add("disconnection, adequately opacified minus other, native grid", RS.rate_difference(known, known.native_disc, known.adequate, statistic=True))
     if ct15 is not None:
         k = m.merge(ct15[["cohort", "case", "ct15_disc"]], on=["cohort", "case"])
-        add("disconnection, CT resampled to 1.5 mm minus standard, native grid", RS.change(k, k.native_disc, k.ct15_disc))
+        add("disconnection, CT resampled to 1.5 mm minus standard, native grid", RS.change(k, k.native_disc, k.ct15_disc, statistic=True))
     c = m[~m.native_disc].reset_index(drop=True)
-    add("narrowing, joined by the native grid only minus joined on both grids", RS.median_difference(c, "native_narrowing_pct", "sampling_joined"), "percent")
+    add("narrowing, joined by the native grid only minus joined on both grids", RS.median_difference(c, "native_narrowing_pct", "sampling_joined", statistic=True), "percent")
     t = pd.DataFrame(tests)
-    if t[["lo", "hi", "p"]].isna().any(axis=None):
-        raise ValueError("a main comparison has no interval or no P value")
+    if t[["lo", "hi", "p", "statistic"]].isna().any(axis=None):
+        raise ValueError("a main comparison has no interval, no P value, or no test statistic")
     t["p_holm"] = RS.holm(t.p)
     t["family"] = len(t)
     return t

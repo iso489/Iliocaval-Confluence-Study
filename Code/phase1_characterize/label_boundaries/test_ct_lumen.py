@@ -113,6 +113,92 @@ def test_a_bright_disc_behind_a_narrow_vein_is_not_counted_as_vein():
     assert with_spine["ct_mm"] < open_disc["ct_mm"]
 
 
+def beside_bone(rim_hu):
+    """The vein, 16 mm wide, lies on a vertebra whose bright outer layer of 2 mm has no label."""
+    mask, ct, affine = scene()
+    back = np.argwhere(mask == INDEX["iliac_vena_left"])[:, 1].max()
+    bone = np.zeros(mask.shape, bool)
+    bone[:, back + 1:] = True
+    volume, bright = mask.copy(), np.where(bone, rim_hu, ct).astype(np.float32)
+    volume[:, back + 3:][volume[:, back + 3:] == 0] = INDEX["vertebrae_L5"]
+    return volume, INDEX, bright, affine
+
+
+@pytest.mark.parametrize("settings", ({"bone_mm": 2.0}, {"below_bone": True}, {"bone_mm": 1.5, "below_bone": True}))
+def test_the_bright_edge_of_the_bone_is_kept_out_of_the_lumen(settings):
+    def width(**k):
+        r = CL.vessel(*beside_bone(400.0), "vein", 60.0, **k)
+        shaft = np.asarray(r["s_mm"]) > np.max(r["s_mm"]) - 25                       # away from the confluence, where the vein is a straight tube
+        return np.array([np.nan if v is None else v for v in r["ct_front_mm"]], float)[shaft]
+    plain, kept = width(), width(**settings)
+    assert np.isfinite(plain).all() and np.isfinite(kept).all()
+    assert np.median(plain) > 16 + 1.25                                             # without the settings, the bone is counted as vein
+    assert np.median(kept) == pytest.approx(16, abs=0.5)
+
+
+def before_a_disc(height):
+    """The vein, 16 mm wide, lies on two vertebrae. The disc space between them is `height` mm high, as bright as the vein, and has no label."""
+    mask, ct, affine = scene()
+    left = np.argwhere(mask == INDEX["iliac_vena_left"])
+    back, middle = left[:, 1].max(), int(left[:, 2].min()) + 24
+    disc = np.zeros(mask.shape, bool)
+    disc[:, back + 1:, middle:middle + height] = True
+    volume = mask.copy()
+    volume[:, back + 1:][(volume[:, back + 1:] == 0) & ~disc[:, back + 1:]] = INDEX["vertebrae_L5"]
+    ct = np.where(volume == INDEX["vertebrae_L5"], 400.0, np.where(disc, 150.0, ct)).astype(np.float32)
+    return volume, INDEX, ct, affine
+
+
+@pytest.mark.parametrize("height, full", ((13, True), (13, False), (24, True)))
+def test_a_disc_as_bright_as_the_vein_is_filled_up_to_the_front_of_the_vertebrae(height, full):
+    r = CL.vessel(*before_a_disc(height), "vein", 60.0, full_disc=full)
+    s, w = np.asarray(r["s_mm"]), np.array([np.nan if v is None else v for v in r["ct_front_mm"]], float)
+    shaft = w[(s > s.max() - 36) & (s < s.max() - 2)]
+    if full and height <= 2 * CL.DISC_MM:
+        assert np.nanmax(shaft) == pytest.approx(16, abs=0.75)
+    else:                                                                             # the ball alone leaves a hollow; a space higher than a disc stays open
+        assert not np.nanmax(shaft) <= 16 + 1.5
+
+
+def test_the_side_of_a_vertebra_is_not_filled():
+    """Only spaces between bone above and bone below are filled, so a vein in the groove beside a vertebra stays lumen."""
+    bone = np.zeros((40, 40, 60), bool)
+    bone[10:30, 20:, 5:25] = bone[10:30, 20:, 35:55] = True                            # two bodies, 10 mm apart
+    bone[30:38, 28:, 5:25] = True                                                      # a process at the side of the lower one
+    filled = CL.between_bones(bone, (1.0, 1.0, 1.0))
+    assert filled[10:30, 20:, 25:35].all() and not (filled & ~bone)[:, :20].any()
+    assert not (filled & ~bone)[30:].any() and not (filled & ~bone)[:10].any()
+
+
+def test_without_bone_the_new_settings_change_nothing_and_off_is_the_published_reading():
+    args = (*_args(*scene()), "vein", 60.0)
+    base = CL.vessel(*args)
+    assert CL.vessel(*args, bone_mm=0.0, below_bone=False, full_disc=False) == base == CL.vessel(*args, bone_mm=1.5) == CL.vessel(*args, below_bone=True)
+    assert CL.vessel(*args, full_disc=True) == base
+
+
+def test_a_vein_that_is_brighter_at_the_confluence_keeps_its_width_beside_bone():
+    """Contrast mixes at the confluence. A limit close above the median of the vein would cut into the vein there; halfway to the bone does not."""
+    volume, index, ct, affine = beside_bone(400.0)
+    vein = np.isin(volume, [INDEX[n] for n in VEINS])
+    low = np.where(vein, 105.0, np.where(ct > 200, ct, 60.0)).astype(np.float32)
+    top = np.argwhere(volume == INDEX["iliac_vena_left"])[:, 2].max()
+    mixed = low.copy()
+    mixed[:, :, top - 12:top + 12][vein[:, :, top - 12:top + 12]] = 135.0
+    even, bright = (np.array([np.nan if v is None else v for v in CL.vessel(volume, index, c, affine, "vein", 60.0, below_bone=True)["ct_front_mm"]], float) for c in (low, mixed))
+    assert np.nanmax(np.abs(even - bright)) <= 1.0
+
+
+@pytest.mark.parametrize("bone_hu, limited", ((400.0, True), (190.0, False)))
+def test_the_limit_is_not_used_where_bone_is_hardly_brighter_than_the_vessel(bone_hu, limited):
+    volume, index, ct, affine = beside_bone(bone_hu)
+    spine = CL.spine(volume, index, (1.0, 1.0, 1.0))
+    assert np.isfinite(CL.limit_below(ct, spine, 150.0, 60.0)) == limited
+    if limited:
+        assert CL.limit_below(ct, spine, 150.0, 60.0) == pytest.approx(275, abs=2)
+    assert CL.limit_below(ct, np.zeros_like(spine), 150.0, 60.0) == np.inf
+
+
 def test_the_strict_threshold_reads_the_same_vessel_a_little_smaller():
     record = CL.vessel(*_args(*scene()), "vein", 60.0)
     half, strict = CL.compare(record, "local"), CL.compare(record, "local", "strict")

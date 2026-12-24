@@ -2,6 +2,7 @@
 """The width of the vessel on the CT itself where the mask is narrowest.
 
     python ct_lumen.py --manifest all.json --grid-root ROOT --out OUT.jsonl [--workers W] [--shard I --shards N]
+    python ct_lumen.py ... --bone-mm 1.5 --below-bone --full-disc                                    (check of the outline beside the spine)
 
 The path is that of the diameter measurement on the native grid. On every plane across the path, two regions are measured
 in the same way: the mask, and the lumen seen on the CT. The lumen is the bright region that holds the path point. It is
@@ -12,6 +13,12 @@ threshold   halfway between the attenuation of the vessel (its eroded core) and 
 blocked     voxels that belong to any other labeled structure; the vessels of the other kind are first widened by 1 mm, so
             that a neighboring artery is not counted as vein. The disc spaces have no label and can be as bright as a vein:
             the vertebrae and the sacrum are closed by 8 mm to fill them. Other voxels without a label are allowed.
+bone        a check, off unless it is asked for. The bright outer layer of a vertebra can lie outside its label and touch the vein.
+            --bone-mm widens the vertebrae and the sacrum by this distance, but not into the vessel label. --below-bone ends the vessel
+            halfway between its attenuation and that of the bright bone (the 95th percentile of the vertebrae and the sacrum), as the
+            first threshold ends it halfway to muscle. It is not used where bone is no farther from the vessel than muscle is.
+            --full-disc fills every space along the body axis between bone above and bone below that is at most 16 mm high, up to the front
+            of the two vertebrae. The closing alone leaves a hollow of a few millimeters at the front of a high disc space.
 leak        a region that reaches the edge of the plane has no outline: only the local width is kept
 
 Four widths are kept: the diameter of a circle of the same area, that of the largest circle inside the region, and the local
@@ -54,6 +61,8 @@ EM2 = AC.EM2
 VESSELS = {"vein": EM2.VEINS, "artery": AC.VESSELS["left_artery"]}
 WIDTHS = ("area", "inner", "local", "front")
 CONTRAST_HU, SMOOTH_MM, WIDEN_MM, OPEN_MM, DISC_MM, STRICT = 40.0, 1.0, 1.0, 1.0, 8.0, 0.75
+BRIGHT_BONE = 95                                            # percentile; used by the check of the outline beside the spine only
+CLEAR_OF_THE_SPINE = {"bone_mm": 1.5, "below_bone": True, "full_disc": True}      # that check; without it, the widths are the published ones
 
 
 def planes(line):
@@ -118,16 +127,44 @@ def disc(radius_mm):
     return x * x + y * y <= r * r
 
 
+def spine_codes(index):
+    return [k for name, k in index.items() if name.startswith("vertebrae_") or name == "sacrum"]
+
+
 def spine(volume, index, spacing):
     """The vertebrae and the sacrum with the disc spaces between them (closing by a ball of DISC_MM)."""
-    bone = np.isin(volume, [k for name, k in index.items() if name.startswith("vertebrae_") or name == "sacrum"])
+    bone = np.isin(volume, spine_codes(index))
     if not bone.any():
         return bone
     wide = ndi.distance_transform_edt(~bone, sampling=spacing) <= DISC_MM
     return bone | (ndi.distance_transform_edt(wide, sampling=spacing) > DISC_MM)
 
 
-def profile(line, mask, smooth, blocked, affine, thresholds):
+def between_bones(bone, spacing):
+    """The bone, with every space along the body axis that has bone above and below and is at most 2 x DISC_MM high.
+
+    The ball of `spine` spans the same height but leaves a hollow at the front of a high disc space. This fills the hollow."""
+    k = np.arange(bone.shape[2])
+    below = np.maximum.accumulate(np.where(bone, k, -10 ** 6), axis=2)
+    above = np.minimum.accumulate(np.where(bone, k, 10 ** 6)[:, :, ::-1], axis=2)[:, :, ::-1]
+    return bone | ((above - below - 1) * spacing[2] <= 2 * DISC_MM)
+
+
+def excluded_spine(volume, index, spacing, bone_mm=0.0, full_disc=False):
+    """The part of the body behind the vessel that never counts as lumen: the vertebrae, the sacrum and the disc spaces."""
+    bone = spine(volume, index, spacing)
+    if full_disc:
+        bone |= between_bones(np.isin(volume, spine_codes(index)), spacing)
+    return ndi.distance_transform_edt(~bone, sampling=spacing) <= bone_mm if bone_mm and bone.any() else bone
+
+
+def limit_below(ct, bone, level, muscle):
+    """The attenuation halfway between the vessel and the bright bone; infinite where bone is not clearly brighter than the vessel."""
+    bright = float(np.percentile(ct[bone], BRIGHT_BONE)) if bone.any() else -np.inf
+    return (level + bright) / 2 if bright - level > level - muscle else np.inf
+
+
+def profile(line, mask, smooth, blocked, affine, thresholds, ceiling=np.inf):
     """The widths of the mask and of the lumen on the CT, at every point of the line; one reading per threshold."""
     out = {"mask": [], **{name: [] for name in thresholds}}
     for plane, front in planes(line):
@@ -137,12 +174,14 @@ def profile(line, mask, smooth, blocked, affine, thresholds):
         free = ndi.map_coordinates(blocked, ijk, order=1, mode="constant", cval=1.0).reshape(shape) < 0.5
         out["mask"].append(widths(ndi.map_coordinates(mask, ijk, order=1, mode="constant", cval=0.0).reshape(shape) >= 0.5, front))
         for name, threshold in thresholds.items():
-            out[name].append(widths(ndi.binary_opening((value >= threshold) & free, disc(OPEN_MM)), front))
+            out[name].append(widths(ndi.binary_opening((value >= threshold) & (value <= ceiling) & free, disc(OPEN_MM)), front))
     return out
 
 
-def vessel(volume, index, ct, affine, kind, muscle, geometry=False):
-    """Path, attenuation and both profiles of one vessel on the native grid; with `geometry`, also the points of the path."""
+def vessel(volume, index, ct, affine, kind, muscle, geometry=False, bone_mm=0.0, below_bone=False, full_disc=False):
+    """Path, attenuation and both profiles of one vessel on the native grid; with `geometry`, also the points of the path.
+
+    `bone_mm`, `below_bone` and `full_disc` are the check of the outline beside bone; the published widths are measured without them."""
     spacing = EM2.GC.spacing_from_affine(affine)
     codes = [index[n] for n in VESSELS[kind]]
     if not (volume == codes[0]).any() or not (volume == codes[1]).any():
@@ -172,11 +211,14 @@ def vessel(volume, index, ct, affine, kind, muscle, geometry=False):
     other = [index[n] for n in VESSELS["artery" if kind == "vein" else "vein"]]
     blocked = (vol > 0) & ~np.isin(vol, codes)
     blocked |= ndi.distance_transform_edt(~np.isin(vol, other), sampling=spacing) <= WIDEN_MM
-    blocked |= spine(vol, index, spacing)
+    blocked |= excluded_spine(vol, index, spacing, bone_mm, full_disc)
     blocked &= ~union
     smooth = ndi.gaussian_filter(data.astype(np.float32), [SMOOTH_MM / s for s in spacing])
     thresholds = {"ct": (level + muscle) / 2, "strict": muscle + STRICT * (level - muscle)}
-    both = profile(np.asarray(kept["xyz"], float), union.astype(np.float32), smooth, blocked.astype(np.float32), aff, thresholds)
+    limit = limit_below(data, np.isin(vol, spine_codes(index)), level, muscle) if below_bone else np.inf
+    both = profile(np.asarray(kept["xyz"], float), union.astype(np.float32), smooth, blocked.astype(np.float32), aff, thresholds, limit)
+    if np.isfinite(limit):
+        out["limit_hu"] = limit
     out.update(state="measured", threshold_hu=thresholds["ct"], strict_hu=thresholds["strict"], s_mm=kept["s_mm"], label=kept["label"], d_mm=kept["d_mm"])
     for source, values in both.items():
         for k, width in enumerate(WIDTHS):
@@ -227,7 +269,7 @@ def compare(record, width="area", source="ct"):
 
 
 def worker(task):
-    row, root = task
+    row, root, settings = task
     started, record = time.time(), {k: row[k] for k in ("cohort", "case", "participant")}
     try:
         folder = pathlib.Path(root) / row["cohort"] / row["case"]
@@ -238,7 +280,7 @@ def worker(task):
         muscle = np.isin(volume, [index["iliopsoas_left"], index["iliopsoas_right"]])
         level = float(np.median(ct.data[muscle])) if muscle.any() else np.nan
         for kind in VESSELS:
-            record[kind] = vessel(volume, index, ct.data, np.asarray(image.affine, float), kind, level)
+            record[kind] = vessel(volume, index, ct.data, np.asarray(image.affine, float), kind, level, **settings)
         record["status"] = "ok"
     except Exception as error:   # kept by case and counted; never hidden
         record.update(status="failed", error=f"{type(error).__name__}: {error}", trace=traceback.format_exc()[-1500:])
@@ -254,10 +296,13 @@ def main(argv=None):
     parser.add_argument("--shard", type=int, default=0)
     parser.add_argument("--shards", type=int, default=1)
     parser.add_argument("--limit", type=int, default=0)
+    parser.add_argument("--bone-mm", type=float, default=0.0)
+    parser.add_argument("--below-bone", action="store_true")
+    parser.add_argument("--full-disc", action="store_true")
     args = parser.parse_args(argv)
     rows, failed = json.load(open(args.manifest))[args.shard::args.shards][: args.limit or None], 0
     with open(args.out + ".partial", "w") as stream, ProcessPoolExecutor(args.workers) as pool:
-        for record in pool.map(worker, [(r, args.grid_root) for r in rows]):
+        for record in pool.map(worker, [(r, args.grid_root, {"bone_mm": args.bone_mm, "below_bone": args.below_bone, "full_disc": args.full_disc}) for r in rows]):
             failed += record["status"] != "ok"
             stream.write(json.dumps(record) + "\n")
             stream.flush()

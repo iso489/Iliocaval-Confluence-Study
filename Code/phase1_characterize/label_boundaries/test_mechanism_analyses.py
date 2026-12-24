@@ -209,6 +209,8 @@ def test_the_lumen_table_counts_a_mask_that_is_narrow_where_the_ct_is_not():
     assert get("vein", "meaningful error of the mask against the CT").pct == 100
     assert get("vein", "narrowing on the mask")["median"] == pytest.approx(100 * 8 / 12)
     assert get("vein", "narrowing on the CT, same point")["median"] == 0
+    # the share of each cohort in the comparison: the narrowest point on the CT is known in all 19 veins of the one cohort here
+    assert (get("vein", "examinations of AMOS among those with a narrowest point on the CT").events, get("vein", "examinations of AMOS among those with a narrowest point on the CT").n) == (19, 19)
     assert get("vein", "above 50 percent on the mask, 50 percent or less on the CT").pct == 100
     assert get("vein", "CT minus mask, farther along")["median"] == pytest.approx(0.5)
     local = pick(table, vessel="vein", width="largest circle at the path", quantity="no result on the CT at the narrowest point")

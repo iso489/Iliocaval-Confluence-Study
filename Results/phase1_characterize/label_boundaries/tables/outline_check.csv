@@ -1,0 +1,37 @@
+vessel,threshold,quantity,value
+vein,midpoint,examinations,7.0
+vein,midpoint,measured with one outline only,0.0
+vein,midpoint,"narrowing, first outline",14.583333333333337
+vein,midpoint,"narrowing, second outline",16.85393258426966
+vein,midpoint,median change,2.270599250936323
+vein,midpoint,largest change,9.605662285136507
+vein,midpoint,"narrowed above 50 percent, first outline",1.0
+vein,midpoint,"narrowed above 50 percent, second outline",1.0
+vein,midpoint,changed side of 50 percent,0.0
+vein,strict,examinations,7.0
+vein,strict,measured with one outline only,0.0
+vein,strict,"narrowing, first outline",24.731182795698924
+vein,strict,"narrowing, second outline",24.786324786324787
+vein,strict,median change,0.0
+vein,strict,largest change,8.569545154911005
+vein,strict,"narrowed above 50 percent, first outline",1.0
+vein,strict,"narrowed above 50 percent, second outline",1.0
+vein,strict,changed side of 50 percent,0.0
+artery,midpoint,examinations,7.0
+artery,midpoint,measured with one outline only,0.0
+artery,midpoint,"narrowing, first outline",0.0
+artery,midpoint,"narrowing, second outline",0.0
+artery,midpoint,median change,0.0
+artery,midpoint,largest change,7.707707707707712
+artery,midpoint,"narrowed above 50 percent, first outline",0.0
+artery,midpoint,"narrowed above 50 percent, second outline",0.0
+artery,midpoint,changed side of 50 percent,0.0
+artery,strict,examinations,7.0
+artery,strict,measured with one outline only,0.0
+artery,strict,"narrowing, first outline",0.0
+artery,strict,"narrowing, second outline",0.0
+artery,strict,median change,0.0
+artery,strict,largest change,6.818181818181824
+artery,strict,"narrowed above 50 percent, first outline",1.0
+artery,strict,"narrowed above 50 percent, second outline",1.0
+artery,strict,changed side of 50 percent,0.0

@@ -109,3 +109,40 @@ def test_the_paired_median_equals_the_signed_rank_test_without_clusters_and_drop
     d = pd.DataFrame({"cohort": "A", "participant": [f"p{i}" for i in range(320)], "x": x})
     reference = wilcoxon(x[x != 0], method="approx", correction=False).pvalue
     assert RS.paired_median(d, "x", n_boot=50)["p"] == pytest.approx(reference, rel=0.02)
+
+
+def _paired_and_grouped():
+    rng = np.random.default_rng(5)
+    d = pd.DataFrame({"cohort": np.repeat(["A", "B"], 150), "participant": [f"p{k // 2}" for k in range(300)], "x": rng.normal(0.2, 1, 300)})
+    before = rng.random(300) < 0.4
+    return d.assign(before=before, after=before ^ (rng.random(300) < 0.2), group=rng.random(300) < 0.5)
+
+
+def test_the_statistic_of_every_test_gives_its_p_value_and_the_sign_of_the_change():
+    d = _paired_and_grouped()
+    paired = RS.change(d, d.before, d.after, 50, statistic=True)
+    rank = RS.paired_median(d, "x", 50, statistic=True)
+    groups = RS.median_difference(d, "x", "group", 50, statistic=True)
+    model = RS.rate_difference(d, d.before, d.group, 50, statistic=True)
+    assert [r["test"] for r in (paired, rank, groups, model)] == ["chi2", "z", "t", "z"]
+    assert paired["df"] == 1 and paired["p"] == pytest.approx(sps.chi2.sf(paired["statistic"], 1))
+    assert groups["df"] == d.participant.nunique() - 1 and groups["p"] == pytest.approx(2 * sps.t.sf(abs(groups["statistic"]), groups["df"]))
+    for r in (rank, model):
+        assert np.isnan(r["df"]) and r["p"] == pytest.approx(2 * sps.norm.sf(abs(r["statistic"])))
+    assert rank["statistic"] > 0 > RS.paired_median(d.assign(x=-d.x), "x", 50, statistic=True)["statistic"]
+    assert np.sign(groups["statistic"]) == -np.sign(RS.median_difference(d.assign(group=~d.group), "x", "group", 50, statistic=True)["statistic"])
+    assert np.sign(model["statistic"]) == np.sign(np.log(model["odds_ratio"]))
+
+
+def test_without_asking_for_the_statistic_the_results_keep_their_columns():
+    d = _paired_and_grouped()
+    for r, s in ((RS.change(d, d.before, d.after, 50), RS.change(d, d.before, d.after, 50, statistic=True)), (RS.paired_median(d, "x", 50), RS.paired_median(d, "x", 50, statistic=True)),
+                 (RS.median_difference(d, "x", "group", 50), RS.median_difference(d, "x", "group", 50, statistic=True)), (RS.rate_difference(d, d.before, d.group, 50), RS.rate_difference(d, d.before, d.group, 50, statistic=True))):
+        assert set(s) - set(r) == {"test", "statistic", "df"} and all(r[k] == s[k] for k in r)
+
+
+def test_one_examination_per_participant_gives_the_plain_mcnemar_statistic():
+    before = np.r_[np.zeros(12), np.ones(5), np.zeros(50)]
+    after = np.r_[np.ones(12), np.zeros(5), np.zeros(50)]
+    d = pd.DataFrame({"cohort": "A", "participant": np.arange(67)})
+    assert RS.change(d, before, after, 50, statistic=True)["statistic"] == pytest.approx((12 - 5) ** 2 / 17)

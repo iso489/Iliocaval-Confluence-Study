@@ -366,6 +366,8 @@ def lumen(m, records):
             whole = ok[ok.ct_minimum_mm.notna()].reset_index(drop=True)
             add("narrowing on the CT, its own narrowest point", RS.median(whole, "ct_narrowing_pct"))
             add("narrowing above 50 percent on the CT, its own narrowest point", RS.rate(whole, whole.ct_narrowing_pct > 50))
+            for cohort in sorted(whole.cohort.unique()):
+                add(f"examinations of {cohort} among those with a narrowest point on the CT", {"events": int(whole.cohort.eq(cohort).sum()), "n": len(whole), "pct": 100 * float(whole.cohort.eq(cohort).mean())})
             severe, wide = whole[whole.mask_narrowing_pct > 50].reset_index(drop=True), whole[whole.mask_narrowing_pct <= 50].reset_index(drop=True)
             if len(severe) >= 10:
                 add("above 50 percent on the mask, 50 percent or less on the CT, its own narrowest point", RS.rate(severe, severe.ct_narrowing_pct <= 50))

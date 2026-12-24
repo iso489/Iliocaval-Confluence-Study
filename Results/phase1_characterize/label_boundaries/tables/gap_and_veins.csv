@@ -1,0 +1,6 @@
+quantity,n,median,q1,q3
+"gap, HU",167,123.5,112,136.5
+"darker vein, HU",167,113,106,124
+"brighter vein, HU",167,124,114,136
+"gap minus the darker vein, HU",167,10,1,18.75
+"gap minus the brighter vein, HU",167,1,-8,9

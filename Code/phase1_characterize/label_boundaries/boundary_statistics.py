@@ -34,21 +34,32 @@ def rate(frame, value, n_boot=N_BOOT, wilson=True):
     return out
 
 
-def change(frame, before, after, n_boot=N_BOOT):
+def tested(result, name, statistic, df, p, keep):
+    """The P value and, if asked for, the statistic it comes from: chi2, t (with degrees of freedom), or z."""
+    return {**result, "p": p, **({"test": name, "statistic": float(statistic), "df": df} if keep else {})}
+
+
+def change(frame, before, after, n_boot=N_BOOT, statistic=False):
     """Paired change after minus before in percentage points, with the clustered McNemar P value."""
     before, after = np.asarray(before, float), np.asarray(after, float)
     out = rate(frame, after - before, n_boot, wilson=False)
     if (after == before).all():
         out.update(lo=float("nan"), hi=float("nan"), method="not_estimable")
     out.update(before=100 * before.mean(), after=100 * after.mean(), gained=int((after > before).sum()),
-               lost=int((after < before).sum()), p=clustered_mcnemar(frame.participant, before, after))
-    return out
+               lost=int((after < before).sum()))
+    return tested(out, "chi2", *mcnemar_test(frame.participant, before, after), statistic)
 
 
 def clustered_mcnemar(participants, before, after):
+    return mcnemar_test(participants, before, after)[-1]
+
+
+def mcnemar_test(participants, before, after):
+    """Chi-squared statistic of the clustered McNemar test, its degrees of freedom, and the P value."""
     d = pd.Series(np.asarray(after, float) - np.asarray(before, float)).groupby(np.asarray(participants)).mean()
     total = float((d ** 2).sum())
-    return float(sps.chi2.sf(d.sum() ** 2 / total, 1)) if total else float("nan")
+    value = float(d.sum() ** 2 / total) if total else float("nan")
+    return value, 1, float(sps.chi2.sf(value, 1))
 
 
 def weighted_quantiles(values, weights, q):
@@ -86,17 +97,18 @@ def median(frame, column, n_boot=2000, q=0.5):
             "q3": float(np.quantile(v, 0.75)), "lo": float(lo), "hi": float(hi)}
 
 
-def paired_median(frame, column, n_boot=2000):
+def paired_median(frame, column, n_boot=2000, statistic=False):
     """Median of a paired difference with a participant-clustered signed-rank P value (zeros dropped)."""
     out = median(frame, column, n_boot)
     d = frame[frame[column].notna() & frame[column].ne(0)]
     signed = np.sign(d[column].to_numpy(float)) * sps.rankdata(d[column].abs())
     total = pd.Series(signed).groupby(d.participant.to_numpy()).sum()
     spread = float((total ** 2).sum())
-    return {**out, "p": float(2 * sps.norm.sf(abs(total.sum()) / spread ** .5)) if spread else float("nan")}
+    z = float(total.sum() / spread ** .5) if spread else float("nan")
+    return tested(out, "z", z, float("nan"), float(2 * sps.norm.sf(abs(z))), statistic)
 
 
-def median_difference(frame, column, group, n_boot=2000):
+def median_difference(frame, column, group, n_boot=2000, statistic=False):
     """Median in the group minus median outside it, resampled together, and a clustered rank-sum P value."""
     d = frame[frame[column].notna()].reset_index(drop=True)
     g = d[group].to_numpy(bool)
@@ -104,13 +116,18 @@ def median_difference(frame, column, group, n_boot=2000):
     w = participant_weights(d, n_boot)
     boot = weighted_quantiles(v[g], w[:, g], 0.5) - weighted_quantiles(v[~g], w[:, ~g], 0.5)
     lo, hi = np.quantile(boot, [0.025, 0.975])
-    return {"n_in": int(g.sum()), "n_out": int((~g).sum()), "median_in": float(np.median(v[g])),
-            "median_out": float(np.median(v[~g])), "difference": float(np.median(v[g]) - np.median(v[~g])),
-            "lo": float(lo), "hi": float(hi), "p": clustered_ranksum(v, g, d.participant)}
+    out = {"n_in": int(g.sum()), "n_out": int((~g).sum()), "median_in": float(np.median(v[g])),
+           "median_out": float(np.median(v[~g])), "difference": float(np.median(v[g]) - np.median(v[~g])),
+           "lo": float(lo), "hi": float(hi)}
+    return tested(out, "t", *ranksum_test(v, g, d.participant), statistic)
 
 
 def clustered_ranksum(values, group, participants):
-    """Regression of the midranks on group with a participant-clustered sandwich (CR1) standard error."""
+    return ranksum_test(values, group, participants)[-1]
+
+
+def ranksum_test(values, group, participants):
+    """Regression of the midranks on group with a participant-clustered sandwich (CR1) standard error: t, its degrees of freedom, and P."""
     y = sps.rankdata(values)
     x = np.column_stack([np.ones(len(y)), np.asarray(group, float)])
     bread = np.linalg.inv(x.T @ x)
@@ -118,10 +135,11 @@ def clustered_ranksum(values, group, participants):
     score = pd.DataFrame(x * (y - x @ beta)[:, None]).groupby(np.asarray(participants)).sum().to_numpy()
     k, n = len(score), len(y)
     cover = bread @ (score.T @ score) @ bread * k / (k - 1) * (n - 1) / (n - 2)
-    return float(2 * sps.t.sf(abs(beta[1]) / np.sqrt(cover[1, 1]), k - 1))
+    t = float(beta[1] / np.sqrt(cover[1, 1]))
+    return t, k - 1, float(2 * sps.t.sf(abs(t), k - 1))
 
 
-def rate_difference(frame, value, group, n_boot=N_BOOT):
+def rate_difference(frame, value, group, n_boot=N_BOOT, statistic=False):
     """Rate in the group minus the rate outside it, in points, standardized over cohorts.
 
     Each cohort's difference is weighted by its number of examinations, so case mix between cohorts does
@@ -142,9 +160,10 @@ def rate_difference(frame, value, group, n_boot=N_BOOT):
     empty = np.isnan(total)  # a resample in which one cohort has nobody on one side has no difference
     lo, hi = np.quantile(total[~empty], [0.025, 0.975]) if empty.mean() <= 0.01 else (np.nan, np.nan)  # else no interval
     odds = np.exp([fit.params["group"], *fit.conf_int().loc["group"]])
-    return {"n_in": int(g.sum()), "n_out": int((~g).sum()), "pct_in": 100 * v[g].mean(), "pct_out": 100 * v[~g].mean(),
-            "difference": 100 * point, "lo": 100 * lo, "hi": 100 * hi, "odds_ratio": float(odds[0]),
-            "or_lo": float(odds[1]), "or_hi": float(odds[2]), "p": float(fit.pvalues["group"])}
+    out = {"n_in": int(g.sum()), "n_out": int((~g).sum()), "pct_in": 100 * v[g].mean(), "pct_out": 100 * v[~g].mean(),
+           "difference": 100 * point, "lo": 100 * lo, "hi": 100 * hi, "odds_ratio": float(odds[0]),
+           "or_lo": float(odds[1]), "or_hi": float(odds[2])}
+    return tested(out, "z", fit.tvalues["group"], float("nan"), float(fit.pvalues["group"]), statistic)
 
 
 def holm(p_values):

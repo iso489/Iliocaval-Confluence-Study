@@ -36,7 +36,7 @@ KINDS = (("joined by the export", "Joined by the export"), ("connected on both g
 WIDTHS = ("Not joined", "Under 50%", "50 to under 80%", "80% or more")
 CONTACTS = ("joined by faces", "joined by edges, not by faces", "joined by corners only", "disconnected")
 PLACES = ("narrowest point of the mask", "along the vessel, beyond the junction")
-CHANGES = {"disconnected": "Not joined", "narrowed by more than 50 percent": "Narrowing above 50%", "without a usable measurement": "No path, no diameter, or above 50%"}
+CHANGES = {"disconnected": "Not joined", "without a usable measurement": "No path, no diameter, or above 50%"}
 OUTCOMES = ("Label absent", "No path", "No distal diameter", "Narrowing above 50%", "Narrowing of 50% or less")
 JUNCTION_NAMES = {"inferior_vena_cava": "Inferior vena cava", "iliac_vena_left": "left iliac vein", "iliac_vena_right": "right iliac vein", "iliac_artery_left": "left common iliac artery",
                   "iliac_artery_right": "right common iliac artery", "superior_vena_cava": "Superior vena cava", "brachiocephalic_vein_left": "left brachiocephalic vein",
@@ -312,6 +312,19 @@ class Data:
                              for (_, label), v, a in zip(NETWORKS[1:], (0, n, 0, half), (0, 0, n, n - half))])
 
     def panel_6f(self):
+        """In the held-out CTs: how many training labels had a gap, and how many predictions have one, for five junctions, four networks and two trainings."""
+        d = self.table("training_shares")
+        d = d[d.group.eq("held-out CTs") & d.quantity.eq("open")]
+        return pd.DataFrame({"junction": [junction_name(j.split(" to ")) for j in d.junction], "network": d.arm.map(dict(NETWORKS)), "training": d.training.astype(int), "training_labels_with_a_gap": d.labels_events.astype(int),
+                             "training_labels": d.labels_n.astype(int), "training_labels_pct": d.labels_pct, "predictions_with_a_gap": d.events.astype(int), "predictions": d.n.astype(int), "predictions_pct": d.pct,
+                             "lo": d.lo, "hi": d.hi}).reset_index(drop=True)
+
+    def panel_6g(self):
+        """The narrowing from front to back of the vessels that were also measured on the CT, on the CT and on the mask of every network."""
+        d = self.table("same_vessels_points")
+        return d.assign(vessel=d.vessel.map({"left_vein": VESSELS[0], "left_artery": VESSELS[3]}), source=d.source.replace(dict(NETWORKS)))[["vessel", "source", "training", *KEY, "no_path", "narrowing_pct"]].reset_index(drop=True)
+
+    def panel_dice(self):
         """In the held-out CTs: the Dice score of the label that was cut, and the share of CTs in which its junction is joined."""
         rows = []
         for training, name in ((1, "experiment"), (2, "experiment_repeat")):
@@ -431,7 +444,7 @@ def check(data):
             same(f"5d {a} to {b}", q.get((a, b), 0), (w.annotation.eq(a) & w.prediction.eq(b)).sum())
     near, far = data.distances_5f()
     for name, v, quantity in (("same CT", near, "same CT"), ("another CT", far, "annotation of another CT")):
-        r = data.one("paired_origin", junction="left iliac vein", quantity=f"difference in height of the two gaps, measured from the end of the aorta, mm: {quantity}")
+        r = data.one("paired_origin", junction="left iliac vein", group="gap in both", quantity=f"difference in height of the two gaps, measured from the end of the aorta, mm: {quantity}")
         if name == "same CT":
             same("5f same CT", np.median(v), r.value, 3)
         elif not r.lo <= np.median(v) <= r.hi:
@@ -441,11 +454,17 @@ def check(data):
         r = data.one("scores", group="disconnected", quantity=f"mean {key} score in the gap, percent")
         same(f"5g {key} median", 100 * d[f"{key}_score"].median(), r["median"], 3)
         same("5g n", len(d), r.n)
-    d = data.panel("6c_changes")
-    whole = data.panel("6d")
-    for r in d[d.outcome.eq(CHANGES["narrowed by more than 50 percent"])].itertuples():
-        a, b = (100 * whole[whole.network.eq(k) & whole.training.eq(r.training) & whole.vessel.eq(r.vessel)].outcome.eq(OUTCOMES[3]).mean() for k in (r.network, "Joined labels"))
-        same(f"6c {r.network} {r.training} {r.vessel}", r.change_points, a - b, 4)
+    whole, counted = data.panel("6d"), {CHANGES["disconnected"]: OUTCOMES[1:2], CHANGES["without a usable measurement"]: OUTCOMES[:4]}
+    for r in data.panel("6c_changes").itertuples():
+        a, b = (100 * whole[whole.network.eq(k) & whole.training.eq(r.training) & whole.vessel.eq(r.vessel)].outcome.isin(counted[r.outcome]).mean() for k in (r.network, "Joined labels"))
+        same(f"6c {r.outcome} {r.network} {r.training} {r.vessel}", r.change_points, a - b, 4)
+    d = data.panel("6g")
+    where = data.table("same_vessels")
+    for r in where[where.width.eq("front to back")].itertuples():
+        q = d[d.vessel.eq({"left_vein": VESSELS[0], "left_artery": VESSELS[3]}[r.vessel]) & d.source.eq(dict(NETWORKS).get(r.source, r.source)) & d.training.eq(r.training)]
+        same(f"6g {r.vessel} {r.source} {r.training} no path", q.no_path.sum(), r.no_path)
+        if r.measured:
+            same(f"6g {r.vessel} {r.source} {r.training} median", q.narrowing_pct.median(), r.median, 4)
     d = data.panel("5d")
     for source, part in d.groupby("labels"):
         for name, rule in MA.WIDTHS:

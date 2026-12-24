@@ -164,8 +164,59 @@ def test_the_mixed_labels_were_cut_at_one_vessel_in_each_training_ct(data):
     assert d.loc["Joined labels", ["veins_cut", "arteries_cut"]].sum() == 0
 
 
-def test_overlap_and_junction_come_from_the_same_held_out_cts(data):
+def test_the_share_of_cut_training_labels_is_drawn_against_the_predictions(data):
     d = data.panel("6f")
+    assert len(d) == 40 and d.junction.nunique() == 5 and (d.groupby(["junction", "network", "training"]).size() == 1).all()
+    assert np.allclose(d.training_labels_pct, 100 * d.training_labels_with_a_gap / d.training_labels) and np.allclose(d.predictions_pct, 100 * d.predictions_with_a_gap / d.predictions)
+    for training, name in ((1, "experiment"), (2, "experiment_repeat")):                # the predictions are those of the table of the experiment
+        t = data.table(name)
+        t = t[t.group.eq("held-out CTs") & t.quantity.eq("open") & t.arm.isin(["intact", "vein", "others", "half"])]
+        assert len(t) == 20 and sorted(zip(t.events, t.n)) == sorted(zip(*(d[d.training.eq(training)][k] for k in ("predictions_with_a_gap", "predictions"))))
+    whole = d[d.training_labels_pct.eq(100)]
+    assert len(whole) == 10 and whole.predictions_pct.eq(100).all() and d[d.training_labels_pct.eq(0)].predictions_pct.max() < 3
+
+
+def test_the_vessels_of_the_ct_comparison_are_the_same_in_every_row(data):
+    d, t = data.panel("6g"), data.table("same_vessels")
+    assert d.groupby(["vessel", "source", "training"]).size().unstack("vessel").apply(lambda c: c.nunique()).eq(1).all()      # 43 veins and 66 arteries in each
+    for _, part in d.groupby("vessel"):
+        assert part.groupby(["source", "training"]).apply(lambda q: tuple(sorted(zip(q.cohort, q.case))), include_groups=False).nunique() == 1
+    t = t[t.width.eq("front to back")]
+    names = dict(FD.NETWORKS)
+    for r in t.itertuples():
+        q = d[d.vessel.eq({"left_vein": "Left iliac vein", "left_artery": "Left common iliac artery"}[r.vessel]) & d.source.eq(names.get(r.source, r.source)) & d.training.eq(r.training)]
+        assert (len(q), q.no_path.sum(), q.narrowing_pct.notna().sum()) == (r.n, r.no_path, r.measured)
+        assert np.isnan(r.median) or np.isclose(q.narrowing_pct.median(), r.median)
+
+
+def test_every_outcome_of_the_paired_changes_counts_all_examinations(data):
+    d = data.panel("6c_changes")
+    assert d.outcome.drop_duplicates().tolist() == ["Not joined", "No path, no diameter, or above 50%"] and d.n.eq(300).all()      # a share of narrowed vessels falls when more have no path
+
+
+def test_every_network_is_drawn_for_both_outcomes_and_both_trainings(data):
+    d = data.panel("6c_changes")
+    assert len(d) == 24
+    for _, q in d.groupby(["outcome", "vessel", "training"]):
+        assert sorted(q.network) == ["Artery cut", "Mixed labels", "Vein cut"]
+
+
+def test_mask_and_ct_differ_along_the_vein_as_the_results_say(data):
+    """The mask stays about 2 mm narrower for 25 mm below the end of the caval label, and farther away the medians differ by at most 1 mm."""
+    d = data.table("paired_profile")                                                            # the figure is compared with this table when it is drawn
+    d = d[d.vessel.eq("vein") & d.group.eq("midpoint threshold") & d.quantity.eq("mask minus CT, mm, median")].set_index("position").value.sort_index()
+    below, away = d.loc[5:25], d[(d.index <= -10) | (d.index >= 30)]
+    assert len(below) == 5 and below.between(-3.5, -1.5).all() and np.isclose(below.median(), -2) and len(away) == 8 and away.abs().max() <= 1
+    assert d.loc[0] < 3 * below.median()                                                        # the notch itself
+
+
+def test_every_chart_of_the_source_data_states_its_question_and_test():
+    charts = {name for name, _ in SD.CONTENTS if name.startswith("Fig.") and ", " not in name} - {"Fig. 6a"}          # 6a holds numbers of training CTs, not results
+    assert [r[0] for r in SD.RESULTS] == [name for name, _ in SD.CONTENTS if name in charts] and all(len(r) == 6 and all(r) for r in SD.RESULTS)
+
+
+def test_overlap_and_junction_come_from_the_same_held_out_cts(data):
+    d = data.panel("dice")
     assert len(d) == 16 and (d.joined <= d.n).all() and (d.n <= d.dice_n).all()
     cut = d[(d.network.eq("Vein cut") & d.vessel.eq("Left iliac vein")) | (d.network.eq("Artery cut") & d.vessel.eq("Left common iliac artery"))]
     assert len(cut) == 4 and cut.joined.eq(0).all() and cut.dice_median.min() > 0.95          # the overlap does not show the cut

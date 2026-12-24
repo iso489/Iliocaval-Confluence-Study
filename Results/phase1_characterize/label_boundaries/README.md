@@ -36,7 +36,6 @@ sex, scanner, and series descriptions of single participants are left out. The s
 | `connectivity.csv`, `crosstab.csv` | the three classes on both grids | `supporting.py` |
 | `controls.csv` | the same diameter measurement in the left iliac artery and the right iliac vein | `supporting.py` |
 | `outcomes.csv` | the change of every main result from the native to the inference grid in the same examinations, and the narrowing by subgroup | `outcomes.py` |
-| `outcomes.csv` | the change of every main result from the native to the inference grid in the same examinations, and the narrowing by subgroup | `outcomes.py` |
 | `other_confluences.csv` | the same diameter measurement at five junctions of the chest and neck, in the cohorts, in the released CTs and with version 3.0.1, and paired with the left iliac vein | `confluence_tables.py` |
 | `cohort.csv`, `characteristics.csv` | the cohorts, and disconnection by sex, age, and interval | `supporting.py` |
 | `phase.csv`, `phase_agreement.csv` | contrast phase, estimated and recorded | `supporting.py` |
@@ -61,14 +60,11 @@ sex, scanner, and series descriptions of single participants are left out. The s
 | `paired_training.csv`, `paired_cuts.csv` | the outcome of every examination for each network of the experiment, for each training, and what the cuts removed from the training labels | `paired_analyses.py` |
 | `paired_cohort.csv` | equal weight for each participant or cohort, limits for examinations without a label, the relation with attenuation, and the classes under version 3.0.1 and VISTA3D | `paired_analyses.py` |
 | `paired_masks.csv`, `paired_offsets.csv` | the contact between voxels that a connection needs, the contact area, and masks sampled from 16 starts against the share expected from the length of the gap | `paired_analyses.py` |
-| `phantom_measures.csv`, `phantom_measures_scenes.csv` | error of the measures on synthetic tubes of known width, narrowing, and gap, as a summary and by tube | `phantom_measures.py` |
-| `attenuation_line.csv` | CT attenuation along the line between the nearest voxels of the two labels, in the two examples of a figure | `make_figures.py` |
-| `paired_width.csv`, `paired_profile.csv` | mask against CT in the same vessels: the percentage narrowed by more than each value, limits of agreement at five places, and the difference along the vessel with a band for all positions together | `paired_analyses.py` |
-| `paired_origin.csv` | annotation against prediction of the same CT: odds ratios, standardized risks, and the size and height of the gap | `paired_analyses.py` |
-| `paired_junctions.csv` | the rank correlation over the 21 junctions with participants or parts of the body resampled, and with other limits on label size and scan end | `paired_analyses.py` |
-| `paired_training.csv`, `paired_cuts.csv` | the outcome of every examination for each network of the experiment, for each training, and what the cuts removed from the training labels | `paired_analyses.py` |
-| `paired_cohort.csv` | equal weight for each participant or cohort, limits for examinations without a label, the relation with attenuation, and the classes under version 3.0.1 and VISTA3D | `paired_analyses.py` |
-| `paired_masks.csv`, `paired_offsets.csv` | the contact between voxels that a connection needs, the contact area, and masks sampled from 16 starts against the share expected from the length of the gap | `paired_analyses.py` |
+| `training_shares.csv` | networks of the experiment: the share of the training labels with a gap and the share of the predictions with a gap, at five junctions, in the held-out CTs and in the cohorts | `experiment_further.py` |
+| `same_vessels.csv` | the vessels that were measured on the CT and segmented by the networks: narrowing on the CT, on the mask of TotalSegmentator (`total`), and on the mask of each network. One row per vessel is in `cases/same_vessels_points.csv` | `experiment_further.py` |
+| `gap_contrast.csv`, `gap_and_veins.csv` | gaps by the difference in attenuation between vein and muscle, and the attenuation in the gap beside that of the two veins | `experiment_further.py` |
+| `loss_optimum.csv` | the score that minimizes the training loss when only a share of the labels assigns a voxel to a vessel, for the settings of both networks | `loss_optimum.py` |
+| `outline_check.csv` | the narrowing on the CT in seven examinations with two outlines of the lumen, without and with the exclusions beside the spine | `outline_check.py` |
 | `phantom_measures.csv`, `phantom_measures_scenes.csv` | error of the measures on synthetic tubes of known width, narrowing, and gap, as a summary and by tube | `phantom_measures.py` |
 | `attenuation_line.csv` | CT attenuation along the line between the nearest voxels of the two labels, in the two examples of a figure | `make_figures.py` |
 | `reference_measurement.csv`, `flare.csv` | the diameter with the vena cava labels of AMOS and FLARE22 | `network_analyses.py`, `mechanism_analyses.py` |
@@ -110,6 +106,9 @@ python $C/paired_analyses.py --topic cohort --examinations $D/cases/examinations
 python $C/paired_analyses.py --topic masks --examinations $D/cases/examinations.csv.gz --grids $R/mask_grids.jsonl --out out
 python $C/paired_analyses.py --topic offsets --examinations $D/cases/examinations.csv.gz --offsets $R/mask_offsets.jsonl --out out
 python $C/paired_analyses.py --topic cuts --examinations $D/cases/examinations.csv.gz --cuts $R/experiment/cut_sizes.jsonl --out out
+python $C/experiment_further.py tables --examinations $D/cases/examinations.csv.gz --lumen $R/ct_lumen.jsonl --cuts $R/experiment/cuts.jsonl --results $D/tables/experiment.csv $D/tables/experiment_repeat.csv --diameters $R/experiment/diameters_first_training.jsonl $R/experiment/diameters_second_training.jsonl --fronts $R/experiment/widths_first_training.jsonl $R/experiment/widths_second_training.jsonl --out out
+python $C/loss_optimum.py --cuts $D/tables/paired_cuts.csv --out out/loss_optimum.csv
+python $C/outline_check.py --first $R/ct_lumen_seven.jsonl --second $R/ct_lumen_seven_beside_the_spine.jsonl --out out/outline_check.csv
 python $C/phantom_measures.py --out out/phantom_measures.csv
 python $C/source_data.py --places $C/places.json --out out/Source_Data.xlsx
 ```
@@ -118,7 +117,8 @@ The last command writes the source data of the figures, one sheet per panel. It 
 single examinations with the summary tables, and stops if one differs.
 
 `cases/experiment_cases.json` lists the training and the held-out CTs of the experiment, and `records/experiment/cuts.jsonl` the junctions
-of each CT before and after the cuts. `records/experiment/cut_sizes.jsonl` holds the volume that each cut removed. The trained networks and their predicted label maps are not included.
+of each CT before and after the cuts. `records/experiment/cut_sizes.jsonl` holds the volume that each cut removed. `records/experiment/widths_*_training.jsonl` hold the
+narrowing from front to back on the predicted labels, in the examinations in which the vessel was measured on the CT. The trained networks and their predicted label maps are not included.
 
 `review_analyses.py` gives, with these inputs, all topics of `review.csv` except `chance`, which needs the centerlines of step 1, and `collections`, which needs the
 table of `acquisition_table.py`. The records behind `label_frequency.csv` are parts of label maps and are not included.

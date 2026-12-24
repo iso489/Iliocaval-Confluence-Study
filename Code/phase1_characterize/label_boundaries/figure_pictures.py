@@ -305,11 +305,16 @@ def outline(ax, region, color, lw=1.0, **k):
         ax.add_collection(LineCollection(segments, colors=color, linewidths=lw, capstyle="projecting", **k))
 
 
-def straight(case, kind, before=30.0, after=60.0, half=15.0, step=0.25, sections=False):
+CLEAR_OF_THE_SPINE = CL.CLEAR_OF_THE_SPINE
+
+
+def straight(case, kind, before=30.0, after=60.0, half=15.0, step=0.25, sections=False, outline=None):
     """The CT along one vessel with its path made straight: the front of the body is up, the trunk is on the left.
 
     With `sections`, the planes across the path 20 mm above the end of the label of the trunk, at the narrowest point of
-    the mask near the junction, and at the first place beyond it that has the distal width, are returned as well.
+    the mask near the junction, and at the first place beyond it that has the distal width, are returned as well. Of the
+    region above the threshold, they hold the piece that is measured ("strict") and the part of it that is drawn ("shown",
+    see within_reach). `outline` are settings of ct_lumen.vessel.
     Returns the picture (HU), its scale, the edges of the mask and of the lumen on the CT along the front-to-back line
     through the path, and the record of ct_lumen.py. Position 0 is the end of the label of the trunk."""
     image = nib.load(str(case.folder / "native_multilabel.nii.gz"))
@@ -317,7 +322,8 @@ def straight(case, kind, before=30.0, after=60.0, half=15.0, step=0.25, sections
     if volume.shape != case.ct.data.shape or not np.allclose(affine, case.ct.affine, atol=1e-3):
         raise ValueError("the CT and the native label map do not share a grid")
     muscle = float(np.median(case.ct.data[np.isin(volume, [index["iliopsoas_left"], index["iliopsoas_right"]])]))
-    record = CL.vessel(volume, index, case.ct.data, affine, kind, muscle, geometry=True)
+    outline = outline or {}
+    record = CL.vessel(volume, index, case.ct.data, affine, kind, muscle, geometry=True, **outline)
     if record["state"] != "measured":
         raise ValueError(f"{case.folder.name}, {kind}: {record['state']}")
     s, line, label = np.asarray(record["s_mm"]), np.asarray(record["xyz"]), np.asarray(record["label"])
@@ -339,7 +345,7 @@ def straight(case, kind, before=30.0, after=60.0, half=15.0, step=0.25, sections
     vol, aff, u = volume[box], EM2.crop_affine(affine, box), union[box]
     blocked = (vol > 0) & ~u
     blocked |= ndi.distance_transform_edt(~np.isin(vol, other), sampling=spacing) <= CL.WIDEN_MM
-    blocked |= CL.spine(vol, index, spacing)
+    blocked |= CL.excluded_spine(vol, index, spacing, outline.get("bone_mm", 0.0), outline.get("full_disc", False))
     blocked &= ~u
     smooth = ndi.gaussian_filter(case.ct.data[box].astype(np.float32), [CL.SMOOTH_MM / v for v in spacing])
     u, blocked = u.astype(np.float32), blocked.astype(np.float32)
@@ -348,12 +354,16 @@ def straight(case, kind, before=30.0, after=60.0, half=15.0, step=0.25, sections
         ijk, shape = EM2.index_of(plane.reshape(-1, 3), aff).T, plane.shape[:2]
         read = lambda field, fill: ndi.map_coordinates(field, ijk, order=1, mode="constant", cval=fill).reshape(shape)  # noqa: E731, B023
         up = f * np.sign(((plane[-1, 0] - plane[0, 0]) * f[0] + (plane[0, -1] - plane[0, 0]) * f[1])[1])
-        lumen = ndi.binary_opening((read(smooth, -1000.0) >= record["strict_hu"]) & (read(blocked, 1.0) < 0.5), CL.disc(CL.OPEN_MM))
+        value = read(smooth, -1000.0)
+        lumen = ndi.binary_opening((value >= record["strict_hu"]) & (value <= record.get("limit_hu", np.inf)) & (read(blocked, 1.0) < 0.5), CL.disc(CL.OPEN_MM))
         for name, region in (("mask", read(u, 0.0) >= 0.5), ("strict", lumen)):
             ys[name].append(edges(region, up))
         if k in wanted.values():
             each = [read((vol == c).astype(np.float32), 0.0) for c in codes]
-            planes_kept[k] = {"plane": plane, "up": up, "mask": read(u, 0.0) >= 0.5, "labels": np.argmax(each, axis=0) + 1, "strict": lumen}
+            planes_kept[k] = {"plane": plane, "up": up, "mask": read(u, 0.0) >= 0.5, "labels": np.argmax(each, axis=0) + 1, "strict": piece(lumen), "above_threshold": lumen}
+            planes_kept[k]["shown"] = within_reach(planes_kept[k]["strict"])
+            if edges(planes_kept[k]["shown"], up) != edges(planes_kept[k]["strict"], up):
+                raise ValueError("the drawn section does not have the measured width")
     for name in ys:          # the edges must give the widths that the study used
         width = np.array([np.nan if e is None else e[0] - e[1] - 0.25 for e in ys[name]])
         known = np.array([np.nan if v is None else v for v in record[f"{name}_front_mm"]], float)
@@ -381,6 +391,22 @@ def anchor(region):
     return (int(where[0][centre, centre]), int(where[1][centre, centre])) if region.any() and distance[centre, centre] <= 3.0 else None
 
 
+def piece(region):
+    """The connected piece of the region that is measured: the one that holds the point of `anchor`."""
+    point = anchor(region)
+    pieces = ndi.label(region)[0]
+    return pieces == pieces[point] if point is not None else np.zeros_like(region)
+
+
+def within_reach(region, across=5.0):
+    """The region without the parts that a disc of this diameter (mm) cannot reach from its middle, for the drawing of a section.
+
+    Tissue beside a vessel can be as bright as the vessel and join it by a narrow bridge. Within half the diameter of what the
+    disc reaches, the region stays as it was measured. So does a region that is too thin for the disc."""
+    core = piece(ndi.binary_opening(region, CL.disc(across / 2)))
+    return region & (ndi.distance_transform_edt(~core, sampling=EM2.PLANE_STEP_MM) <= across / 2) if core.any() else region
+
+
 def upright(q, front, ct, half=15.0, step=0.2):
     """A plane across the path turned so that the front of the body is up and the patient's right is on the left.
 
@@ -400,7 +426,7 @@ def upright(q, front, ct, half=15.0, step=0.2):
     for name in ("mask", "strict"):
         p = anchor(q[name])
         line[name] = None if p is None else float(((p[0] - n // 2) * e1 + (p[1] - n // 2) * e2) @ side * EM2.PLANE_STEP_MM)
-    return {"hu": ct.at(points.reshape(-1, 3)).reshape(points.shape[:2]), "labels": pick(np.where(q["mask"], q["labels"], 0)), "lumen": pick(q["strict"]).astype(bool), "line": line, "half": half, "step": step}
+    return {"hu": ct.at(points.reshape(-1, 3)).reshape(points.shape[:2]), "labels": pick(np.where(q["mask"], q["labels"], 0)), "lumen": pick(q["shown"]).astype(bool), "line": line, "half": half, "step": step}
 
 
 def cylinder(line, shape, affine):

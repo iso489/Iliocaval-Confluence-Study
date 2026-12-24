@@ -10,10 +10,12 @@ width        mask against CT in the same veins and arteries: the share narrowed 
 profile      the mask minus the CT along the vessel, with a band that covers all positions together (--lumen)
 training     the outcome of every examination for each network, and the difference in risk from the network with joined labels, per training (--trainings A B)
 origin       the same CT: from the state of the annotation to that of the prediction, the standardized risk of a gap with and without a gap in the
-             annotation, the odds ratio per part of the dataset, and whether the gap of the prediction lies where its own annotation has it (--gap-origin --boundary --meta)
+             annotation, the odds ratio per part of the dataset, and whether the gap of the prediction lies where its own annotation has it, over all
+             CTs and in the CTs of the test split alone (--gap-origin --boundary --meta)
 junctions    the rank correlation over the junctions with the uncertainty of each rate, and for other limits on label size and scan end (--structures --annotation-classes)
-cohort       rates with equal weight per participant and per cohort, limits for the examinations without a label, the change of the gap over all masks,
-             attenuation as a smooth term, and from TotalSegmentator to the other networks in the same examinations (--v3 --vista)
+cohort       rates with equal weight per participant and per cohort, how often two examinations of one participant have the same status, limits for the
+             examinations without a label, the change of the gap over all masks, attenuation as a smooth term, and from TotalSegmentator to the other
+             networks in the same examinations (--v3 --vista)
 masks        the rule for voxel neighbors that a connection needs, on both grids, and the contact area (--grids)
 offsets      thick slices from 16 starts, against the share that the length of the gap along the body predicts (--offsets)
 cuts         what each cut of the training labels removed, over the training CTs (--cuts)
@@ -177,7 +179,9 @@ def outcome(q):
 
 CONTRASTS = (("vein", "left_vein", "disconnected"), ("vein", "left_artery", "disconnected"), ("others", "left_artery", "disconnected"), ("others", "left_vein", "disconnected"),
              ("half", "left_vein", "disconnected"), ("half", "left_artery", "disconnected"), ("half", "left_vein", "narrowed by more than 50 percent"), ("half", "left_artery", "narrowed by more than 50 percent"),
-             ("half", "left_vein", "without a usable measurement"), ("half", "left_artery", "without a usable measurement"))
+             ("half", "left_vein", "without a usable measurement"), ("half", "left_artery", "without a usable measurement"),
+             ("vein", "left_vein", "without a usable measurement"), ("vein", "left_artery", "without a usable measurement"),
+             ("others", "left_artery", "without a usable measurement"), ("others", "left_vein", "without a usable measurement"))
 
 
 def training(m, trainings):
@@ -262,6 +266,19 @@ def mantel_haenszel(tables):
     return {"value": ratio, "lo": ratio * np.exp(-1.96 * np.sqrt(var)), "hi": ratio * np.exp(1.96 * np.sqrt(var)), "n": int(n.sum()), "p_between_parts": chance}
 
 
+def heights(both, base, rng, n_perm):
+    """How far the gap of the prediction lies from that of its own annotation along the body, and from that of another CT."""
+    level = both[both.annotation_z.notna() & both.prediction_z.notna()].reset_index(drop=True)
+    a, b = level.annotation_z.to_numpy(), level.prediction_z.to_numpy()
+    seen = float(np.median(np.abs(a - b)))
+    swapped = np.array([np.median(np.abs(a - b[rng.permutation(len(b))])) for _ in range(n_perm)])
+    text = "difference in height of the two gaps, measured from the end of the aorta, mm: "
+    r = MA.rank_correlation(a, b)
+    return [{**base, "quantity": f"{text}same CT", "n": len(level), "value": seen},
+            {**base, "quantity": f"{text}annotation of another CT", "n": len(level), "value": float(np.median(swapped)), **interval(swapped), "p": float((1 + (swapped <= seen + 1e-9).sum()) / (1 + n_perm))},
+            {**base, "quantity": "rank correlation of the two heights", "value": r["rho"], **{k: r[k] for k in ("n", "lo", "hi")}}]
+
+
 def origin(gaps, boundary, meta, n_perm=10000):
     rows, points = [], []
     rng = np.random.default_rng(RS.SEED)
@@ -308,14 +325,11 @@ def origin(gaps, boundary, meta, n_perm=10000):
         if len(both) >= 20:
             points += both.assign(junction=name)[["junction", "case", "annotation_mm", "prediction_mm", "apart", "annotation_z", "prediction_z"]].to_dict("records")
             rows.append({"junction": name, "group": "gap in both", "quantity": "rank correlation of the gap sizes", "value": (r := MA.rank_correlation(both.annotation_mm, both.prediction_mm))["rho"], **{k: r[k] for k in ("n", "lo", "hi")}})
-            level = both[both.annotation_z.notna() & both.prediction_z.notna()].reset_index(drop=True)
-            a, b = level.annotation_z.to_numpy(), level.prediction_z.to_numpy()
-            seen = float(np.median(np.abs(a - b)))
-            swapped = np.array([np.median(np.abs(a - b[rng.permutation(len(b))])) for _ in range(n_perm)])
-            rows.append({"junction": name, "group": "gap in both", "quantity": "difference in height of the two gaps, measured from the end of the aorta, mm: same CT", "n": len(level), "value": seen})
-            rows.append({"junction": name, "group": "gap in both", "quantity": "difference in height of the two gaps, measured from the end of the aorta, mm: annotation of another CT", "n": len(level), "value": float(np.median(swapped)), **interval(swapped),
-                         "p": float((1 + (swapped <= seen + 1e-9).sum()) / (1 + n_perm))})
-            rows.append({"junction": name, "group": "gap in both", "quantity": "rank correlation of the two heights", "value": (r := MA.rank_correlation(a, b))["rho"], **{k: r[k] for k in ("n", "lo", "hi")}})
+            rows += heights(both, {"junction": name, "group": "gap in both"}, rng, n_perm)
+            if both.test.sum() >= 10:                  # CTs that TotalSegmentator was not trained on, with draws of their own
+                part = both[both.test]
+                rows += heights(part, {"junction": name, "group": "gap in both, test part"}, np.random.default_rng([RS.SEED, 1]), n_perm)
+                rows.append({"junction": name, "group": "gap in both, test part", "quantity": "rank correlation of the gap sizes", "value": (r := MA.rank_correlation(part.annotation_mm, part.prediction_mm))["rho"], **{k: r[k] for k in ("n", "lo", "hi")}})
     return pd.DataFrame(rows), pd.DataFrame(points)
 
 
@@ -370,8 +384,23 @@ def spline(x, knots):
     return np.column_stack(out)
 
 
+def repeats(m, n_boot=N_BOOT):
+    """How often two examinations of one participant are both joined or both not joined, with equal weight for each participant, and Scott's pi."""
+    rows, people = [], m[m.groupby("participant").case.transform("size") > 1]
+    for grid in AN.GRIDS:
+        each = [(d.cohort.iloc[0], *(lambda x: (len(x), np.mean([a == b for i, a in enumerate(x) for b in x[i + 1:]]), x.mean()))(d[f"{grid}_disc"].to_numpy(bool))) for _, d in people.groupby("participant")]
+        d = pd.DataFrame(each, columns=["cohort", "size", "same", "open"]).assign(participant=range(len(each)))
+        w = weights_of(d, n_boot)
+        seen, draws, share = d.same.mean(), w @ d.same.to_numpy() / w.sum(axis=1), d.open.mean()
+        chance = share ** 2 + (1 - share) ** 2
+        base = {"grid": grid, "n": int((d["size"] * (d["size"] - 1) // 2).sum()), "participants": len(d), "examinations": int(d["size"].sum())}
+        rows.append({**base, "quantity": "pairs of examinations of one participant with the same status, percent", "value": 100 * seen, **interval(100 * draws)})
+        rows.append({**base, "quantity": "pairs of examinations of one participant: Scott's pi", "value": (seen - chance) / (1 - chance)})
+    return rows
+
+
 def cohort(everything, m, others, n_boot=N_BOOT):
-    rows = []
+    rows = repeats(m, n_boot)
     w = weights_of(m, n_boot)
     codes = {c: m.cohort.eq(c).to_numpy(float) for c in AN.COHORTS}
     size = 1 / m.groupby("participant").case.transform("size").to_numpy(float)

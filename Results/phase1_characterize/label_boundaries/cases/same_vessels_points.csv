@@ -1,0 +1,1200 @@
+vessel,cohort,case,source,training,no_path,narrowing_pct
+left_vein,AMOS,amos_0038,"CT, strict threshold",0,False,10.86956522
+left_vein,AMOS,amos_0249,"CT, strict threshold",0,False,-14.81481481
+left_vein,AMOS,amos_0436,"CT, strict threshold",0,False,47.22222222
+left_vein,SAROS,case_026,"CT, strict threshold",0,False,45.61403509
+left_vein,SAROS,case_065,"CT, strict threshold",0,False,69.04761905
+left_vein,SAROS,case_081,"CT, strict threshold",0,False,67.12328767
+left_vein,SAROS,case_084,"CT, strict threshold",0,False,59.45945946
+left_vein,SAROS,case_102,"CT, strict threshold",0,False,28.57142857
+left_vein,SAROS,case_146,"CT, strict threshold",0,False,89.47368421
+left_vein,SAROS,case_710,"CT, strict threshold",0,False,10.71428571
+left_vein,autoPET,PETCT_04606080a0_02-20-2003-NA-PET-CTGanzkoerperprimaermitKM-22538,"CT, strict threshold",0,False,31.50684932
+left_vein,autoPET,PETCT_048981112f_07-31-2005-NA-UnspecifiedCTABDOMEN-50330,"CT, strict threshold",0,False,91.22807018
+left_vein,autoPET,PETCT_06a46414eb_03-12-2006-NA-PET-CTGanzkoerperprimaermitKM-38502,"CT, strict threshold",0,False,34.21052632
+left_vein,autoPET,PETCT_0fa313309d_10-03-2005-NA-PET-CTGanzkoerperprimaermitKM-74496,"CT, strict threshold",0,False,35.41666667
+left_vein,autoPET,PETCT_1291700093_07-13-2003-NA-PET-CTGanzkoerperprimaermitKM-76048,"CT, strict threshold",0,False,42.5
+left_vein,autoPET,PETCT_1472967bef_12-21-2002-NA-PET-CTGanzkoerperprimaermitKM-48645,"CT, strict threshold",0,False,2.272727273
+left_vein,autoPET,PETCT_1e43e3d692_09-19-2002-NA-PET-CTGanzkoerperprimaermitKM-73301,"CT, strict threshold",0,False,31.70731707
+left_vein,autoPET,PETCT_2122b88719_09-09-2006-NA-UnspecifiedCT-98490,"CT, strict threshold",0,False,15.90909091
+left_vein,autoPET,PETCT_234f8427c0_12-03-2005-NA-PET-CTGanzkoerperprimaermitKM-49172,"CT, strict threshold",0,False,9.375
+left_vein,autoPET,PETCT_2b29531d8c_10-16-2005-NA-PET-CTGanzkoerperprimaermitKM-56534,"CT, strict threshold",0,False,37.5
+left_vein,autoPET,PETCT_2e97a9e5c2_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-00442,"CT, strict threshold",0,False,45.45454545
+left_vein,autoPET,PETCT_3c71e8f518_12-11-2000-NA-PET-CTGanzkoerperprimaermitKM-59350,"CT, strict threshold",0,False,81.6091954
+left_vein,autoPET,PETCT_465176d213_05-16-2002-NA-PET-CTGanzkoerperprimaermitKM-77090,"CT, strict threshold",0,False,22.22222222
+left_vein,autoPET,PETCT_4cc808d16f_06-11-2006-NA-PET-CTGanzkoerperprimaermitKM-36881,"CT, strict threshold",0,False,31.81818182
+left_vein,autoPET,PETCT_53ccb9efbb_12-15-2005-NA-PET-CTGanzkoerperprimaermitKM-33641,"CT, strict threshold",0,False,42.52873563
+left_vein,autoPET,PETCT_59e6d1de22_08-06-2005-NA-PET-CTGanzkoerperprimaermitKM-59516,"CT, strict threshold",0,False,29.11392405
+left_vein,autoPET,PETCT_5f569fb737_09-12-2002-NA-PET-CTGanzkoerperprimaermitKM-70669,"CT, strict threshold",0,False,14.63414634
+left_vein,autoPET,PETCT_607c1b38e3_04-14-2007-NA-PET-CTGanzkoerperprimaermitKM-59817,"CT, strict threshold",0,False,33.33333333
+left_vein,autoPET,PETCT_71ac560ffe_03-19-2007-NA-PET-CTGanzkoerperprimaermitKM-20185,"CT, strict threshold",0,False,16.66666667
+left_vein,autoPET,PETCT_71ae114917_04-13-2003-NA-PET-CTGanzkoerperprimaermitKM-89747,"CT, strict threshold",0,False,7.462686567
+left_vein,autoPET,PETCT_7948aa0e26_08-10-2001-NA-PET-CTGanzkoerperprimaermitKM-23662,"CT, strict threshold",0,False,14.28571429
+left_vein,autoPET,PETCT_7a3a27371a_04-13-2006-NA-PET-CTGanzkoerperprimaermitKM-47449,"CT, strict threshold",0,False,47.6635514
+left_vein,autoPET,PETCT_83e4c5b578_03-11-2006-NA-PET-CTGanzkoerperprimaermitKM-45776,"CT, strict threshold",0,False,27.45098039
+left_vein,autoPET,PETCT_af73b85f2c_06-19-2003-NA-PET-CTGanzkoerperprimaermitKM-19562,"CT, strict threshold",0,False,32.72727273
+left_vein,autoPET,PETCT_b899150306_08-11-2002-NA-PET-CTGanzkoerperprimaermitKM-26543,"CT, strict threshold",0,False,35.06493506
+left_vein,autoPET,PETCT_be3e55a32f_04-05-2001-NA-PET-CTGanzkoerperprimaermitKM-98009,"CT, strict threshold",0,False,23.91304348
+left_vein,autoPET,PETCT_c32e1daf9b_02-02-2003-NA-PET-CTGanzkoerperprimaermitKM-73090,"CT, strict threshold",0,False,50.61728395
+left_vein,autoPET,PETCT_cbbc9e2879_06-28-2007-NA-PET-CTGanzkoerperprimaermitKM-35581,"CT, strict threshold",0,False,57.44680851
+left_vein,autoPET,PETCT_d539f5a88b_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88842,"CT, strict threshold",0,False,29.26829268
+left_vein,autoPET,PETCT_dc15c1d9bb_06-03-2005-NA-PET-CTGanzkoerperprimaermitKM-22192,"CT, strict threshold",0,False,25.45454545
+left_vein,autoPET,PETCT_f4813007a0_11-25-2000-NA-PET-CTGanzkoerperprimaermitKM-79113,"CT, strict threshold",0,False,-7.5
+left_vein,autoPET,PETCT_f603eeceba_03-17-2003-NA-PET-CTGanzkoerperprimaermitKM-29929,"CT, strict threshold",0,False,27.27272727
+left_vein,autoPET,PETCT_fde79b6aa9_02-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88403,"CT, strict threshold",0,False,76.36363636
+left_vein,AMOS,amos_0038,"CT, midpoint threshold",0,False,24.13793103
+left_vein,AMOS,amos_0249,"CT, midpoint threshold",0,False,0
+left_vein,AMOS,amos_0436,"CT, midpoint threshold",0,False,37.20930233
+left_vein,SAROS,case_026,"CT, midpoint threshold",0,False,38.98305085
+left_vein,SAROS,case_065,"CT, midpoint threshold",0,False,44.06779661
+left_vein,SAROS,case_081,"CT, midpoint threshold",0,False,51.1627907
+left_vein,SAROS,case_084,"CT, midpoint threshold",0,False,60
+left_vein,SAROS,case_102,"CT, midpoint threshold",0,False,30.15873016
+left_vein,SAROS,case_146,"CT, midpoint threshold",0,False,72.72727273
+left_vein,SAROS,case_710,"CT, midpoint threshold",0,False,23.25581395
+left_vein,autoPET,PETCT_04606080a0_02-20-2003-NA-PET-CTGanzkoerperprimaermitKM-22538,"CT, midpoint threshold",0,False,47.16981132
+left_vein,autoPET,PETCT_048981112f_07-31-2005-NA-UnspecifiedCTABDOMEN-50330,"CT, midpoint threshold",0,False,55
+left_vein,autoPET,PETCT_06a46414eb_03-12-2006-NA-PET-CTGanzkoerperprimaermitKM-38502,"CT, midpoint threshold",0,False,23.80952381
+left_vein,autoPET,PETCT_0fa313309d_10-03-2005-NA-PET-CTGanzkoerperprimaermitKM-74496,"CT, midpoint threshold",0,False,28.84615385
+left_vein,autoPET,PETCT_1291700093_07-13-2003-NA-PET-CTGanzkoerperprimaermitKM-76048,"CT, midpoint threshold",0,False,32.55813953
+left_vein,autoPET,PETCT_1472967bef_12-21-2002-NA-PET-CTGanzkoerperprimaermitKM-48645,"CT, midpoint threshold",0,False,1.098901099
+left_vein,autoPET,PETCT_1e43e3d692_09-19-2002-NA-PET-CTGanzkoerperprimaermitKM-73301,"CT, midpoint threshold",0,False,25.58139535
+left_vein,autoPET,PETCT_2122b88719_09-09-2006-NA-UnspecifiedCT-98490,"CT, midpoint threshold",0,False,8.695652174
+left_vein,autoPET,PETCT_234f8427c0_12-03-2005-NA-PET-CTGanzkoerperprimaermitKM-49172,"CT, midpoint threshold",0,False,-13.88888889
+left_vein,autoPET,PETCT_2b29531d8c_10-16-2005-NA-PET-CTGanzkoerperprimaermitKM-56534,"CT, midpoint threshold",0,False,35.55555556
+left_vein,autoPET,PETCT_2e97a9e5c2_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-00442,"CT, midpoint threshold",0,False,45.23809524
+left_vein,autoPET,PETCT_3c71e8f518_12-11-2000-NA-PET-CTGanzkoerperprimaermitKM-59350,"CT, midpoint threshold",0,False,34.69387755
+left_vein,autoPET,PETCT_465176d213_05-16-2002-NA-PET-CTGanzkoerperprimaermitKM-77090,"CT, midpoint threshold",0,False,12.76595745
+left_vein,autoPET,PETCT_4cc808d16f_06-11-2006-NA-PET-CTGanzkoerperprimaermitKM-36881,"CT, midpoint threshold",0,False,32.65306122
+left_vein,autoPET,PETCT_53ccb9efbb_12-15-2005-NA-PET-CTGanzkoerperprimaermitKM-33641,"CT, midpoint threshold",0,False,36.26373626
+left_vein,autoPET,PETCT_59e6d1de22_08-06-2005-NA-PET-CTGanzkoerperprimaermitKM-59516,"CT, midpoint threshold",0,False,38.29787234
+left_vein,autoPET,PETCT_5f569fb737_09-12-2002-NA-PET-CTGanzkoerperprimaermitKM-70669,"CT, midpoint threshold",0,False,19.60784314
+left_vein,autoPET,PETCT_607c1b38e3_04-14-2007-NA-PET-CTGanzkoerperprimaermitKM-59817,"CT, midpoint threshold",0,False,18.18181818
+left_vein,autoPET,PETCT_71ac560ffe_03-19-2007-NA-PET-CTGanzkoerperprimaermitKM-20185,"CT, midpoint threshold",0,False,12.06896552
+left_vein,autoPET,PETCT_71ae114917_04-13-2003-NA-PET-CTGanzkoerperprimaermitKM-89747,"CT, midpoint threshold",0,False,23.25581395
+left_vein,autoPET,PETCT_7948aa0e26_08-10-2001-NA-PET-CTGanzkoerperprimaermitKM-23662,"CT, midpoint threshold",0,False,20.38834951
+left_vein,autoPET,PETCT_7a3a27371a_04-13-2006-NA-PET-CTGanzkoerperprimaermitKM-47449,"CT, midpoint threshold",0,False,31.57894737
+left_vein,autoPET,PETCT_83e4c5b578_03-11-2006-NA-PET-CTGanzkoerperprimaermitKM-45776,"CT, midpoint threshold",0,False,3.773584906
+left_vein,autoPET,PETCT_af73b85f2c_06-19-2003-NA-PET-CTGanzkoerperprimaermitKM-19562,"CT, midpoint threshold",0,False,29.41176471
+left_vein,autoPET,PETCT_b899150306_08-11-2002-NA-PET-CTGanzkoerperprimaermitKM-26543,"CT, midpoint threshold",0,False,20.51282051
+left_vein,autoPET,PETCT_be3e55a32f_04-05-2001-NA-PET-CTGanzkoerperprimaermitKM-98009,"CT, midpoint threshold",0,False,28.84615385
+left_vein,autoPET,PETCT_c32e1daf9b_02-02-2003-NA-PET-CTGanzkoerperprimaermitKM-73090,"CT, midpoint threshold",0,False,47.25274725
+left_vein,autoPET,PETCT_cbbc9e2879_06-28-2007-NA-PET-CTGanzkoerperprimaermitKM-35581,"CT, midpoint threshold",0,False,50
+left_vein,autoPET,PETCT_d539f5a88b_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88842,"CT, midpoint threshold",0,False,14.58333333
+left_vein,autoPET,PETCT_dc15c1d9bb_06-03-2005-NA-PET-CTGanzkoerperprimaermitKM-22192,"CT, midpoint threshold",0,False,22.80701754
+left_vein,autoPET,PETCT_f4813007a0_11-25-2000-NA-PET-CTGanzkoerperprimaermitKM-79113,"CT, midpoint threshold",0,False,-29.26829268
+left_vein,autoPET,PETCT_f603eeceba_03-17-2003-NA-PET-CTGanzkoerperprimaermitKM-29929,"CT, midpoint threshold",0,False,8.333333333
+left_vein,autoPET,PETCT_fde79b6aa9_02-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88403,"CT, midpoint threshold",0,False,36.28318584
+left_vein,AMOS,amos_0038,total,0,False,63.80952381
+left_vein,AMOS,amos_0249,total,0,False,39.47368421
+left_vein,AMOS,amos_0436,total,0,False,39.24050633
+left_vein,SAROS,case_026,total,0,False,94.05940594
+left_vein,SAROS,case_065,total,0,False,83.63636364
+left_vein,SAROS,case_081,total,0,False,79.54545455
+left_vein,SAROS,case_084,total,0,False,80
+left_vein,SAROS,case_102,total,0,False,40.98360656
+left_vein,SAROS,case_146,total,0,False,91.73553719
+left_vein,SAROS,case_710,total,0,False,60.46511628
+left_vein,autoPET,PETCT_04606080a0_02-20-2003-NA-PET-CTGanzkoerperprimaermitKM-22538,total,0,False,68.75
+left_vein,autoPET,PETCT_048981112f_07-31-2005-NA-UnspecifiedCTABDOMEN-50330,total,0,False,71.42857143
+left_vein,autoPET,PETCT_06a46414eb_03-12-2006-NA-PET-CTGanzkoerperprimaermitKM-38502,total,0,False,54.21686747
+left_vein,autoPET,PETCT_0fa313309d_10-03-2005-NA-PET-CTGanzkoerperprimaermitKM-74496,total,0,False,71.11111111
+left_vein,autoPET,PETCT_1291700093_07-13-2003-NA-PET-CTGanzkoerperprimaermitKM-76048,total,0,False,66.66666667
+left_vein,autoPET,PETCT_1472967bef_12-21-2002-NA-PET-CTGanzkoerperprimaermitKM-48645,total,0,False,71.42857143
+left_vein,autoPET,PETCT_1e43e3d692_09-19-2002-NA-PET-CTGanzkoerperprimaermitKM-73301,total,0,False,65.11627907
+left_vein,autoPET,PETCT_2122b88719_09-09-2006-NA-UnspecifiedCT-98490,total,0,False,82.60869565
+left_vein,autoPET,PETCT_234f8427c0_12-03-2005-NA-PET-CTGanzkoerperprimaermitKM-49172,total,0,False,39.47368421
+left_vein,autoPET,PETCT_2b29531d8c_10-16-2005-NA-PET-CTGanzkoerperprimaermitKM-56534,total,0,False,39.24050633
+left_vein,autoPET,PETCT_2e97a9e5c2_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-00442,total,0,False,78.31325301
+left_vein,autoPET,PETCT_3c71e8f518_12-11-2000-NA-PET-CTGanzkoerperprimaermitKM-59350,total,0,False,78.84615385
+left_vein,autoPET,PETCT_465176d213_05-16-2002-NA-PET-CTGanzkoerperprimaermitKM-77090,total,0,False,81.25
+left_vein,autoPET,PETCT_4cc808d16f_06-11-2006-NA-PET-CTGanzkoerperprimaermitKM-36881,total,0,False,83.17757009
+left_vein,autoPET,PETCT_53ccb9efbb_12-15-2005-NA-PET-CTGanzkoerperprimaermitKM-33641,total,0,False,71.76470588
+left_vein,autoPET,PETCT_59e6d1de22_08-06-2005-NA-PET-CTGanzkoerperprimaermitKM-59516,total,0,False,82.35294118
+left_vein,autoPET,PETCT_5f569fb737_09-12-2002-NA-PET-CTGanzkoerperprimaermitKM-70669,total,0,False,51.72413793
+left_vein,autoPET,PETCT_607c1b38e3_04-14-2007-NA-PET-CTGanzkoerperprimaermitKM-59817,total,0,False,51.42857143
+left_vein,autoPET,PETCT_71ac560ffe_03-19-2007-NA-PET-CTGanzkoerperprimaermitKM-20185,total,0,False,38.88888889
+left_vein,autoPET,PETCT_71ae114917_04-13-2003-NA-PET-CTGanzkoerperprimaermitKM-89747,total,0,False,76.59574468
+left_vein,autoPET,PETCT_7948aa0e26_08-10-2001-NA-PET-CTGanzkoerperprimaermitKM-23662,total,0,False,85.71428571
+left_vein,autoPET,PETCT_7a3a27371a_04-13-2006-NA-PET-CTGanzkoerperprimaermitKM-47449,total,0,False,66.95652174
+left_vein,autoPET,PETCT_83e4c5b578_03-11-2006-NA-PET-CTGanzkoerperprimaermitKM-45776,total,0,False,67.30769231
+left_vein,autoPET,PETCT_af73b85f2c_06-19-2003-NA-PET-CTGanzkoerperprimaermitKM-19562,total,0,False,56.06060606
+left_vein,autoPET,PETCT_b899150306_08-11-2002-NA-PET-CTGanzkoerperprimaermitKM-26543,total,0,False,81.81818182
+left_vein,autoPET,PETCT_be3e55a32f_04-05-2001-NA-PET-CTGanzkoerperprimaermitKM-98009,total,0,False,86.53846154
+left_vein,autoPET,PETCT_c32e1daf9b_02-02-2003-NA-PET-CTGanzkoerperprimaermitKM-73090,total,0,False,87.95180723
+left_vein,autoPET,PETCT_cbbc9e2879_06-28-2007-NA-PET-CTGanzkoerperprimaermitKM-35581,total,0,False,97.77777778
+left_vein,autoPET,PETCT_d539f5a88b_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88842,total,0,False,75.55555556
+left_vein,autoPET,PETCT_dc15c1d9bb_06-03-2005-NA-PET-CTGanzkoerperprimaermitKM-22192,total,0,False,90.19607843
+left_vein,autoPET,PETCT_f4813007a0_11-25-2000-NA-PET-CTGanzkoerperprimaermitKM-79113,total,0,False,79.06976744
+left_vein,autoPET,PETCT_f603eeceba_03-17-2003-NA-PET-CTGanzkoerperprimaermitKM-29929,total,0,False,58.69565217
+left_vein,autoPET,PETCT_fde79b6aa9_02-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88403,total,0,False,53.06122449
+left_vein,AMOS,amos_0038,intact,1,False,70.09345794
+left_vein,AMOS,amos_0249,intact,1,False,31.11111111
+left_vein,AMOS,amos_0436,intact,1,False,46.23655914
+left_vein,SAROS,case_026,intact,1,False,60.82474227
+left_vein,SAROS,case_065,intact,1,False,38.46153846
+left_vein,SAROS,case_081,intact,1,False,44.18604651
+left_vein,SAROS,case_084,intact,1,False,83.67346939
+left_vein,SAROS,case_102,intact,1,False,41.81818182
+left_vein,SAROS,case_146,intact,1,False,79.03225806
+left_vein,SAROS,case_710,intact,1,False,58.53658537
+left_vein,autoPET,PETCT_04606080a0_02-20-2003-NA-PET-CTGanzkoerperprimaermitKM-22538,intact,1,False,52.08333333
+left_vein,autoPET,PETCT_048981112f_07-31-2005-NA-UnspecifiedCTABDOMEN-50330,intact,1,False,69.09090909
+left_vein,autoPET,PETCT_06a46414eb_03-12-2006-NA-PET-CTGanzkoerperprimaermitKM-38502,intact,1,False,47.72727273
+left_vein,autoPET,PETCT_0fa313309d_10-03-2005-NA-PET-CTGanzkoerperprimaermitKM-74496,intact,1,False,4.444444444
+left_vein,autoPET,PETCT_1291700093_07-13-2003-NA-PET-CTGanzkoerperprimaermitKM-76048,intact,1,False,28.94736842
+left_vein,autoPET,PETCT_1472967bef_12-21-2002-NA-PET-CTGanzkoerperprimaermitKM-48645,intact,1,False,59.57446809
+left_vein,autoPET,PETCT_1e43e3d692_09-19-2002-NA-PET-CTGanzkoerperprimaermitKM-73301,intact,1,False,48.88888889
+left_vein,autoPET,PETCT_2122b88719_09-09-2006-NA-UnspecifiedCT-98490,intact,1,False,44.44444444
+left_vein,autoPET,PETCT_234f8427c0_12-03-2005-NA-PET-CTGanzkoerperprimaermitKM-49172,intact,1,False,16.21621622
+left_vein,autoPET,PETCT_2b29531d8c_10-16-2005-NA-PET-CTGanzkoerperprimaermitKM-56534,intact,1,False,16.85393258
+left_vein,autoPET,PETCT_2e97a9e5c2_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-00442,intact,1,False,69.76744186
+left_vein,autoPET,PETCT_3c71e8f518_12-11-2000-NA-PET-CTGanzkoerperprimaermitKM-59350,intact,1,False,56.19047619
+left_vein,autoPET,PETCT_465176d213_05-16-2002-NA-PET-CTGanzkoerperprimaermitKM-77090,intact,1,False,46.80851064
+left_vein,autoPET,PETCT_4cc808d16f_06-11-2006-NA-PET-CTGanzkoerperprimaermitKM-36881,intact,1,False,52.83018868
+left_vein,autoPET,PETCT_53ccb9efbb_12-15-2005-NA-PET-CTGanzkoerperprimaermitKM-33641,intact,1,False,69.76744186
+left_vein,autoPET,PETCT_59e6d1de22_08-06-2005-NA-PET-CTGanzkoerperprimaermitKM-59516,intact,1,False,52.94117647
+left_vein,autoPET,PETCT_5f569fb737_09-12-2002-NA-PET-CTGanzkoerperprimaermitKM-70669,intact,1,False,20.45454545
+left_vein,autoPET,PETCT_607c1b38e3_04-14-2007-NA-PET-CTGanzkoerperprimaermitKM-59817,intact,1,False,8.333333333
+left_vein,autoPET,PETCT_71ac560ffe_03-19-2007-NA-PET-CTGanzkoerperprimaermitKM-20185,intact,1,False,8.411214953
+left_vein,autoPET,PETCT_71ae114917_04-13-2003-NA-PET-CTGanzkoerperprimaermitKM-89747,intact,1,False,65.30612245
+left_vein,autoPET,PETCT_7948aa0e26_08-10-2001-NA-PET-CTGanzkoerperprimaermitKM-23662,intact,1,False,45.09803922
+left_vein,autoPET,PETCT_7a3a27371a_04-13-2006-NA-PET-CTGanzkoerperprimaermitKM-47449,intact,1,False,50.42735043
+left_vein,autoPET,PETCT_83e4c5b578_03-11-2006-NA-PET-CTGanzkoerperprimaermitKM-45776,intact,1,False,21.15384615
+left_vein,autoPET,PETCT_af73b85f2c_06-19-2003-NA-PET-CTGanzkoerperprimaermitKM-19562,intact,1,False,68.42105263
+left_vein,autoPET,PETCT_b899150306_08-11-2002-NA-PET-CTGanzkoerperprimaermitKM-26543,intact,1,False,45.23809524
+left_vein,autoPET,PETCT_be3e55a32f_04-05-2001-NA-PET-CTGanzkoerperprimaermitKM-98009,intact,1,False,51.35135135
+left_vein,autoPET,PETCT_c32e1daf9b_02-02-2003-NA-PET-CTGanzkoerperprimaermitKM-73090,intact,1,False,88.37209302
+left_vein,autoPET,PETCT_cbbc9e2879_06-28-2007-NA-PET-CTGanzkoerperprimaermitKM-35581,intact,1,False,73.91304348
+left_vein,autoPET,PETCT_d539f5a88b_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88842,intact,1,False,75.55555556
+left_vein,autoPET,PETCT_dc15c1d9bb_06-03-2005-NA-PET-CTGanzkoerperprimaermitKM-22192,intact,1,False,28.57142857
+left_vein,autoPET,PETCT_f4813007a0_11-25-2000-NA-PET-CTGanzkoerperprimaermitKM-79113,intact,1,False,0
+left_vein,autoPET,PETCT_f603eeceba_03-17-2003-NA-PET-CTGanzkoerperprimaermitKM-29929,intact,1,False,56.32183908
+left_vein,autoPET,PETCT_fde79b6aa9_02-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88403,intact,1,False,47.91666667
+left_vein,AMOS,amos_0038,intact,2,False,83.48623853
+left_vein,AMOS,amos_0249,intact,2,False,66.29213483
+left_vein,AMOS,amos_0436,intact,2,False,46.23655914
+left_vein,SAROS,case_026,intact,2,False,54
+left_vein,SAROS,case_065,intact,2,False,41.50943396
+left_vein,SAROS,case_081,intact,2,False,46.66666667
+left_vein,SAROS,case_084,intact,2,False,81.63265306
+left_vein,SAROS,case_102,intact,2,False,55.35714286
+left_vein,SAROS,case_146,intact,2,False,69.84126984
+left_vein,SAROS,case_710,intact,2,False,69.04761905
+left_vein,autoPET,PETCT_04606080a0_02-20-2003-NA-PET-CTGanzkoerperprimaermitKM-22538,intact,2,False,69.3877551
+left_vein,autoPET,PETCT_048981112f_07-31-2005-NA-UnspecifiedCTABDOMEN-50330,intact,2,True,
+left_vein,autoPET,PETCT_06a46414eb_03-12-2006-NA-PET-CTGanzkoerperprimaermitKM-38502,intact,2,False,34.09090909
+left_vein,autoPET,PETCT_0fa313309d_10-03-2005-NA-PET-CTGanzkoerperprimaermitKM-74496,intact,2,False,65.90909091
+left_vein,autoPET,PETCT_1291700093_07-13-2003-NA-PET-CTGanzkoerperprimaermitKM-76048,intact,2,False,43.24324324
+left_vein,autoPET,PETCT_1472967bef_12-21-2002-NA-PET-CTGanzkoerperprimaermitKM-48645,intact,2,False,59.57446809
+left_vein,autoPET,PETCT_1e43e3d692_09-19-2002-NA-PET-CTGanzkoerperprimaermitKM-73301,intact,2,False,55.81395349
+left_vein,autoPET,PETCT_2122b88719_09-09-2006-NA-UnspecifiedCT-98490,intact,2,False,63.04347826
+left_vein,autoPET,PETCT_234f8427c0_12-03-2005-NA-PET-CTGanzkoerperprimaermitKM-49172,intact,2,False,13.88888889
+left_vein,autoPET,PETCT_2b29531d8c_10-16-2005-NA-PET-CTGanzkoerperprimaermitKM-56534,intact,2,False,66.29213483
+left_vein,autoPET,PETCT_2e97a9e5c2_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-00442,intact,2,False,93.02325581
+left_vein,autoPET,PETCT_3c71e8f518_12-11-2000-NA-PET-CTGanzkoerperprimaermitKM-59350,intact,2,False,64.1509434
+left_vein,autoPET,PETCT_465176d213_05-16-2002-NA-PET-CTGanzkoerperprimaermitKM-77090,intact,2,False,78.72340426
+left_vein,autoPET,PETCT_4cc808d16f_06-11-2006-NA-PET-CTGanzkoerperprimaermitKM-36881,intact,2,False,55.76923077
+left_vein,autoPET,PETCT_53ccb9efbb_12-15-2005-NA-PET-CTGanzkoerperprimaermitKM-33641,intact,2,False,88.37209302
+left_vein,autoPET,PETCT_59e6d1de22_08-06-2005-NA-PET-CTGanzkoerperprimaermitKM-59516,intact,2,False,71.69811321
+left_vein,autoPET,PETCT_5f569fb737_09-12-2002-NA-PET-CTGanzkoerperprimaermitKM-70669,intact,2,False,47.72727273
+left_vein,autoPET,PETCT_607c1b38e3_04-14-2007-NA-PET-CTGanzkoerperprimaermitKM-59817,intact,2,False,39.13043478
+left_vein,autoPET,PETCT_71ac560ffe_03-19-2007-NA-PET-CTGanzkoerperprimaermitKM-20185,intact,2,False,10.90909091
+left_vein,autoPET,PETCT_71ae114917_04-13-2003-NA-PET-CTGanzkoerperprimaermitKM-89747,intact,2,False,65.30612245
+left_vein,autoPET,PETCT_7948aa0e26_08-10-2001-NA-PET-CTGanzkoerperprimaermitKM-23662,intact,2,False,45.45454545
+left_vein,autoPET,PETCT_7a3a27371a_04-13-2006-NA-PET-CTGanzkoerperprimaermitKM-47449,intact,2,False,94.91525424
+left_vein,autoPET,PETCT_83e4c5b578_03-11-2006-NA-PET-CTGanzkoerperprimaermitKM-45776,intact,2,False,71.15384615
+left_vein,autoPET,PETCT_af73b85f2c_06-19-2003-NA-PET-CTGanzkoerperprimaermitKM-19562,intact,2,False,77.6119403
+left_vein,autoPET,PETCT_b899150306_08-11-2002-NA-PET-CTGanzkoerperprimaermitKM-26543,intact,2,False,82.5
+left_vein,autoPET,PETCT_be3e55a32f_04-05-2001-NA-PET-CTGanzkoerperprimaermitKM-98009,intact,2,False,51.78571429
+left_vein,autoPET,PETCT_c32e1daf9b_02-02-2003-NA-PET-CTGanzkoerperprimaermitKM-73090,intact,2,False,83.52941176
+left_vein,autoPET,PETCT_cbbc9e2879_06-28-2007-NA-PET-CTGanzkoerperprimaermitKM-35581,intact,2,False,65.95744681
+left_vein,autoPET,PETCT_d539f5a88b_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88842,intact,2,False,57.77777778
+left_vein,autoPET,PETCT_dc15c1d9bb_06-03-2005-NA-PET-CTGanzkoerperprimaermitKM-22192,intact,2,False,69.3877551
+left_vein,autoPET,PETCT_f4813007a0_11-25-2000-NA-PET-CTGanzkoerperprimaermitKM-79113,intact,2,False,41.86046512
+left_vein,autoPET,PETCT_f603eeceba_03-17-2003-NA-PET-CTGanzkoerperprimaermitKM-29929,intact,2,False,66.66666667
+left_vein,autoPET,PETCT_fde79b6aa9_02-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88403,intact,2,False,47.91666667
+left_vein,AMOS,amos_0038,vein,1,True,
+left_vein,AMOS,amos_0249,vein,1,True,
+left_vein,AMOS,amos_0436,vein,1,True,
+left_vein,SAROS,case_026,vein,1,True,
+left_vein,SAROS,case_065,vein,1,True,
+left_vein,SAROS,case_081,vein,1,True,
+left_vein,SAROS,case_084,vein,1,True,
+left_vein,SAROS,case_102,vein,1,True,
+left_vein,SAROS,case_146,vein,1,True,
+left_vein,SAROS,case_710,vein,1,True,
+left_vein,autoPET,PETCT_04606080a0_02-20-2003-NA-PET-CTGanzkoerperprimaermitKM-22538,vein,1,True,
+left_vein,autoPET,PETCT_048981112f_07-31-2005-NA-UnspecifiedCTABDOMEN-50330,vein,1,True,
+left_vein,autoPET,PETCT_06a46414eb_03-12-2006-NA-PET-CTGanzkoerperprimaermitKM-38502,vein,1,True,
+left_vein,autoPET,PETCT_0fa313309d_10-03-2005-NA-PET-CTGanzkoerperprimaermitKM-74496,vein,1,True,
+left_vein,autoPET,PETCT_1291700093_07-13-2003-NA-PET-CTGanzkoerperprimaermitKM-76048,vein,1,True,
+left_vein,autoPET,PETCT_1472967bef_12-21-2002-NA-PET-CTGanzkoerperprimaermitKM-48645,vein,1,True,
+left_vein,autoPET,PETCT_1e43e3d692_09-19-2002-NA-PET-CTGanzkoerperprimaermitKM-73301,vein,1,True,
+left_vein,autoPET,PETCT_2122b88719_09-09-2006-NA-UnspecifiedCT-98490,vein,1,True,
+left_vein,autoPET,PETCT_234f8427c0_12-03-2005-NA-PET-CTGanzkoerperprimaermitKM-49172,vein,1,True,
+left_vein,autoPET,PETCT_2b29531d8c_10-16-2005-NA-PET-CTGanzkoerperprimaermitKM-56534,vein,1,True,
+left_vein,autoPET,PETCT_2e97a9e5c2_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-00442,vein,1,True,
+left_vein,autoPET,PETCT_3c71e8f518_12-11-2000-NA-PET-CTGanzkoerperprimaermitKM-59350,vein,1,True,
+left_vein,autoPET,PETCT_465176d213_05-16-2002-NA-PET-CTGanzkoerperprimaermitKM-77090,vein,1,True,
+left_vein,autoPET,PETCT_4cc808d16f_06-11-2006-NA-PET-CTGanzkoerperprimaermitKM-36881,vein,1,True,
+left_vein,autoPET,PETCT_53ccb9efbb_12-15-2005-NA-PET-CTGanzkoerperprimaermitKM-33641,vein,1,True,
+left_vein,autoPET,PETCT_59e6d1de22_08-06-2005-NA-PET-CTGanzkoerperprimaermitKM-59516,vein,1,True,
+left_vein,autoPET,PETCT_5f569fb737_09-12-2002-NA-PET-CTGanzkoerperprimaermitKM-70669,vein,1,True,
+left_vein,autoPET,PETCT_607c1b38e3_04-14-2007-NA-PET-CTGanzkoerperprimaermitKM-59817,vein,1,True,
+left_vein,autoPET,PETCT_71ac560ffe_03-19-2007-NA-PET-CTGanzkoerperprimaermitKM-20185,vein,1,True,
+left_vein,autoPET,PETCT_71ae114917_04-13-2003-NA-PET-CTGanzkoerperprimaermitKM-89747,vein,1,True,
+left_vein,autoPET,PETCT_7948aa0e26_08-10-2001-NA-PET-CTGanzkoerperprimaermitKM-23662,vein,1,True,
+left_vein,autoPET,PETCT_7a3a27371a_04-13-2006-NA-PET-CTGanzkoerperprimaermitKM-47449,vein,1,True,
+left_vein,autoPET,PETCT_83e4c5b578_03-11-2006-NA-PET-CTGanzkoerperprimaermitKM-45776,vein,1,True,
+left_vein,autoPET,PETCT_af73b85f2c_06-19-2003-NA-PET-CTGanzkoerperprimaermitKM-19562,vein,1,True,
+left_vein,autoPET,PETCT_b899150306_08-11-2002-NA-PET-CTGanzkoerperprimaermitKM-26543,vein,1,True,
+left_vein,autoPET,PETCT_be3e55a32f_04-05-2001-NA-PET-CTGanzkoerperprimaermitKM-98009,vein,1,True,
+left_vein,autoPET,PETCT_c32e1daf9b_02-02-2003-NA-PET-CTGanzkoerperprimaermitKM-73090,vein,1,True,
+left_vein,autoPET,PETCT_cbbc9e2879_06-28-2007-NA-PET-CTGanzkoerperprimaermitKM-35581,vein,1,True,
+left_vein,autoPET,PETCT_d539f5a88b_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88842,vein,1,True,
+left_vein,autoPET,PETCT_dc15c1d9bb_06-03-2005-NA-PET-CTGanzkoerperprimaermitKM-22192,vein,1,True,
+left_vein,autoPET,PETCT_f4813007a0_11-25-2000-NA-PET-CTGanzkoerperprimaermitKM-79113,vein,1,True,
+left_vein,autoPET,PETCT_f603eeceba_03-17-2003-NA-PET-CTGanzkoerperprimaermitKM-29929,vein,1,True,
+left_vein,autoPET,PETCT_fde79b6aa9_02-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88403,vein,1,True,
+left_vein,AMOS,amos_0038,vein,2,True,
+left_vein,AMOS,amos_0249,vein,2,True,
+left_vein,AMOS,amos_0436,vein,2,True,
+left_vein,SAROS,case_026,vein,2,True,
+left_vein,SAROS,case_065,vein,2,True,
+left_vein,SAROS,case_081,vein,2,True,
+left_vein,SAROS,case_084,vein,2,True,
+left_vein,SAROS,case_102,vein,2,True,
+left_vein,SAROS,case_146,vein,2,True,
+left_vein,SAROS,case_710,vein,2,True,
+left_vein,autoPET,PETCT_04606080a0_02-20-2003-NA-PET-CTGanzkoerperprimaermitKM-22538,vein,2,True,
+left_vein,autoPET,PETCT_048981112f_07-31-2005-NA-UnspecifiedCTABDOMEN-50330,vein,2,True,
+left_vein,autoPET,PETCT_06a46414eb_03-12-2006-NA-PET-CTGanzkoerperprimaermitKM-38502,vein,2,True,
+left_vein,autoPET,PETCT_0fa313309d_10-03-2005-NA-PET-CTGanzkoerperprimaermitKM-74496,vein,2,True,
+left_vein,autoPET,PETCT_1291700093_07-13-2003-NA-PET-CTGanzkoerperprimaermitKM-76048,vein,2,True,
+left_vein,autoPET,PETCT_1472967bef_12-21-2002-NA-PET-CTGanzkoerperprimaermitKM-48645,vein,2,True,
+left_vein,autoPET,PETCT_1e43e3d692_09-19-2002-NA-PET-CTGanzkoerperprimaermitKM-73301,vein,2,True,
+left_vein,autoPET,PETCT_2122b88719_09-09-2006-NA-UnspecifiedCT-98490,vein,2,True,
+left_vein,autoPET,PETCT_234f8427c0_12-03-2005-NA-PET-CTGanzkoerperprimaermitKM-49172,vein,2,True,
+left_vein,autoPET,PETCT_2b29531d8c_10-16-2005-NA-PET-CTGanzkoerperprimaermitKM-56534,vein,2,True,
+left_vein,autoPET,PETCT_2e97a9e5c2_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-00442,vein,2,True,
+left_vein,autoPET,PETCT_3c71e8f518_12-11-2000-NA-PET-CTGanzkoerperprimaermitKM-59350,vein,2,True,
+left_vein,autoPET,PETCT_465176d213_05-16-2002-NA-PET-CTGanzkoerperprimaermitKM-77090,vein,2,True,
+left_vein,autoPET,PETCT_4cc808d16f_06-11-2006-NA-PET-CTGanzkoerperprimaermitKM-36881,vein,2,True,
+left_vein,autoPET,PETCT_53ccb9efbb_12-15-2005-NA-PET-CTGanzkoerperprimaermitKM-33641,vein,2,True,
+left_vein,autoPET,PETCT_59e6d1de22_08-06-2005-NA-PET-CTGanzkoerperprimaermitKM-59516,vein,2,True,
+left_vein,autoPET,PETCT_5f569fb737_09-12-2002-NA-PET-CTGanzkoerperprimaermitKM-70669,vein,2,True,
+left_vein,autoPET,PETCT_607c1b38e3_04-14-2007-NA-PET-CTGanzkoerperprimaermitKM-59817,vein,2,True,
+left_vein,autoPET,PETCT_71ac560ffe_03-19-2007-NA-PET-CTGanzkoerperprimaermitKM-20185,vein,2,True,
+left_vein,autoPET,PETCT_71ae114917_04-13-2003-NA-PET-CTGanzkoerperprimaermitKM-89747,vein,2,True,
+left_vein,autoPET,PETCT_7948aa0e26_08-10-2001-NA-PET-CTGanzkoerperprimaermitKM-23662,vein,2,True,
+left_vein,autoPET,PETCT_7a3a27371a_04-13-2006-NA-PET-CTGanzkoerperprimaermitKM-47449,vein,2,True,
+left_vein,autoPET,PETCT_83e4c5b578_03-11-2006-NA-PET-CTGanzkoerperprimaermitKM-45776,vein,2,True,
+left_vein,autoPET,PETCT_af73b85f2c_06-19-2003-NA-PET-CTGanzkoerperprimaermitKM-19562,vein,2,True,
+left_vein,autoPET,PETCT_b899150306_08-11-2002-NA-PET-CTGanzkoerperprimaermitKM-26543,vein,2,True,
+left_vein,autoPET,PETCT_be3e55a32f_04-05-2001-NA-PET-CTGanzkoerperprimaermitKM-98009,vein,2,True,
+left_vein,autoPET,PETCT_c32e1daf9b_02-02-2003-NA-PET-CTGanzkoerperprimaermitKM-73090,vein,2,True,
+left_vein,autoPET,PETCT_cbbc9e2879_06-28-2007-NA-PET-CTGanzkoerperprimaermitKM-35581,vein,2,True,
+left_vein,autoPET,PETCT_d539f5a88b_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88842,vein,2,True,
+left_vein,autoPET,PETCT_dc15c1d9bb_06-03-2005-NA-PET-CTGanzkoerperprimaermitKM-22192,vein,2,True,
+left_vein,autoPET,PETCT_f4813007a0_11-25-2000-NA-PET-CTGanzkoerperprimaermitKM-79113,vein,2,True,
+left_vein,autoPET,PETCT_f603eeceba_03-17-2003-NA-PET-CTGanzkoerperprimaermitKM-29929,vein,2,True,
+left_vein,autoPET,PETCT_fde79b6aa9_02-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88403,vein,2,True,
+left_vein,AMOS,amos_0038,others,1,False,67.34693878
+left_vein,AMOS,amos_0249,others,1,False,37.20930233
+left_vein,AMOS,amos_0436,others,1,False,39.58333333
+left_vein,SAROS,case_026,others,1,False,43.15789474
+left_vein,SAROS,case_065,others,1,False,29.41176471
+left_vein,SAROS,case_081,others,1,False,45.45454545
+left_vein,SAROS,case_084,others,1,False,93.87755102
+left_vein,SAROS,case_102,others,1,False,35.71428571
+left_vein,SAROS,case_146,others,1,False,66.66666667
+left_vein,SAROS,case_710,others,1,False,53.65853659
+left_vein,autoPET,PETCT_04606080a0_02-20-2003-NA-PET-CTGanzkoerperprimaermitKM-22538,others,1,False,50
+left_vein,autoPET,PETCT_048981112f_07-31-2005-NA-UnspecifiedCTABDOMEN-50330,others,1,True,
+left_vein,autoPET,PETCT_06a46414eb_03-12-2006-NA-PET-CTGanzkoerperprimaermitKM-38502,others,1,False,35.55555556
+left_vein,autoPET,PETCT_0fa313309d_10-03-2005-NA-PET-CTGanzkoerperprimaermitKM-74496,others,1,False,4.444444444
+left_vein,autoPET,PETCT_1291700093_07-13-2003-NA-PET-CTGanzkoerperprimaermitKM-76048,others,1,False,25.64102564
+left_vein,autoPET,PETCT_1472967bef_12-21-2002-NA-PET-CTGanzkoerperprimaermitKM-48645,others,1,False,59.57446809
+left_vein,autoPET,PETCT_1e43e3d692_09-19-2002-NA-PET-CTGanzkoerperprimaermitKM-73301,others,1,False,51.1627907
+left_vein,autoPET,PETCT_2122b88719_09-09-2006-NA-UnspecifiedCT-98490,others,1,False,37.77777778
+left_vein,autoPET,PETCT_234f8427c0_12-03-2005-NA-PET-CTGanzkoerperprimaermitKM-49172,others,1,False,13.88888889
+left_vein,autoPET,PETCT_2b29531d8c_10-16-2005-NA-PET-CTGanzkoerperprimaermitKM-56534,others,1,False,25
+left_vein,autoPET,PETCT_2e97a9e5c2_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-00442,others,1,False,74.41860465
+left_vein,autoPET,PETCT_3c71e8f518_12-11-2000-NA-PET-CTGanzkoerperprimaermitKM-59350,others,1,False,45.28301887
+left_vein,autoPET,PETCT_465176d213_05-16-2002-NA-PET-CTGanzkoerperprimaermitKM-77090,others,1,False,76.59574468
+left_vein,autoPET,PETCT_4cc808d16f_06-11-2006-NA-PET-CTGanzkoerperprimaermitKM-36881,others,1,False,58.18181818
+left_vein,autoPET,PETCT_53ccb9efbb_12-15-2005-NA-PET-CTGanzkoerperprimaermitKM-33641,others,1,False,88.0952381
+left_vein,autoPET,PETCT_59e6d1de22_08-06-2005-NA-PET-CTGanzkoerperprimaermitKM-59516,others,1,False,60.78431373
+left_vein,autoPET,PETCT_5f569fb737_09-12-2002-NA-PET-CTGanzkoerperprimaermitKM-70669,others,1,False,25
+left_vein,autoPET,PETCT_607c1b38e3_04-14-2007-NA-PET-CTGanzkoerperprimaermitKM-59817,others,1,False,2.777777778
+left_vein,autoPET,PETCT_71ac560ffe_03-19-2007-NA-PET-CTGanzkoerperprimaermitKM-20185,others,1,False,22.52252252
+left_vein,autoPET,PETCT_71ae114917_04-13-2003-NA-PET-CTGanzkoerperprimaermitKM-89747,others,1,False,64.58333333
+left_vein,autoPET,PETCT_7948aa0e26_08-10-2001-NA-PET-CTGanzkoerperprimaermitKM-23662,others,1,False,40.81632653
+left_vein,autoPET,PETCT_7a3a27371a_04-13-2006-NA-PET-CTGanzkoerperprimaermitKM-47449,others,1,False,50
+left_vein,autoPET,PETCT_83e4c5b578_03-11-2006-NA-PET-CTGanzkoerperprimaermitKM-45776,others,1,False,28.84615385
+left_vein,autoPET,PETCT_af73b85f2c_06-19-2003-NA-PET-CTGanzkoerperprimaermitKM-19562,others,1,False,55.38461538
+left_vein,autoPET,PETCT_b899150306_08-11-2002-NA-PET-CTGanzkoerperprimaermitKM-26543,others,1,False,47.5
+left_vein,autoPET,PETCT_be3e55a32f_04-05-2001-NA-PET-CTGanzkoerperprimaermitKM-98009,others,1,False,58.92857143
+left_vein,autoPET,PETCT_c32e1daf9b_02-02-2003-NA-PET-CTGanzkoerperprimaermitKM-73090,others,1,False,55.29411765
+left_vein,autoPET,PETCT_cbbc9e2879_06-28-2007-NA-PET-CTGanzkoerperprimaermitKM-35581,others,1,False,65.2173913
+left_vein,autoPET,PETCT_d539f5a88b_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88842,others,1,False,66.66666667
+left_vein,autoPET,PETCT_dc15c1d9bb_06-03-2005-NA-PET-CTGanzkoerperprimaermitKM-22192,others,1,False,36.73469388
+left_vein,autoPET,PETCT_f4813007a0_11-25-2000-NA-PET-CTGanzkoerperprimaermitKM-79113,others,1,False,4.651162791
+left_vein,autoPET,PETCT_f603eeceba_03-17-2003-NA-PET-CTGanzkoerperprimaermitKM-29929,others,1,False,44.44444444
+left_vein,autoPET,PETCT_fde79b6aa9_02-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88403,others,1,False,51.02040816
+left_vein,AMOS,amos_0038,others,2,False,76.47058824
+left_vein,AMOS,amos_0249,others,2,False,26.19047619
+left_vein,AMOS,amos_0436,others,2,False,40.81632653
+left_vein,SAROS,case_026,others,2,False,58.33333333
+left_vein,SAROS,case_065,others,2,False,29.41176471
+left_vein,SAROS,case_081,others,2,False,46.66666667
+left_vein,SAROS,case_084,others,2,False,89.79591837
+left_vein,SAROS,case_102,others,2,False,36.84210526
+left_vein,SAROS,case_146,others,2,False,69.84126984
+left_vein,SAROS,case_710,others,2,False,48.7804878
+left_vein,autoPET,PETCT_04606080a0_02-20-2003-NA-PET-CTGanzkoerperprimaermitKM-22538,others,2,False,50
+left_vein,autoPET,PETCT_048981112f_07-31-2005-NA-UnspecifiedCTABDOMEN-50330,others,2,False,60.37735849
+left_vein,autoPET,PETCT_06a46414eb_03-12-2006-NA-PET-CTGanzkoerperprimaermitKM-38502,others,2,False,45.45454545
+left_vein,autoPET,PETCT_0fa313309d_10-03-2005-NA-PET-CTGanzkoerperprimaermitKM-74496,others,2,False,6.818181818
+left_vein,autoPET,PETCT_1291700093_07-13-2003-NA-PET-CTGanzkoerperprimaermitKM-76048,others,2,False,48.71794872
+left_vein,autoPET,PETCT_1472967bef_12-21-2002-NA-PET-CTGanzkoerperprimaermitKM-48645,others,2,False,51.06382979
+left_vein,autoPET,PETCT_1e43e3d692_09-19-2002-NA-PET-CTGanzkoerperprimaermitKM-73301,others,2,False,47.72727273
+left_vein,autoPET,PETCT_2122b88719_09-09-2006-NA-UnspecifiedCT-98490,others,2,False,71.11111111
+left_vein,autoPET,PETCT_234f8427c0_12-03-2005-NA-PET-CTGanzkoerperprimaermitKM-49172,others,2,False,17.80821918
+left_vein,autoPET,PETCT_2b29531d8c_10-16-2005-NA-PET-CTGanzkoerperprimaermitKM-56534,others,2,False,25.84269663
+left_vein,autoPET,PETCT_2e97a9e5c2_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-00442,others,2,False,83.90804598
+left_vein,autoPET,PETCT_3c71e8f518_12-11-2000-NA-PET-CTGanzkoerperprimaermitKM-59350,others,2,False,49.05660377
+left_vein,autoPET,PETCT_465176d213_05-16-2002-NA-PET-CTGanzkoerperprimaermitKM-77090,others,2,False,63.82978723
+left_vein,autoPET,PETCT_4cc808d16f_06-11-2006-NA-PET-CTGanzkoerperprimaermitKM-36881,others,2,False,56.36363636
+left_vein,autoPET,PETCT_53ccb9efbb_12-15-2005-NA-PET-CTGanzkoerperprimaermitKM-33641,others,2,False,88.37209302
+left_vein,autoPET,PETCT_59e6d1de22_08-06-2005-NA-PET-CTGanzkoerperprimaermitKM-59516,others,2,False,52.94117647
+left_vein,autoPET,PETCT_5f569fb737_09-12-2002-NA-PET-CTGanzkoerperprimaermitKM-70669,others,2,False,15.90909091
+left_vein,autoPET,PETCT_607c1b38e3_04-14-2007-NA-PET-CTGanzkoerperprimaermitKM-59817,others,2,False,-1.408450704
+left_vein,autoPET,PETCT_71ac560ffe_03-19-2007-NA-PET-CTGanzkoerperprimaermitKM-20185,others,2,False,10.09174312
+left_vein,autoPET,PETCT_71ae114917_04-13-2003-NA-PET-CTGanzkoerperprimaermitKM-89747,others,2,False,61.2244898
+left_vein,autoPET,PETCT_7948aa0e26_08-10-2001-NA-PET-CTGanzkoerperprimaermitKM-23662,others,2,False,38.29787234
+left_vein,autoPET,PETCT_7a3a27371a_04-13-2006-NA-PET-CTGanzkoerperprimaermitKM-47449,others,2,False,46.08695652
+left_vein,autoPET,PETCT_83e4c5b578_03-11-2006-NA-PET-CTGanzkoerperprimaermitKM-45776,others,2,False,36.53846154
+left_vein,autoPET,PETCT_af73b85f2c_06-19-2003-NA-PET-CTGanzkoerperprimaermitKM-19562,others,2,False,59.09090909
+left_vein,autoPET,PETCT_b899150306_08-11-2002-NA-PET-CTGanzkoerperprimaermitKM-26543,others,2,False,51.2195122
+left_vein,autoPET,PETCT_be3e55a32f_04-05-2001-NA-PET-CTGanzkoerperprimaermitKM-98009,others,2,False,51.78571429
+left_vein,autoPET,PETCT_c32e1daf9b_02-02-2003-NA-PET-CTGanzkoerperprimaermitKM-73090,others,2,False,55.81395349
+left_vein,autoPET,PETCT_cbbc9e2879_06-28-2007-NA-PET-CTGanzkoerperprimaermitKM-35581,others,2,False,74.46808511
+left_vein,autoPET,PETCT_d539f5a88b_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88842,others,2,False,71.11111111
+left_vein,autoPET,PETCT_dc15c1d9bb_06-03-2005-NA-PET-CTGanzkoerperprimaermitKM-22192,others,2,False,40.81632653
+left_vein,autoPET,PETCT_f4813007a0_11-25-2000-NA-PET-CTGanzkoerperprimaermitKM-79113,others,2,False,9.302325581
+left_vein,autoPET,PETCT_f603eeceba_03-17-2003-NA-PET-CTGanzkoerperprimaermitKM-29929,others,2,False,57.30337079
+left_vein,autoPET,PETCT_fde79b6aa9_02-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88403,others,2,False,40.42553191
+left_vein,AMOS,amos_0038,half,1,False,70.90909091
+left_vein,AMOS,amos_0249,half,1,True,
+left_vein,AMOS,amos_0436,half,1,True,
+left_vein,SAROS,case_026,half,1,True,
+left_vein,SAROS,case_065,half,1,False,29.41176471
+left_vein,SAROS,case_081,half,1,True,
+left_vein,SAROS,case_084,half,1,False,94.23076923
+left_vein,SAROS,case_102,half,1,False,30.35714286
+left_vein,SAROS,case_146,half,1,False,81.96721311
+left_vein,SAROS,case_710,half,1,False,53.65853659
+left_vein,autoPET,PETCT_04606080a0_02-20-2003-NA-PET-CTGanzkoerperprimaermitKM-22538,half,1,False,85.71428571
+left_vein,autoPET,PETCT_048981112f_07-31-2005-NA-UnspecifiedCTABDOMEN-50330,half,1,False,69.36936937
+left_vein,autoPET,PETCT_06a46414eb_03-12-2006-NA-PET-CTGanzkoerperprimaermitKM-38502,half,1,False,47.72727273
+left_vein,autoPET,PETCT_0fa313309d_10-03-2005-NA-PET-CTGanzkoerperprimaermitKM-74496,half,1,False,26.66666667
+left_vein,autoPET,PETCT_1291700093_07-13-2003-NA-PET-CTGanzkoerperprimaermitKM-76048,half,1,True,
+left_vein,autoPET,PETCT_1472967bef_12-21-2002-NA-PET-CTGanzkoerperprimaermitKM-48645,half,1,True,
+left_vein,autoPET,PETCT_1e43e3d692_09-19-2002-NA-PET-CTGanzkoerperprimaermitKM-73301,half,1,True,
+left_vein,autoPET,PETCT_2122b88719_09-09-2006-NA-UnspecifiedCT-98490,half,1,False,40.65934066
+left_vein,autoPET,PETCT_234f8427c0_12-03-2005-NA-PET-CTGanzkoerperprimaermitKM-49172,half,1,True,
+left_vein,autoPET,PETCT_2b29531d8c_10-16-2005-NA-PET-CTGanzkoerperprimaermitKM-56534,half,1,False,88.63636364
+left_vein,autoPET,PETCT_2e97a9e5c2_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-00442,half,1,False,83.90804598
+left_vein,autoPET,PETCT_3c71e8f518_12-11-2000-NA-PET-CTGanzkoerperprimaermitKM-59350,half,1,False,70.87378641
+left_vein,autoPET,PETCT_465176d213_05-16-2002-NA-PET-CTGanzkoerperprimaermitKM-77090,half,1,True,
+left_vein,autoPET,PETCT_4cc808d16f_06-11-2006-NA-PET-CTGanzkoerperprimaermitKM-36881,half,1,True,
+left_vein,autoPET,PETCT_53ccb9efbb_12-15-2005-NA-PET-CTGanzkoerperprimaermitKM-33641,half,1,False,78.04878049
+left_vein,autoPET,PETCT_59e6d1de22_08-06-2005-NA-PET-CTGanzkoerperprimaermitKM-59516,half,1,False,62.26415094
+left_vein,autoPET,PETCT_5f569fb737_09-12-2002-NA-PET-CTGanzkoerperprimaermitKM-70669,half,1,False,88.37209302
+left_vein,autoPET,PETCT_607c1b38e3_04-14-2007-NA-PET-CTGanzkoerperprimaermitKM-59817,half,1,True,
+left_vein,autoPET,PETCT_71ac560ffe_03-19-2007-NA-PET-CTGanzkoerperprimaermitKM-20185,half,1,False,87.27272727
+left_vein,autoPET,PETCT_71ae114917_04-13-2003-NA-PET-CTGanzkoerperprimaermitKM-89747,half,1,True,
+left_vein,autoPET,PETCT_7948aa0e26_08-10-2001-NA-PET-CTGanzkoerperprimaermitKM-23662,half,1,True,
+left_vein,autoPET,PETCT_7a3a27371a_04-13-2006-NA-PET-CTGanzkoerperprimaermitKM-47449,half,1,False,46.55172414
+left_vein,autoPET,PETCT_83e4c5b578_03-11-2006-NA-PET-CTGanzkoerperprimaermitKM-45776,half,1,False,94.23076923
+left_vein,autoPET,PETCT_af73b85f2c_06-19-2003-NA-PET-CTGanzkoerperprimaermitKM-19562,half,1,True,
+left_vein,autoPET,PETCT_b899150306_08-11-2002-NA-PET-CTGanzkoerperprimaermitKM-26543,half,1,False,86.48648649
+left_vein,autoPET,PETCT_be3e55a32f_04-05-2001-NA-PET-CTGanzkoerperprimaermitKM-98009,half,1,False,64.1509434
+left_vein,autoPET,PETCT_c32e1daf9b_02-02-2003-NA-PET-CTGanzkoerperprimaermitKM-73090,half,1,True,
+left_vein,autoPET,PETCT_cbbc9e2879_06-28-2007-NA-PET-CTGanzkoerperprimaermitKM-35581,half,1,True,
+left_vein,autoPET,PETCT_d539f5a88b_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88842,half,1,False,80
+left_vein,autoPET,PETCT_dc15c1d9bb_06-03-2005-NA-PET-CTGanzkoerperprimaermitKM-22192,half,1,True,
+left_vein,autoPET,PETCT_f4813007a0_11-25-2000-NA-PET-CTGanzkoerperprimaermitKM-79113,half,1,False,53.33333333
+left_vein,autoPET,PETCT_f603eeceba_03-17-2003-NA-PET-CTGanzkoerperprimaermitKM-29929,half,1,True,
+left_vein,autoPET,PETCT_fde79b6aa9_02-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88403,half,1,False,44.89795918
+left_vein,AMOS,amos_0038,half,2,False,94.33962264
+left_vein,AMOS,amos_0249,half,2,True,
+left_vein,AMOS,amos_0436,half,2,False,61.2244898
+left_vein,SAROS,case_026,half,2,True,
+left_vein,SAROS,case_065,half,2,False,43.1372549
+left_vein,SAROS,case_081,half,2,True,
+left_vein,SAROS,case_084,half,2,True,
+left_vein,SAROS,case_102,half,2,False,57.14285714
+left_vein,SAROS,case_146,half,2,False,79.31034483
+left_vein,SAROS,case_710,half,2,False,92.68292683
+left_vein,autoPET,PETCT_04606080a0_02-20-2003-NA-PET-CTGanzkoerperprimaermitKM-22538,half,2,False,89.58333333
+left_vein,autoPET,PETCT_048981112f_07-31-2005-NA-UnspecifiedCTABDOMEN-50330,half,2,False,65.13761468
+left_vein,autoPET,PETCT_06a46414eb_03-12-2006-NA-PET-CTGanzkoerperprimaermitKM-38502,half,2,False,72.72727273
+left_vein,autoPET,PETCT_0fa313309d_10-03-2005-NA-PET-CTGanzkoerperprimaermitKM-74496,half,2,False,44.44444444
+left_vein,autoPET,PETCT_1291700093_07-13-2003-NA-PET-CTGanzkoerperprimaermitKM-76048,half,2,True,
+left_vein,autoPET,PETCT_1472967bef_12-21-2002-NA-PET-CTGanzkoerperprimaermitKM-48645,half,2,True,
+left_vein,autoPET,PETCT_1e43e3d692_09-19-2002-NA-PET-CTGanzkoerperprimaermitKM-73301,half,2,False,88.37209302
+left_vein,autoPET,PETCT_2122b88719_09-09-2006-NA-UnspecifiedCT-98490,half,2,False,75.55555556
+left_vein,autoPET,PETCT_234f8427c0_12-03-2005-NA-PET-CTGanzkoerperprimaermitKM-49172,half,2,True,
+left_vein,autoPET,PETCT_2b29531d8c_10-16-2005-NA-PET-CTGanzkoerperprimaermitKM-56534,half,2,False,75
+left_vein,autoPET,PETCT_2e97a9e5c2_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-00442,half,2,True,
+left_vein,autoPET,PETCT_3c71e8f518_12-11-2000-NA-PET-CTGanzkoerperprimaermitKM-59350,half,2,False,63.46153846
+left_vein,autoPET,PETCT_465176d213_05-16-2002-NA-PET-CTGanzkoerperprimaermitKM-77090,half,2,True,
+left_vein,autoPET,PETCT_4cc808d16f_06-11-2006-NA-PET-CTGanzkoerperprimaermitKM-36881,half,2,True,
+left_vein,autoPET,PETCT_53ccb9efbb_12-15-2005-NA-PET-CTGanzkoerperprimaermitKM-33641,half,2,False,93.02325581
+left_vein,autoPET,PETCT_59e6d1de22_08-06-2005-NA-PET-CTGanzkoerperprimaermitKM-59516,half,2,False,68.62745098
+left_vein,autoPET,PETCT_5f569fb737_09-12-2002-NA-PET-CTGanzkoerperprimaermitKM-70669,half,2,False,46.51162791
+left_vein,autoPET,PETCT_607c1b38e3_04-14-2007-NA-PET-CTGanzkoerperprimaermitKM-59817,half,2,True,
+left_vein,autoPET,PETCT_71ac560ffe_03-19-2007-NA-PET-CTGanzkoerperprimaermitKM-20185,half,2,False,35.18518519
+left_vein,autoPET,PETCT_71ae114917_04-13-2003-NA-PET-CTGanzkoerperprimaermitKM-89747,half,2,True,
+left_vein,autoPET,PETCT_7948aa0e26_08-10-2001-NA-PET-CTGanzkoerperprimaermitKM-23662,half,2,True,
+left_vein,autoPET,PETCT_7a3a27371a_04-13-2006-NA-PET-CTGanzkoerperprimaermitKM-47449,half,2,False,93.87755102
+left_vein,autoPET,PETCT_83e4c5b578_03-11-2006-NA-PET-CTGanzkoerperprimaermitKM-45776,half,2,False,51.92307692
+left_vein,autoPET,PETCT_af73b85f2c_06-19-2003-NA-PET-CTGanzkoerperprimaermitKM-19562,half,2,True,
+left_vein,autoPET,PETCT_b899150306_08-11-2002-NA-PET-CTGanzkoerperprimaermitKM-26543,half,2,False,86.48648649
+left_vein,autoPET,PETCT_be3e55a32f_04-05-2001-NA-PET-CTGanzkoerperprimaermitKM-98009,half,2,False,82.85714286
+left_vein,autoPET,PETCT_c32e1daf9b_02-02-2003-NA-PET-CTGanzkoerperprimaermitKM-73090,half,2,True,
+left_vein,autoPET,PETCT_cbbc9e2879_06-28-2007-NA-PET-CTGanzkoerperprimaermitKM-35581,half,2,True,
+left_vein,autoPET,PETCT_d539f5a88b_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88842,half,2,False,80
+left_vein,autoPET,PETCT_dc15c1d9bb_06-03-2005-NA-PET-CTGanzkoerperprimaermitKM-22192,half,2,True,
+left_vein,autoPET,PETCT_f4813007a0_11-25-2000-NA-PET-CTGanzkoerperprimaermitKM-79113,half,2,True,
+left_vein,autoPET,PETCT_f603eeceba_03-17-2003-NA-PET-CTGanzkoerperprimaermitKM-29929,half,2,True,
+left_vein,autoPET,PETCT_fde79b6aa9_02-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88403,half,2,False,81.44329897
+left_artery,AMOS,amos_0025,"CT, strict threshold",0,False,-5.555555556
+left_artery,AMOS,amos_0038,"CT, strict threshold",0,False,-31.25
+left_artery,AMOS,amos_0062,"CT, strict threshold",0,False,-5
+left_artery,AMOS,amos_0097,"CT, strict threshold",0,False,0
+left_artery,AMOS,amos_0221,"CT, strict threshold",0,False,17.14285714
+left_artery,AMOS,amos_0247,"CT, strict threshold",0,False,-9.523809524
+left_artery,AMOS,amos_0249,"CT, strict threshold",0,False,15.38461538
+left_artery,AMOS,amos_0335,"CT, strict threshold",0,False,-8.695652174
+left_artery,AMOS,amos_0416,"CT, strict threshold",0,False,13.33333333
+left_artery,AMOS,amos_0425,"CT, strict threshold",0,False,0
+left_artery,AMOS,amos_0432,"CT, strict threshold",0,False,-19.23076923
+left_artery,AMOS,amos_0436,"CT, strict threshold",0,False,-25.80645161
+left_artery,AMOS,amos_0460,"CT, strict threshold",0,False,36.36363636
+left_artery,SAROS,case_026,"CT, strict threshold",0,False,-9.375
+left_artery,SAROS,case_060,"CT, strict threshold",0,False,-8
+left_artery,SAROS,case_061,"CT, strict threshold",0,False,-53.33333333
+left_artery,SAROS,case_065,"CT, strict threshold",0,False,0
+left_artery,SAROS,case_081,"CT, strict threshold",0,False,12.90322581
+left_artery,SAROS,case_084,"CT, strict threshold",0,False,-10.52631579
+left_artery,SAROS,case_102,"CT, strict threshold",0,False,30.76923077
+left_artery,SAROS,case_115,"CT, strict threshold",0,False,-4.545454545
+left_artery,SAROS,case_137,"CT, strict threshold",0,False,0
+left_artery,SAROS,case_145,"CT, strict threshold",0,False,-5
+left_artery,SAROS,case_696,"CT, strict threshold",0,False,61.53846154
+left_artery,SAROS,case_710,"CT, strict threshold",0,False,33.33333333
+left_artery,autoPET,PETCT_04606080a0_02-20-2003-NA-PET-CTGanzkoerperprimaermitKM-22538,"CT, strict threshold",0,False,14.81481481
+left_artery,autoPET,PETCT_048981112f_07-31-2005-NA-UnspecifiedCTABDOMEN-50330,"CT, strict threshold",0,False,81.48148148
+left_artery,autoPET,PETCT_06a46414eb_03-12-2006-NA-PET-CTGanzkoerperprimaermitKM-38502,"CT, strict threshold",0,False,-12.5
+left_artery,autoPET,PETCT_0fa313309d_10-03-2005-NA-PET-CTGanzkoerperprimaermitKM-74496,"CT, strict threshold",0,False,3.125
+left_artery,autoPET,PETCT_1291700093_07-13-2003-NA-PET-CTGanzkoerperprimaermitKM-76048,"CT, strict threshold",0,False,-17.39130435
+left_artery,autoPET,PETCT_13f476b02b_11-19-2001-NA-PET-CTGanzkoerperprimaermitKM-03903,"CT, strict threshold",0,False,3.571428571
+left_artery,autoPET,PETCT_1472967bef_12-21-2002-NA-PET-CTGanzkoerperprimaermitKM-48645,"CT, strict threshold",0,False,6.666666667
+left_artery,autoPET,PETCT_1e43e3d692_09-19-2002-NA-PET-CTGanzkoerperprimaermitKM-73301,"CT, strict threshold",0,False,0
+left_artery,autoPET,PETCT_2122b88719_09-09-2006-NA-UnspecifiedCT-98490,"CT, strict threshold",0,False,13.79310345
+left_artery,autoPET,PETCT_234f8427c0_12-03-2005-NA-PET-CTGanzkoerperprimaermitKM-49172,"CT, strict threshold",0,False,-8
+left_artery,autoPET,PETCT_2791a0b3c2_08-29-2005-NA-PET-CTGanzkoerperprimaermitKM-72347,"CT, strict threshold",0,False,-9.523809524
+left_artery,autoPET,PETCT_2b29531d8c_10-16-2005-NA-PET-CTGanzkoerperprimaermitKM-56534,"CT, strict threshold",0,False,5.714285714
+left_artery,autoPET,PETCT_2e97a9e5c2_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-00442,"CT, strict threshold",0,False,0
+left_artery,autoPET,PETCT_3c71e8f518_12-11-2000-NA-PET-CTGanzkoerperprimaermitKM-59350,"CT, strict threshold",0,False,31.11111111
+left_artery,autoPET,PETCT_465176d213_05-16-2002-NA-PET-CTGanzkoerperprimaermitKM-77090,"CT, strict threshold",0,False,-38.0952381
+left_artery,autoPET,PETCT_4cc808d16f_06-11-2006-NA-PET-CTGanzkoerperprimaermitKM-36881,"CT, strict threshold",0,False,-14.81481481
+left_artery,autoPET,PETCT_515c40c4a6_07-24-2006-NA-PET-CTGanzkoerperprimaermitKM-06231,"CT, strict threshold",0,False,-9.523809524
+left_artery,autoPET,PETCT_53ccb9efbb_12-15-2005-NA-PET-CTGanzkoerperprimaermitKM-33641,"CT, strict threshold",0,False,0
+left_artery,autoPET,PETCT_59e6d1de22_08-06-2005-NA-PET-CTGanzkoerperprimaermitKM-59516,"CT, strict threshold",0,False,0
+left_artery,autoPET,PETCT_5f569fb737_09-12-2002-NA-PET-CTGanzkoerperprimaermitKM-70669,"CT, strict threshold",0,False,-11.42857143
+left_artery,autoPET,PETCT_607c1b38e3_04-14-2007-NA-PET-CTGanzkoerperprimaermitKM-59817,"CT, strict threshold",0,False,-6.896551724
+left_artery,autoPET,PETCT_71ac560ffe_03-19-2007-NA-PET-CTGanzkoerperprimaermitKM-20185,"CT, strict threshold",0,False,0
+left_artery,autoPET,PETCT_71ae114917_04-13-2003-NA-PET-CTGanzkoerperprimaermitKM-89747,"CT, strict threshold",0,False,-21.05263158
+left_artery,autoPET,PETCT_7948aa0e26_08-10-2001-NA-PET-CTGanzkoerperprimaermitKM-23662,"CT, strict threshold",0,False,-31.25
+left_artery,autoPET,PETCT_7a3a27371a_04-13-2006-NA-PET-CTGanzkoerperprimaermitKM-47449,"CT, strict threshold",0,False,8
+left_artery,autoPET,PETCT_83e4c5b578_03-11-2006-NA-PET-CTGanzkoerperprimaermitKM-45776,"CT, strict threshold",0,False,5.714285714
+left_artery,autoPET,PETCT_8838c53a63_05-22-2005-NA-PET-CTGanzkoerperprimaermitKM-35455,"CT, strict threshold",0,False,-19.04761905
+left_artery,autoPET,PETCT_ad7cd4a9d2_10-02-2003-NA-UnspecifiedCTABDOMEN-67897,"CT, strict threshold",0,False,-8.771929825
+left_artery,autoPET,PETCT_af73b85f2c_06-19-2003-NA-PET-CTGanzkoerperprimaermitKM-19562,"CT, strict threshold",0,False,0
+left_artery,autoPET,PETCT_b899150306_08-11-2002-NA-PET-CTGanzkoerperprimaermitKM-26543,"CT, strict threshold",0,False,-17.39130435
+left_artery,autoPET,PETCT_be3e55a32f_04-05-2001-NA-PET-CTGanzkoerperprimaermitKM-98009,"CT, strict threshold",0,False,15.90909091
+left_artery,autoPET,PETCT_c32e1daf9b_02-02-2003-NA-PET-CTGanzkoerperprimaermitKM-73090,"CT, strict threshold",0,False,-19.04761905
+left_artery,autoPET,PETCT_cbbc9e2879_06-28-2007-NA-PET-CTGanzkoerperprimaermitKM-35581,"CT, strict threshold",0,False,22.22222222
+left_artery,autoPET,PETCT_d3208ff062_03-14-2003-NA-PET-CTGanzkoerperprimaermitKM-85521,"CT, strict threshold",0,False,2.777777778
+left_artery,autoPET,PETCT_d539f5a88b_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88842,"CT, strict threshold",0,False,25
+left_artery,autoPET,PETCT_dc15c1d9bb_06-03-2005-NA-PET-CTGanzkoerperprimaermitKM-22192,"CT, strict threshold",0,False,6.060606061
+left_artery,autoPET,PETCT_e4712dc58c_02-12-1999-NA-PET-CTGanzkoerperprimaermitKM-56899,"CT, strict threshold",0,False,19.35483871
+left_artery,autoPET,PETCT_ede28cc3c2_01-04-2001-NA-PET-CTGanzkoerperprimaermitKM-27819,"CT, strict threshold",0,False,-7.407407407
+left_artery,autoPET,PETCT_f4813007a0_11-25-2000-NA-PET-CTGanzkoerperprimaermitKM-79113,"CT, strict threshold",0,False,0
+left_artery,autoPET,PETCT_f603eeceba_03-17-2003-NA-PET-CTGanzkoerperprimaermitKM-29929,"CT, strict threshold",0,False,6.896551724
+left_artery,autoPET,PETCT_fde79b6aa9_02-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88403,"CT, strict threshold",0,False,18.42105263
+left_artery,AMOS,amos_0025,"CT, midpoint threshold",0,False,-7.407407407
+left_artery,AMOS,amos_0038,"CT, midpoint threshold",0,False,-22.72727273
+left_artery,AMOS,amos_0062,"CT, midpoint threshold",0,False,-79.16666667
+left_artery,AMOS,amos_0097,"CT, midpoint threshold",0,False,10.71428571
+left_artery,AMOS,amos_0221,"CT, midpoint threshold",0,False,14.63414634
+left_artery,AMOS,amos_0247,"CT, midpoint threshold",0,False,-7.407407407
+left_artery,AMOS,amos_0249,"CT, midpoint threshold",0,False,13.95348837
+left_artery,AMOS,amos_0335,"CT, midpoint threshold",0,False,-10.71428571
+left_artery,AMOS,amos_0416,"CT, midpoint threshold",0,False,0
+left_artery,AMOS,amos_0425,"CT, midpoint threshold",0,False,0
+left_artery,AMOS,amos_0432,"CT, midpoint threshold",0,False,-15.625
+left_artery,AMOS,amos_0436,"CT, midpoint threshold",0,False,-20.51282051
+left_artery,AMOS,amos_0460,"CT, midpoint threshold",0,False,15.38461538
+left_artery,SAROS,case_026,"CT, midpoint threshold",0,False,-12.12121212
+left_artery,SAROS,case_060,"CT, midpoint threshold",0,False,0
+left_artery,SAROS,case_061,"CT, midpoint threshold",0,False,-38.0952381
+left_artery,SAROS,case_065,"CT, midpoint threshold",0,False,2.631578947
+left_artery,SAROS,case_081,"CT, midpoint threshold",0,False,0
+left_artery,SAROS,case_084,"CT, midpoint threshold",0,False,-8
+left_artery,SAROS,case_102,"CT, midpoint threshold",0,False,23.25581395
+left_artery,SAROS,case_115,"CT, midpoint threshold",0,False,-10.71428571
+left_artery,SAROS,case_137,"CT, midpoint threshold",0,False,-6.896551724
+left_artery,SAROS,case_145,"CT, midpoint threshold",0,False,0
+left_artery,SAROS,case_696,"CT, midpoint threshold",0,False,4.651162791
+left_artery,SAROS,case_710,"CT, midpoint threshold",0,False,15.25423729
+left_artery,autoPET,PETCT_04606080a0_02-20-2003-NA-PET-CTGanzkoerperprimaermitKM-22538,"CT, midpoint threshold",0,False,0
+left_artery,autoPET,PETCT_048981112f_07-31-2005-NA-UnspecifiedCTABDOMEN-50330,"CT, midpoint threshold",0,False,26.02739726
+left_artery,autoPET,PETCT_06a46414eb_03-12-2006-NA-PET-CTGanzkoerperprimaermitKM-38502,"CT, midpoint threshold",0,False,-6.451612903
+left_artery,autoPET,PETCT_0fa313309d_10-03-2005-NA-PET-CTGanzkoerperprimaermitKM-74496,"CT, midpoint threshold",0,False,0
+left_artery,autoPET,PETCT_1291700093_07-13-2003-NA-PET-CTGanzkoerperprimaermitKM-76048,"CT, midpoint threshold",0,False,0
+left_artery,autoPET,PETCT_13f476b02b_11-19-2001-NA-PET-CTGanzkoerperprimaermitKM-03903,"CT, midpoint threshold",0,False,0
+left_artery,autoPET,PETCT_1472967bef_12-21-2002-NA-PET-CTGanzkoerperprimaermitKM-48645,"CT, midpoint threshold",0,False,-1.176470588
+left_artery,autoPET,PETCT_1e43e3d692_09-19-2002-NA-PET-CTGanzkoerperprimaermitKM-73301,"CT, midpoint threshold",0,False,-6.896551724
+left_artery,autoPET,PETCT_2122b88719_09-09-2006-NA-UnspecifiedCT-98490,"CT, midpoint threshold",0,False,-4.761904762
+left_artery,autoPET,PETCT_234f8427c0_12-03-2005-NA-PET-CTGanzkoerperprimaermitKM-49172,"CT, midpoint threshold",0,False,0
+left_artery,autoPET,PETCT_2791a0b3c2_08-29-2005-NA-PET-CTGanzkoerperprimaermitKM-72347,"CT, midpoint threshold",0,False,0
+left_artery,autoPET,PETCT_2b29531d8c_10-16-2005-NA-PET-CTGanzkoerperprimaermitKM-56534,"CT, midpoint threshold",0,False,7.5
+left_artery,autoPET,PETCT_2e97a9e5c2_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-00442,"CT, midpoint threshold",0,False,0
+left_artery,autoPET,PETCT_3c71e8f518_12-11-2000-NA-PET-CTGanzkoerperprimaermitKM-59350,"CT, midpoint threshold",0,False,27.08333333
+left_artery,autoPET,PETCT_465176d213_05-16-2002-NA-PET-CTGanzkoerperprimaermitKM-77090,"CT, midpoint threshold",0,False,-12.90322581
+left_artery,autoPET,PETCT_4cc808d16f_06-11-2006-NA-PET-CTGanzkoerperprimaermitKM-36881,"CT, midpoint threshold",0,False,-11.42857143
+left_artery,autoPET,PETCT_515c40c4a6_07-24-2006-NA-PET-CTGanzkoerperprimaermitKM-06231,"CT, midpoint threshold",0,False,0
+left_artery,autoPET,PETCT_53ccb9efbb_12-15-2005-NA-PET-CTGanzkoerperprimaermitKM-33641,"CT, midpoint threshold",0,False,-8.695652174
+left_artery,autoPET,PETCT_59e6d1de22_08-06-2005-NA-PET-CTGanzkoerperprimaermitKM-59516,"CT, midpoint threshold",0,False,0
+left_artery,autoPET,PETCT_5f569fb737_09-12-2002-NA-PET-CTGanzkoerperprimaermitKM-70669,"CT, midpoint threshold",0,False,-10.25641026
+left_artery,autoPET,PETCT_607c1b38e3_04-14-2007-NA-PET-CTGanzkoerperprimaermitKM-59817,"CT, midpoint threshold",0,False,-18.18181818
+left_artery,autoPET,PETCT_71ac560ffe_03-19-2007-NA-PET-CTGanzkoerperprimaermitKM-20185,"CT, midpoint threshold",0,False,-3.448275862
+left_artery,autoPET,PETCT_71ae114917_04-13-2003-NA-PET-CTGanzkoerperprimaermitKM-89747,"CT, midpoint threshold",0,False,-7.407407407
+left_artery,autoPET,PETCT_7948aa0e26_08-10-2001-NA-PET-CTGanzkoerperprimaermitKM-23662,"CT, midpoint threshold",0,False,-8
+left_artery,autoPET,PETCT_7a3a27371a_04-13-2006-NA-PET-CTGanzkoerperprimaermitKM-47449,"CT, midpoint threshold",0,False,12.90322581
+left_artery,autoPET,PETCT_83e4c5b578_03-11-2006-NA-PET-CTGanzkoerperprimaermitKM-45776,"CT, midpoint threshold",0,False,7.142857143
+left_artery,autoPET,PETCT_8838c53a63_05-22-2005-NA-PET-CTGanzkoerperprimaermitKM-35455,"CT, midpoint threshold",0,False,0
+left_artery,autoPET,PETCT_ad7cd4a9d2_10-02-2003-NA-UnspecifiedCTABDOMEN-67897,"CT, midpoint threshold",0,False,0
+left_artery,autoPET,PETCT_af73b85f2c_06-19-2003-NA-PET-CTGanzkoerperprimaermitKM-19562,"CT, midpoint threshold",0,False,0
+left_artery,autoPET,PETCT_b899150306_08-11-2002-NA-PET-CTGanzkoerperprimaermitKM-26543,"CT, midpoint threshold",0,False,-11.86440678
+left_artery,autoPET,PETCT_be3e55a32f_04-05-2001-NA-PET-CTGanzkoerperprimaermitKM-98009,"CT, midpoint threshold",0,False,4.081632653
+left_artery,autoPET,PETCT_c32e1daf9b_02-02-2003-NA-PET-CTGanzkoerperprimaermitKM-73090,"CT, midpoint threshold",0,False,-4.761904762
+left_artery,autoPET,PETCT_cbbc9e2879_06-28-2007-NA-PET-CTGanzkoerperprimaermitKM-35581,"CT, midpoint threshold",0,False,6.451612903
+left_artery,autoPET,PETCT_d3208ff062_03-14-2003-NA-PET-CTGanzkoerperprimaermitKM-85521,"CT, midpoint threshold",0,False,7.865168539
+left_artery,autoPET,PETCT_d539f5a88b_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88842,"CT, midpoint threshold",0,False,18.51851852
+left_artery,autoPET,PETCT_dc15c1d9bb_06-03-2005-NA-PET-CTGanzkoerperprimaermitKM-22192,"CT, midpoint threshold",0,False,12.5
+left_artery,autoPET,PETCT_e4712dc58c_02-12-1999-NA-PET-CTGanzkoerperprimaermitKM-56899,"CT, midpoint threshold",0,False,5.714285714
+left_artery,autoPET,PETCT_ede28cc3c2_01-04-2001-NA-PET-CTGanzkoerperprimaermitKM-27819,"CT, midpoint threshold",0,False,0
+left_artery,autoPET,PETCT_f4813007a0_11-25-2000-NA-PET-CTGanzkoerperprimaermitKM-79113,"CT, midpoint threshold",0,False,-2.941176471
+left_artery,autoPET,PETCT_f603eeceba_03-17-2003-NA-PET-CTGanzkoerperprimaermitKM-29929,"CT, midpoint threshold",0,False,11.42857143
+left_artery,autoPET,PETCT_fde79b6aa9_02-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88403,"CT, midpoint threshold",0,False,13.95348837
+left_artery,AMOS,amos_0025,total,0,False,14.81481481
+left_artery,AMOS,amos_0038,total,0,False,28.57142857
+left_artery,AMOS,amos_0062,total,0,False,19.35483871
+left_artery,AMOS,amos_0097,total,0,False,19.35483871
+left_artery,AMOS,amos_0221,total,0,False,13.33333333
+left_artery,AMOS,amos_0247,total,0,False,11.42857143
+left_artery,AMOS,amos_0249,total,0,False,4.651162791
+left_artery,AMOS,amos_0335,total,0,False,-5.714285714
+left_artery,AMOS,amos_0416,total,0,False,13.79310345
+left_artery,AMOS,amos_0425,total,0,False,5.405405405
+left_artery,AMOS,amos_0432,total,0,False,5.128205128
+left_artery,AMOS,amos_0436,total,0,False,-22.89156627
+left_artery,AMOS,amos_0460,total,0,False,-2.5
+left_artery,SAROS,case_026,total,0,False,-17.80821918
+left_artery,SAROS,case_060,total,0,False,14.63414634
+left_artery,SAROS,case_061,total,0,False,0
+left_artery,SAROS,case_065,total,0,False,0
+left_artery,SAROS,case_081,total,0,False,-2.631578947
+left_artery,SAROS,case_084,total,0,False,10.81081081
+left_artery,SAROS,case_102,total,0,False,18.60465116
+left_artery,SAROS,case_115,total,0,False,16.21621622
+left_artery,SAROS,case_137,total,0,False,16.21621622
+left_artery,SAROS,case_145,total,0,False,19.35483871
+left_artery,SAROS,case_696,total,0,False,21.27659574
+left_artery,SAROS,case_710,total,0,False,27.5
+left_artery,autoPET,PETCT_04606080a0_02-20-2003-NA-PET-CTGanzkoerperprimaermitKM-22538,total,0,False,10.81081081
+left_artery,autoPET,PETCT_048981112f_07-31-2005-NA-UnspecifiedCTABDOMEN-50330,total,0,False,9.756097561
+left_artery,autoPET,PETCT_06a46414eb_03-12-2006-NA-PET-CTGanzkoerperprimaermitKM-38502,total,0,False,20.51282051
+left_artery,autoPET,PETCT_0fa313309d_10-03-2005-NA-PET-CTGanzkoerperprimaermitKM-74496,total,0,False,4.651162791
+left_artery,autoPET,PETCT_1291700093_07-13-2003-NA-PET-CTGanzkoerperprimaermitKM-76048,total,0,False,0
+left_artery,autoPET,PETCT_13f476b02b_11-19-2001-NA-PET-CTGanzkoerperprimaermitKM-03903,total,0,False,10.25641026
+left_artery,autoPET,PETCT_1472967bef_12-21-2002-NA-PET-CTGanzkoerperprimaermitKM-48645,total,0,False,8.163265306
+left_artery,autoPET,PETCT_1e43e3d692_09-19-2002-NA-PET-CTGanzkoerperprimaermitKM-73301,total,0,False,11.42857143
+left_artery,autoPET,PETCT_2122b88719_09-09-2006-NA-UnspecifiedCT-98490,total,0,False,15.06849315
+left_artery,autoPET,PETCT_234f8427c0_12-03-2005-NA-PET-CTGanzkoerperprimaermitKM-49172,total,0,False,-4.87804878
+left_artery,autoPET,PETCT_2791a0b3c2_08-29-2005-NA-PET-CTGanzkoerperprimaermitKM-72347,total,0,False,10.81081081
+left_artery,autoPET,PETCT_2b29531d8c_10-16-2005-NA-PET-CTGanzkoerperprimaermitKM-56534,total,0,False,10.84337349
+left_artery,autoPET,PETCT_2e97a9e5c2_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-00442,total,0,False,6.451612903
+left_artery,autoPET,PETCT_3c71e8f518_12-11-2000-NA-PET-CTGanzkoerperprimaermitKM-59350,total,0,False,7.843137255
+left_artery,autoPET,PETCT_465176d213_05-16-2002-NA-PET-CTGanzkoerperprimaermitKM-77090,total,0,False,14.63414634
+left_artery,autoPET,PETCT_4cc808d16f_06-11-2006-NA-PET-CTGanzkoerperprimaermitKM-36881,total,0,False,16.27906977
+left_artery,autoPET,PETCT_515c40c4a6_07-24-2006-NA-PET-CTGanzkoerperprimaermitKM-06231,total,0,False,30.3030303
+left_artery,autoPET,PETCT_53ccb9efbb_12-15-2005-NA-PET-CTGanzkoerperprimaermitKM-33641,total,0,False,12.12121212
+left_artery,autoPET,PETCT_59e6d1de22_08-06-2005-NA-PET-CTGanzkoerperprimaermitKM-59516,total,0,False,0
+left_artery,autoPET,PETCT_5f569fb737_09-12-2002-NA-PET-CTGanzkoerperprimaermitKM-70669,total,0,False,-4.651162791
+left_artery,autoPET,PETCT_607c1b38e3_04-14-2007-NA-PET-CTGanzkoerperprimaermitKM-59817,total,0,False,-11.68831169
+left_artery,autoPET,PETCT_71ac560ffe_03-19-2007-NA-PET-CTGanzkoerperprimaermitKM-20185,total,0,False,-10.86956522
+left_artery,autoPET,PETCT_71ae114917_04-13-2003-NA-PET-CTGanzkoerperprimaermitKM-89747,total,0,False,15.38461538
+left_artery,autoPET,PETCT_7948aa0e26_08-10-2001-NA-PET-CTGanzkoerperprimaermitKM-23662,total,0,False,0
+left_artery,autoPET,PETCT_7a3a27371a_04-13-2006-NA-PET-CTGanzkoerperprimaermitKM-47449,total,0,False,16.21621622
+left_artery,autoPET,PETCT_83e4c5b578_03-11-2006-NA-PET-CTGanzkoerperprimaermitKM-45776,total,0,False,-2.173913043
+left_artery,autoPET,PETCT_8838c53a63_05-22-2005-NA-PET-CTGanzkoerperprimaermitKM-35455,total,0,False,5.714285714
+left_artery,autoPET,PETCT_ad7cd4a9d2_10-02-2003-NA-UnspecifiedCTABDOMEN-67897,total,0,False,10.25641026
+left_artery,autoPET,PETCT_af73b85f2c_06-19-2003-NA-PET-CTGanzkoerperprimaermitKM-19562,total,0,False,0
+left_artery,autoPET,PETCT_b899150306_08-11-2002-NA-PET-CTGanzkoerperprimaermitKM-26543,total,0,False,-7.246376812
+left_artery,autoPET,PETCT_be3e55a32f_04-05-2001-NA-PET-CTGanzkoerperprimaermitKM-98009,total,0,False,3.773584906
+left_artery,autoPET,PETCT_c32e1daf9b_02-02-2003-NA-PET-CTGanzkoerperprimaermitKM-73090,total,0,False,1.492537313
+left_artery,autoPET,PETCT_cbbc9e2879_06-28-2007-NA-PET-CTGanzkoerperprimaermitKM-35581,total,0,False,-14.70588235
+left_artery,autoPET,PETCT_d3208ff062_03-14-2003-NA-PET-CTGanzkoerperprimaermitKM-85521,total,0,False,4.444444444
+left_artery,autoPET,PETCT_d539f5a88b_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88842,total,0,False,9.756097561
+left_artery,autoPET,PETCT_dc15c1d9bb_06-03-2005-NA-PET-CTGanzkoerperprimaermitKM-22192,total,0,False,0
+left_artery,autoPET,PETCT_e4712dc58c_02-12-1999-NA-PET-CTGanzkoerperprimaermitKM-56899,total,0,False,13.95348837
+left_artery,autoPET,PETCT_ede28cc3c2_01-04-2001-NA-PET-CTGanzkoerperprimaermitKM-27819,total,0,False,0
+left_artery,autoPET,PETCT_f4813007a0_11-25-2000-NA-PET-CTGanzkoerperprimaermitKM-79113,total,0,False,-11.68831169
+left_artery,autoPET,PETCT_f603eeceba_03-17-2003-NA-PET-CTGanzkoerperprimaermitKM-29929,total,0,False,12.5
+left_artery,autoPET,PETCT_fde79b6aa9_02-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88403,total,0,False,11.9047619
+left_artery,AMOS,amos_0025,intact,1,False,19.35483871
+left_artery,AMOS,amos_0038,intact,1,False,16.21621622
+left_artery,AMOS,amos_0062,intact,1,False,-19.35483871
+left_artery,AMOS,amos_0097,intact,1,False,16.21621622
+left_artery,AMOS,amos_0221,intact,1,False,17.77777778
+left_artery,AMOS,amos_0247,intact,1,False,10.81081081
+left_artery,AMOS,amos_0249,intact,1,False,4.444444444
+left_artery,AMOS,amos_0335,intact,1,False,2.702702703
+left_artery,AMOS,amos_0416,intact,1,False,0
+left_artery,AMOS,amos_0425,intact,1,False,0
+left_artery,AMOS,amos_0432,intact,1,False,0
+left_artery,AMOS,amos_0436,intact,1,False,-18.60465116
+left_artery,AMOS,amos_0460,intact,1,False,-6.172839506
+left_artery,SAROS,case_026,intact,1,False,-8.860759494
+left_artery,SAROS,case_060,intact,1,False,5.128205128
+left_artery,SAROS,case_061,intact,1,False,0
+left_artery,SAROS,case_065,intact,1,False,0
+left_artery,SAROS,case_081,intact,1,False,2.380952381
+left_artery,SAROS,case_084,intact,1,False,0
+left_artery,SAROS,case_102,intact,1,False,13.95348837
+left_artery,SAROS,case_115,intact,1,False,0
+left_artery,SAROS,case_137,intact,1,False,0
+left_artery,SAROS,case_145,intact,1,False,0
+left_artery,SAROS,case_696,intact,1,False,10.63829787
+left_artery,SAROS,case_710,intact,1,False,16.21621622
+left_artery,autoPET,PETCT_04606080a0_02-20-2003-NA-PET-CTGanzkoerperprimaermitKM-22538,intact,1,False,5.128205128
+left_artery,autoPET,PETCT_048981112f_07-31-2005-NA-UnspecifiedCTABDOMEN-50330,intact,1,False,4.87804878
+left_artery,autoPET,PETCT_06a46414eb_03-12-2006-NA-PET-CTGanzkoerperprimaermitKM-38502,intact,1,False,-7.894736842
+left_artery,autoPET,PETCT_0fa313309d_10-03-2005-NA-PET-CTGanzkoerperprimaermitKM-74496,intact,1,False,4.444444444
+left_artery,autoPET,PETCT_1291700093_07-13-2003-NA-PET-CTGanzkoerperprimaermitKM-76048,intact,1,False,9.302325581
+left_artery,autoPET,PETCT_13f476b02b_11-19-2001-NA-PET-CTGanzkoerperprimaermitKM-03903,intact,1,False,-5.128205128
+left_artery,autoPET,PETCT_1472967bef_12-21-2002-NA-PET-CTGanzkoerperprimaermitKM-48645,intact,1,False,-4.081632653
+left_artery,autoPET,PETCT_1e43e3d692_09-19-2002-NA-PET-CTGanzkoerperprimaermitKM-73301,intact,1,False,13.88888889
+left_artery,autoPET,PETCT_2122b88719_09-09-2006-NA-UnspecifiedCT-98490,intact,1,True,
+left_artery,autoPET,PETCT_234f8427c0_12-03-2005-NA-PET-CTGanzkoerperprimaermitKM-49172,intact,1,False,0
+left_artery,autoPET,PETCT_2791a0b3c2_08-29-2005-NA-PET-CTGanzkoerperprimaermitKM-72347,intact,1,False,15.38461538
+left_artery,autoPET,PETCT_2b29531d8c_10-16-2005-NA-PET-CTGanzkoerperprimaermitKM-56534,intact,1,False,13.95348837
+left_artery,autoPET,PETCT_2e97a9e5c2_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-00442,intact,1,False,0
+left_artery,autoPET,PETCT_3c71e8f518_12-11-2000-NA-PET-CTGanzkoerperprimaermitKM-59350,intact,1,False,5.769230769
+left_artery,autoPET,PETCT_465176d213_05-16-2002-NA-PET-CTGanzkoerperprimaermitKM-77090,intact,1,False,0
+left_artery,autoPET,PETCT_4cc808d16f_06-11-2006-NA-PET-CTGanzkoerperprimaermitKM-36881,intact,1,False,8.888888889
+left_artery,autoPET,PETCT_515c40c4a6_07-24-2006-NA-PET-CTGanzkoerperprimaermitKM-06231,intact,1,False,17.14285714
+left_artery,autoPET,PETCT_53ccb9efbb_12-15-2005-NA-PET-CTGanzkoerperprimaermitKM-33641,intact,1,False,0
+left_artery,autoPET,PETCT_59e6d1de22_08-06-2005-NA-PET-CTGanzkoerperprimaermitKM-59516,intact,1,False,4.651162791
+left_artery,autoPET,PETCT_5f569fb737_09-12-2002-NA-PET-CTGanzkoerperprimaermitKM-70669,intact,1,False,-11.62790698
+left_artery,autoPET,PETCT_607c1b38e3_04-14-2007-NA-PET-CTGanzkoerperprimaermitKM-59817,intact,1,False,-10.25641026
+left_artery,autoPET,PETCT_71ac560ffe_03-19-2007-NA-PET-CTGanzkoerperprimaermitKM-20185,intact,1,False,-5.769230769
+left_artery,autoPET,PETCT_71ae114917_04-13-2003-NA-PET-CTGanzkoerperprimaermitKM-89747,intact,1,False,2.631578947
+left_artery,autoPET,PETCT_7948aa0e26_08-10-2001-NA-PET-CTGanzkoerperprimaermitKM-23662,intact,1,False,0
+left_artery,autoPET,PETCT_7a3a27371a_04-13-2006-NA-PET-CTGanzkoerperprimaermitKM-47449,intact,1,False,5.405405405
+left_artery,autoPET,PETCT_83e4c5b578_03-11-2006-NA-PET-CTGanzkoerperprimaermitKM-45776,intact,1,False,-1.075268817
+left_artery,autoPET,PETCT_8838c53a63_05-22-2005-NA-PET-CTGanzkoerperprimaermitKM-35455,intact,1,True,
+left_artery,autoPET,PETCT_ad7cd4a9d2_10-02-2003-NA-UnspecifiedCTABDOMEN-67897,intact,1,False,13.95348837
+left_artery,autoPET,PETCT_af73b85f2c_06-19-2003-NA-PET-CTGanzkoerperprimaermitKM-19562,intact,1,False,-4.081632653
+left_artery,autoPET,PETCT_b899150306_08-11-2002-NA-PET-CTGanzkoerperprimaermitKM-26543,intact,1,False,-2.777777778
+left_artery,autoPET,PETCT_be3e55a32f_04-05-2001-NA-PET-CTGanzkoerperprimaermitKM-98009,intact,1,False,0.9708737864
+left_artery,autoPET,PETCT_c32e1daf9b_02-02-2003-NA-PET-CTGanzkoerperprimaermitKM-73090,intact,1,False,0
+left_artery,autoPET,PETCT_cbbc9e2879_06-28-2007-NA-PET-CTGanzkoerperprimaermitKM-35581,intact,1,False,-16.21621622
+left_artery,autoPET,PETCT_d3208ff062_03-14-2003-NA-PET-CTGanzkoerperprimaermitKM-85521,intact,1,False,0
+left_artery,autoPET,PETCT_d539f5a88b_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88842,intact,1,False,14.94252874
+left_artery,autoPET,PETCT_dc15c1d9bb_06-03-2005-NA-PET-CTGanzkoerperprimaermitKM-22192,intact,1,False,0
+left_artery,autoPET,PETCT_e4712dc58c_02-12-1999-NA-PET-CTGanzkoerperprimaermitKM-56899,intact,1,False,4.651162791
+left_artery,autoPET,PETCT_ede28cc3c2_01-04-2001-NA-PET-CTGanzkoerperprimaermitKM-27819,intact,1,False,-1.234567901
+left_artery,autoPET,PETCT_f4813007a0_11-25-2000-NA-PET-CTGanzkoerperprimaermitKM-79113,intact,1,False,-2.380952381
+left_artery,autoPET,PETCT_f603eeceba_03-17-2003-NA-PET-CTGanzkoerperprimaermitKM-29929,intact,1,False,9.756097561
+left_artery,autoPET,PETCT_fde79b6aa9_02-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88403,intact,1,False,0
+left_artery,AMOS,amos_0025,intact,2,False,48.27586207
+left_artery,AMOS,amos_0038,intact,2,False,16.21621622
+left_artery,AMOS,amos_0062,intact,2,False,0
+left_artery,AMOS,amos_0097,intact,2,False,11.42857143
+left_artery,AMOS,amos_0221,intact,2,False,17.77777778
+left_artery,AMOS,amos_0247,intact,2,False,2.702702703
+left_artery,AMOS,amos_0249,intact,2,False,4.444444444
+left_artery,AMOS,amos_0335,intact,2,False,2.702702703
+left_artery,AMOS,amos_0416,intact,2,False,13.79310345
+left_artery,AMOS,amos_0425,intact,2,False,0
+left_artery,AMOS,amos_0432,intact,2,False,2.272727273
+left_artery,AMOS,amos_0436,intact,2,False,-18.60465116
+left_artery,AMOS,amos_0460,intact,2,False,-7.5
+left_artery,SAROS,case_026,intact,2,False,-5.128205128
+left_artery,SAROS,case_060,intact,2,False,7.5
+left_artery,SAROS,case_061,intact,2,False,-3.333333333
+left_artery,SAROS,case_065,intact,2,False,-4.651162791
+left_artery,SAROS,case_081,intact,2,False,4.651162791
+left_artery,SAROS,case_084,intact,2,False,0
+left_artery,SAROS,case_102,intact,2,False,0
+left_artery,SAROS,case_115,intact,2,False,0
+left_artery,SAROS,case_137,intact,2,False,0
+left_artery,SAROS,case_145,intact,2,False,0
+left_artery,SAROS,case_696,intact,2,False,14.58333333
+left_artery,SAROS,case_710,intact,2,False,16.21621622
+left_artery,autoPET,PETCT_04606080a0_02-20-2003-NA-PET-CTGanzkoerperprimaermitKM-22538,intact,2,False,5.128205128
+left_artery,autoPET,PETCT_048981112f_07-31-2005-NA-UnspecifiedCTABDOMEN-50330,intact,2,False,3.614457831
+left_artery,autoPET,PETCT_06a46414eb_03-12-2006-NA-PET-CTGanzkoerperprimaermitKM-38502,intact,2,False,7.692307692
+left_artery,autoPET,PETCT_0fa313309d_10-03-2005-NA-PET-CTGanzkoerperprimaermitKM-74496,intact,2,False,4.444444444
+left_artery,autoPET,PETCT_1291700093_07-13-2003-NA-PET-CTGanzkoerperprimaermitKM-76048,intact,2,False,-4.87804878
+left_artery,autoPET,PETCT_13f476b02b_11-19-2001-NA-PET-CTGanzkoerperprimaermitKM-03903,intact,2,False,0
+left_artery,autoPET,PETCT_1472967bef_12-21-2002-NA-PET-CTGanzkoerperprimaermitKM-48645,intact,2,False,0
+left_artery,autoPET,PETCT_1e43e3d692_09-19-2002-NA-PET-CTGanzkoerperprimaermitKM-73301,intact,2,False,10.81081081
+left_artery,autoPET,PETCT_2122b88719_09-09-2006-NA-UnspecifiedCT-98490,intact,2,True,
+left_artery,autoPET,PETCT_234f8427c0_12-03-2005-NA-PET-CTGanzkoerperprimaermitKM-49172,intact,2,False,0
+left_artery,autoPET,PETCT_2791a0b3c2_08-29-2005-NA-PET-CTGanzkoerperprimaermitKM-72347,intact,2,False,15.38461538
+left_artery,autoPET,PETCT_2b29531d8c_10-16-2005-NA-PET-CTGanzkoerperprimaermitKM-56534,intact,2,False,13.95348837
+left_artery,autoPET,PETCT_2e97a9e5c2_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-00442,intact,2,False,0
+left_artery,autoPET,PETCT_3c71e8f518_12-11-2000-NA-PET-CTGanzkoerperprimaermitKM-59350,intact,2,False,4.854368932
+left_artery,autoPET,PETCT_465176d213_05-16-2002-NA-PET-CTGanzkoerperprimaermitKM-77090,intact,2,False,4.87804878
+left_artery,autoPET,PETCT_4cc808d16f_06-11-2006-NA-PET-CTGanzkoerperprimaermitKM-36881,intact,2,False,17.0212766
+left_artery,autoPET,PETCT_515c40c4a6_07-24-2006-NA-PET-CTGanzkoerperprimaermitKM-06231,intact,2,False,17.14285714
+left_artery,autoPET,PETCT_53ccb9efbb_12-15-2005-NA-PET-CTGanzkoerperprimaermitKM-33641,intact,2,False,6.060606061
+left_artery,autoPET,PETCT_59e6d1de22_08-06-2005-NA-PET-CTGanzkoerperprimaermitKM-59516,intact,2,False,0
+left_artery,autoPET,PETCT_5f569fb737_09-12-2002-NA-PET-CTGanzkoerperprimaermitKM-70669,intact,2,False,-9.302325581
+left_artery,autoPET,PETCT_607c1b38e3_04-14-2007-NA-PET-CTGanzkoerperprimaermitKM-59817,intact,2,False,-10.25641026
+left_artery,autoPET,PETCT_71ac560ffe_03-19-2007-NA-PET-CTGanzkoerperprimaermitKM-20185,intact,2,False,-0.9900990099
+left_artery,autoPET,PETCT_71ae114917_04-13-2003-NA-PET-CTGanzkoerperprimaermitKM-89747,intact,2,False,9.090909091
+left_artery,autoPET,PETCT_7948aa0e26_08-10-2001-NA-PET-CTGanzkoerperprimaermitKM-23662,intact,2,False,3.125
+left_artery,autoPET,PETCT_7a3a27371a_04-13-2006-NA-PET-CTGanzkoerperprimaermitKM-47449,intact,2,False,10.81081081
+left_artery,autoPET,PETCT_83e4c5b578_03-11-2006-NA-PET-CTGanzkoerperprimaermitKM-45776,intact,2,False,4.255319149
+left_artery,autoPET,PETCT_8838c53a63_05-22-2005-NA-PET-CTGanzkoerperprimaermitKM-35455,intact,2,True,
+left_artery,autoPET,PETCT_ad7cd4a9d2_10-02-2003-NA-UnspecifiedCTABDOMEN-67897,intact,2,False,9.302325581
+left_artery,autoPET,PETCT_af73b85f2c_06-19-2003-NA-PET-CTGanzkoerperprimaermitKM-19562,intact,2,False,-12.24489796
+left_artery,autoPET,PETCT_b899150306_08-11-2002-NA-PET-CTGanzkoerperprimaermitKM-26543,intact,2,False,-2.777777778
+left_artery,autoPET,PETCT_be3e55a32f_04-05-2001-NA-PET-CTGanzkoerperprimaermitKM-98009,intact,2,False,-0.9900990099
+left_artery,autoPET,PETCT_c32e1daf9b_02-02-2003-NA-PET-CTGanzkoerperprimaermitKM-73090,intact,2,False,-1.369863014
+left_artery,autoPET,PETCT_cbbc9e2879_06-28-2007-NA-PET-CTGanzkoerperprimaermitKM-35581,intact,2,False,-17.80821918
+left_artery,autoPET,PETCT_d3208ff062_03-14-2003-NA-PET-CTGanzkoerperprimaermitKM-85521,intact,2,False,6.25
+left_artery,autoPET,PETCT_d539f5a88b_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88842,intact,2,False,15.90909091
+left_artery,autoPET,PETCT_dc15c1d9bb_06-03-2005-NA-PET-CTGanzkoerperprimaermitKM-22192,intact,2,False,0
+left_artery,autoPET,PETCT_e4712dc58c_02-12-1999-NA-PET-CTGanzkoerperprimaermitKM-56899,intact,2,False,4.651162791
+left_artery,autoPET,PETCT_ede28cc3c2_01-04-2001-NA-PET-CTGanzkoerperprimaermitKM-27819,intact,2,False,-1.234567901
+left_artery,autoPET,PETCT_f4813007a0_11-25-2000-NA-PET-CTGanzkoerperprimaermitKM-79113,intact,2,False,-1.176470588
+left_artery,autoPET,PETCT_f603eeceba_03-17-2003-NA-PET-CTGanzkoerperprimaermitKM-29929,intact,2,False,4.87804878
+left_artery,autoPET,PETCT_fde79b6aa9_02-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88403,intact,2,False,-2.272727273
+left_artery,AMOS,amos_0025,vein,1,False,14.81481481
+left_artery,AMOS,amos_0038,vein,1,False,16.21621622
+left_artery,AMOS,amos_0062,vein,1,False,-19.35483871
+left_artery,AMOS,amos_0097,vein,1,False,11.42857143
+left_artery,AMOS,amos_0221,vein,1,False,17.77777778
+left_artery,AMOS,amos_0247,vein,1,False,16.21621622
+left_artery,AMOS,amos_0249,vein,1,False,4.444444444
+left_artery,AMOS,amos_0335,vein,1,False,2.702702703
+left_artery,AMOS,amos_0416,vein,1,False,13.79310345
+left_artery,AMOS,amos_0425,vein,1,False,0
+left_artery,AMOS,amos_0432,vein,1,False,0
+left_artery,AMOS,amos_0436,vein,1,False,-18.60465116
+left_artery,AMOS,amos_0460,vein,1,False,0
+left_artery,SAROS,case_026,vein,1,False,-5.128205128
+left_artery,SAROS,case_060,vein,1,False,5.128205128
+left_artery,SAROS,case_061,vein,1,False,-10.71428571
+left_artery,SAROS,case_065,vein,1,False,-4.651162791
+left_artery,SAROS,case_081,vein,1,False,0
+left_artery,SAROS,case_084,vein,1,False,0
+left_artery,SAROS,case_102,vein,1,False,9.302325581
+left_artery,SAROS,case_115,vein,1,False,0
+left_artery,SAROS,case_137,vein,1,False,0
+left_artery,SAROS,case_145,vein,1,False,0
+left_artery,SAROS,case_696,vein,1,False,14.28571429
+left_artery,SAROS,case_710,vein,1,False,0
+left_artery,autoPET,PETCT_04606080a0_02-20-2003-NA-PET-CTGanzkoerperprimaermitKM-22538,vein,1,False,9.756097561
+left_artery,autoPET,PETCT_048981112f_07-31-2005-NA-UnspecifiedCTABDOMEN-50330,vein,1,False,-4.87804878
+left_artery,autoPET,PETCT_06a46414eb_03-12-2006-NA-PET-CTGanzkoerperprimaermitKM-38502,vein,1,False,-16.21621622
+left_artery,autoPET,PETCT_0fa313309d_10-03-2005-NA-PET-CTGanzkoerperprimaermitKM-74496,vein,1,False,4.444444444
+left_artery,autoPET,PETCT_1291700093_07-13-2003-NA-PET-CTGanzkoerperprimaermitKM-76048,vein,1,False,13.95348837
+left_artery,autoPET,PETCT_13f476b02b_11-19-2001-NA-PET-CTGanzkoerperprimaermitKM-03903,vein,1,False,5.128205128
+left_artery,autoPET,PETCT_1472967bef_12-21-2002-NA-PET-CTGanzkoerperprimaermitKM-48645,vein,1,False,0
+left_artery,autoPET,PETCT_1e43e3d692_09-19-2002-NA-PET-CTGanzkoerperprimaermitKM-73301,vein,1,False,10.81081081
+left_artery,autoPET,PETCT_2122b88719_09-09-2006-NA-UnspecifiedCT-98490,vein,1,True,
+left_artery,autoPET,PETCT_234f8427c0_12-03-2005-NA-PET-CTGanzkoerperprimaermitKM-49172,vein,1,False,0
+left_artery,autoPET,PETCT_2791a0b3c2_08-29-2005-NA-PET-CTGanzkoerperprimaermitKM-72347,vein,1,False,16.21621622
+left_artery,autoPET,PETCT_2b29531d8c_10-16-2005-NA-PET-CTGanzkoerperprimaermitKM-56534,vein,1,False,9.302325581
+left_artery,autoPET,PETCT_2e97a9e5c2_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-00442,vein,1,False,-6.451612903
+left_artery,autoPET,PETCT_3c71e8f518_12-11-2000-NA-PET-CTGanzkoerperprimaermitKM-59350,vein,1,False,10.90909091
+left_artery,autoPET,PETCT_465176d213_05-16-2002-NA-PET-CTGanzkoerperprimaermitKM-77090,vein,1,False,4.87804878
+left_artery,autoPET,PETCT_4cc808d16f_06-11-2006-NA-PET-CTGanzkoerperprimaermitKM-36881,vein,1,False,13.33333333
+left_artery,autoPET,PETCT_515c40c4a6_07-24-2006-NA-PET-CTGanzkoerperprimaermitKM-06231,vein,1,False,28.57142857
+left_artery,autoPET,PETCT_53ccb9efbb_12-15-2005-NA-PET-CTGanzkoerperprimaermitKM-33641,vein,1,False,0
+left_artery,autoPET,PETCT_59e6d1de22_08-06-2005-NA-PET-CTGanzkoerperprimaermitKM-59516,vein,1,False,0
+left_artery,autoPET,PETCT_5f569fb737_09-12-2002-NA-PET-CTGanzkoerperprimaermitKM-70669,vein,1,False,-11.62790698
+left_artery,autoPET,PETCT_607c1b38e3_04-14-2007-NA-PET-CTGanzkoerperprimaermitKM-59817,vein,1,False,-10.25641026
+left_artery,autoPET,PETCT_71ac560ffe_03-19-2007-NA-PET-CTGanzkoerperprimaermitKM-20185,vein,1,False,-3.773584906
+left_artery,autoPET,PETCT_71ae114917_04-13-2003-NA-PET-CTGanzkoerperprimaermitKM-89747,vein,1,False,13.15789474
+left_artery,autoPET,PETCT_7948aa0e26_08-10-2001-NA-PET-CTGanzkoerperprimaermitKM-23662,vein,1,False,0
+left_artery,autoPET,PETCT_7a3a27371a_04-13-2006-NA-PET-CTGanzkoerperprimaermitKM-47449,vein,1,False,10.81081081
+left_artery,autoPET,PETCT_83e4c5b578_03-11-2006-NA-PET-CTGanzkoerperprimaermitKM-45776,vein,1,False,0
+left_artery,autoPET,PETCT_8838c53a63_05-22-2005-NA-PET-CTGanzkoerperprimaermitKM-35455,vein,1,True,
+left_artery,autoPET,PETCT_ad7cd4a9d2_10-02-2003-NA-UnspecifiedCTABDOMEN-67897,vein,1,False,9.756097561
+left_artery,autoPET,PETCT_af73b85f2c_06-19-2003-NA-PET-CTGanzkoerperprimaermitKM-19562,vein,1,False,0
+left_artery,autoPET,PETCT_b899150306_08-11-2002-NA-PET-CTGanzkoerperprimaermitKM-26543,vein,1,False,1.408450704
+left_artery,autoPET,PETCT_be3e55a32f_04-05-2001-NA-PET-CTGanzkoerperprimaermitKM-98009,vein,1,False,-12.87128713
+left_artery,autoPET,PETCT_c32e1daf9b_02-02-2003-NA-PET-CTGanzkoerperprimaermitKM-73090,vein,1,False,-5.714285714
+left_artery,autoPET,PETCT_cbbc9e2879_06-28-2007-NA-PET-CTGanzkoerperprimaermitKM-35581,vein,1,False,2.702702703
+left_artery,autoPET,PETCT_d3208ff062_03-14-2003-NA-PET-CTGanzkoerperprimaermitKM-85521,vein,1,False,0
+left_artery,autoPET,PETCT_d539f5a88b_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88842,vein,1,False,13.95348837
+left_artery,autoPET,PETCT_dc15c1d9bb_06-03-2005-NA-PET-CTGanzkoerperprimaermitKM-22192,vein,1,False,0
+left_artery,autoPET,PETCT_e4712dc58c_02-12-1999-NA-PET-CTGanzkoerperprimaermitKM-56899,vein,1,False,9.302325581
+left_artery,autoPET,PETCT_ede28cc3c2_01-04-2001-NA-PET-CTGanzkoerperprimaermitKM-27819,vein,1,False,-5.128205128
+left_artery,autoPET,PETCT_f4813007a0_11-25-2000-NA-PET-CTGanzkoerperprimaermitKM-79113,vein,1,False,-6.172839506
+left_artery,autoPET,PETCT_f603eeceba_03-17-2003-NA-PET-CTGanzkoerperprimaermitKM-29929,vein,1,False,9.756097561
+left_artery,autoPET,PETCT_fde79b6aa9_02-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88403,vein,1,False,1.149425287
+left_artery,AMOS,amos_0025,vein,2,False,25.80645161
+left_artery,AMOS,amos_0038,vein,2,False,16.21621622
+left_artery,AMOS,amos_0062,vein,2,False,-19.35483871
+left_artery,AMOS,amos_0097,vein,2,False,6.060606061
+left_artery,AMOS,amos_0221,vein,2,False,17.77777778
+left_artery,AMOS,amos_0247,vein,2,False,16.21621622
+left_artery,AMOS,amos_0249,vein,2,False,6.818181818
+left_artery,AMOS,amos_0335,vein,2,False,2.702702703
+left_artery,AMOS,amos_0416,vein,2,False,13.79310345
+left_artery,AMOS,amos_0425,vein,2,False,0
+left_artery,AMOS,amos_0432,vein,2,False,-2.380952381
+left_artery,AMOS,amos_0436,vein,2,False,-18.60465116
+left_artery,AMOS,amos_0460,vein,2,False,-6.172839506
+left_artery,SAROS,case_026,vein,2,False,-10.25641026
+left_artery,SAROS,case_060,vein,2,False,2.631578947
+left_artery,SAROS,case_061,vein,2,False,0
+left_artery,SAROS,case_065,vein,2,False,0
+left_artery,SAROS,case_081,vein,2,False,4.87804878
+left_artery,SAROS,case_084,vein,2,False,0
+left_artery,SAROS,case_102,vein,2,False,9.302325581
+left_artery,SAROS,case_115,vein,2,False,5.405405405
+left_artery,SAROS,case_137,vein,2,False,0
+left_artery,SAROS,case_145,vein,2,False,0
+left_artery,SAROS,case_696,vein,2,False,14.89361702
+left_artery,SAROS,case_710,vein,2,False,16.21621622
+left_artery,autoPET,PETCT_04606080a0_02-20-2003-NA-PET-CTGanzkoerperprimaermitKM-22538,vein,2,False,4.87804878
+left_artery,autoPET,PETCT_048981112f_07-31-2005-NA-UnspecifiedCTABDOMEN-50330,vein,2,False,2.5
+left_artery,autoPET,PETCT_06a46414eb_03-12-2006-NA-PET-CTGanzkoerperprimaermitKM-38502,vein,2,False,-10.25641026
+left_artery,autoPET,PETCT_0fa313309d_10-03-2005-NA-PET-CTGanzkoerperprimaermitKM-74496,vein,2,False,0
+left_artery,autoPET,PETCT_1291700093_07-13-2003-NA-PET-CTGanzkoerperprimaermitKM-76048,vein,2,False,9.302325581
+left_artery,autoPET,PETCT_13f476b02b_11-19-2001-NA-PET-CTGanzkoerperprimaermitKM-03903,vein,2,False,0
+left_artery,autoPET,PETCT_1472967bef_12-21-2002-NA-PET-CTGanzkoerperprimaermitKM-48645,vein,2,False,-4.081632653
+left_artery,autoPET,PETCT_1e43e3d692_09-19-2002-NA-PET-CTGanzkoerperprimaermitKM-73301,vein,2,False,10.81081081
+left_artery,autoPET,PETCT_2122b88719_09-09-2006-NA-UnspecifiedCT-98490,vein,2,False,10.25641026
+left_artery,autoPET,PETCT_234f8427c0_12-03-2005-NA-PET-CTGanzkoerperprimaermitKM-49172,vein,2,False,-1.176470588
+left_artery,autoPET,PETCT_2791a0b3c2_08-29-2005-NA-PET-CTGanzkoerperprimaermitKM-72347,vein,2,False,15.38461538
+left_artery,autoPET,PETCT_2b29531d8c_10-16-2005-NA-PET-CTGanzkoerperprimaermitKM-56534,vein,2,False,13.95348837
+left_artery,autoPET,PETCT_2e97a9e5c2_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-00442,vein,2,False,0
+left_artery,autoPET,PETCT_3c71e8f518_12-11-2000-NA-PET-CTGanzkoerperprimaermitKM-59350,vein,2,False,0
+left_artery,autoPET,PETCT_465176d213_05-16-2002-NA-PET-CTGanzkoerperprimaermitKM-77090,vein,2,False,4.87804878
+left_artery,autoPET,PETCT_4cc808d16f_06-11-2006-NA-PET-CTGanzkoerperprimaermitKM-36881,vein,2,False,8.888888889
+left_artery,autoPET,PETCT_515c40c4a6_07-24-2006-NA-PET-CTGanzkoerperprimaermitKM-06231,vein,2,False,14.70588235
+left_artery,autoPET,PETCT_53ccb9efbb_12-15-2005-NA-PET-CTGanzkoerperprimaermitKM-33641,vein,2,False,0
+left_artery,autoPET,PETCT_59e6d1de22_08-06-2005-NA-PET-CTGanzkoerperprimaermitKM-59516,vein,2,False,0
+left_artery,autoPET,PETCT_5f569fb737_09-12-2002-NA-PET-CTGanzkoerperprimaermitKM-70669,vein,2,False,-9.302325581
+left_artery,autoPET,PETCT_607c1b38e3_04-14-2007-NA-PET-CTGanzkoerperprimaermitKM-59817,vein,2,False,-8.860759494
+left_artery,autoPET,PETCT_71ac560ffe_03-19-2007-NA-PET-CTGanzkoerperprimaermitKM-20185,vein,2,False,-12.24489796
+left_artery,autoPET,PETCT_71ae114917_04-13-2003-NA-PET-CTGanzkoerperprimaermitKM-89747,vein,2,False,0
+left_artery,autoPET,PETCT_7948aa0e26_08-10-2001-NA-PET-CTGanzkoerperprimaermitKM-23662,vein,2,False,3.125
+left_artery,autoPET,PETCT_7a3a27371a_04-13-2006-NA-PET-CTGanzkoerperprimaermitKM-47449,vein,2,False,0
+left_artery,autoPET,PETCT_83e4c5b578_03-11-2006-NA-PET-CTGanzkoerperprimaermitKM-45776,vein,2,False,4.255319149
+left_artery,autoPET,PETCT_8838c53a63_05-22-2005-NA-PET-CTGanzkoerperprimaermitKM-35455,vein,2,True,
+left_artery,autoPET,PETCT_ad7cd4a9d2_10-02-2003-NA-UnspecifiedCTABDOMEN-67897,vein,2,False,7.142857143
+left_artery,autoPET,PETCT_af73b85f2c_06-19-2003-NA-PET-CTGanzkoerperprimaermitKM-19562,vein,2,False,0
+left_artery,autoPET,PETCT_b899150306_08-11-2002-NA-PET-CTGanzkoerperprimaermitKM-26543,vein,2,False,-6.849315068
+left_artery,autoPET,PETCT_be3e55a32f_04-05-2001-NA-PET-CTGanzkoerperprimaermitKM-98009,vein,2,False,-3.921568627
+left_artery,autoPET,PETCT_c32e1daf9b_02-02-2003-NA-PET-CTGanzkoerperprimaermitKM-73090,vein,2,False,0
+left_artery,autoPET,PETCT_cbbc9e2879_06-28-2007-NA-PET-CTGanzkoerperprimaermitKM-35581,vein,2,False,-19.44444444
+left_artery,autoPET,PETCT_d3208ff062_03-14-2003-NA-PET-CTGanzkoerperprimaermitKM-85521,vein,2,False,4.255319149
+left_artery,autoPET,PETCT_d539f5a88b_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88842,vein,2,False,15.90909091
+left_artery,autoPET,PETCT_dc15c1d9bb_06-03-2005-NA-PET-CTGanzkoerperprimaermitKM-22192,vein,2,False,-4.87804878
+left_artery,autoPET,PETCT_e4712dc58c_02-12-1999-NA-PET-CTGanzkoerperprimaermitKM-56899,vein,2,False,0
+left_artery,autoPET,PETCT_ede28cc3c2_01-04-2001-NA-PET-CTGanzkoerperprimaermitKM-27819,vein,2,False,-3.797468354
+left_artery,autoPET,PETCT_f4813007a0_11-25-2000-NA-PET-CTGanzkoerperprimaermitKM-79113,vein,2,False,-4.87804878
+left_artery,autoPET,PETCT_f603eeceba_03-17-2003-NA-PET-CTGanzkoerperprimaermitKM-29929,vein,2,False,7.142857143
+left_artery,autoPET,PETCT_fde79b6aa9_02-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88403,vein,2,False,9.302325581
+left_artery,AMOS,amos_0025,others,1,True,
+left_artery,AMOS,amos_0038,others,1,True,
+left_artery,AMOS,amos_0062,others,1,True,
+left_artery,AMOS,amos_0097,others,1,True,
+left_artery,AMOS,amos_0221,others,1,True,
+left_artery,AMOS,amos_0247,others,1,True,
+left_artery,AMOS,amos_0249,others,1,True,
+left_artery,AMOS,amos_0335,others,1,True,
+left_artery,AMOS,amos_0416,others,1,True,
+left_artery,AMOS,amos_0425,others,1,True,
+left_artery,AMOS,amos_0432,others,1,True,
+left_artery,AMOS,amos_0436,others,1,True,
+left_artery,AMOS,amos_0460,others,1,True,
+left_artery,SAROS,case_026,others,1,True,
+left_artery,SAROS,case_060,others,1,True,
+left_artery,SAROS,case_061,others,1,True,
+left_artery,SAROS,case_065,others,1,True,
+left_artery,SAROS,case_081,others,1,True,
+left_artery,SAROS,case_084,others,1,True,
+left_artery,SAROS,case_102,others,1,True,
+left_artery,SAROS,case_115,others,1,True,
+left_artery,SAROS,case_137,others,1,True,
+left_artery,SAROS,case_145,others,1,True,
+left_artery,SAROS,case_696,others,1,True,
+left_artery,SAROS,case_710,others,1,True,
+left_artery,autoPET,PETCT_04606080a0_02-20-2003-NA-PET-CTGanzkoerperprimaermitKM-22538,others,1,True,
+left_artery,autoPET,PETCT_048981112f_07-31-2005-NA-UnspecifiedCTABDOMEN-50330,others,1,True,
+left_artery,autoPET,PETCT_06a46414eb_03-12-2006-NA-PET-CTGanzkoerperprimaermitKM-38502,others,1,True,
+left_artery,autoPET,PETCT_0fa313309d_10-03-2005-NA-PET-CTGanzkoerperprimaermitKM-74496,others,1,True,
+left_artery,autoPET,PETCT_1291700093_07-13-2003-NA-PET-CTGanzkoerperprimaermitKM-76048,others,1,True,
+left_artery,autoPET,PETCT_13f476b02b_11-19-2001-NA-PET-CTGanzkoerperprimaermitKM-03903,others,1,True,
+left_artery,autoPET,PETCT_1472967bef_12-21-2002-NA-PET-CTGanzkoerperprimaermitKM-48645,others,1,True,
+left_artery,autoPET,PETCT_1e43e3d692_09-19-2002-NA-PET-CTGanzkoerperprimaermitKM-73301,others,1,True,
+left_artery,autoPET,PETCT_2122b88719_09-09-2006-NA-UnspecifiedCT-98490,others,1,True,
+left_artery,autoPET,PETCT_234f8427c0_12-03-2005-NA-PET-CTGanzkoerperprimaermitKM-49172,others,1,True,
+left_artery,autoPET,PETCT_2791a0b3c2_08-29-2005-NA-PET-CTGanzkoerperprimaermitKM-72347,others,1,True,
+left_artery,autoPET,PETCT_2b29531d8c_10-16-2005-NA-PET-CTGanzkoerperprimaermitKM-56534,others,1,True,
+left_artery,autoPET,PETCT_2e97a9e5c2_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-00442,others,1,True,
+left_artery,autoPET,PETCT_3c71e8f518_12-11-2000-NA-PET-CTGanzkoerperprimaermitKM-59350,others,1,True,
+left_artery,autoPET,PETCT_465176d213_05-16-2002-NA-PET-CTGanzkoerperprimaermitKM-77090,others,1,True,
+left_artery,autoPET,PETCT_4cc808d16f_06-11-2006-NA-PET-CTGanzkoerperprimaermitKM-36881,others,1,True,
+left_artery,autoPET,PETCT_515c40c4a6_07-24-2006-NA-PET-CTGanzkoerperprimaermitKM-06231,others,1,True,
+left_artery,autoPET,PETCT_53ccb9efbb_12-15-2005-NA-PET-CTGanzkoerperprimaermitKM-33641,others,1,True,
+left_artery,autoPET,PETCT_59e6d1de22_08-06-2005-NA-PET-CTGanzkoerperprimaermitKM-59516,others,1,True,
+left_artery,autoPET,PETCT_5f569fb737_09-12-2002-NA-PET-CTGanzkoerperprimaermitKM-70669,others,1,True,
+left_artery,autoPET,PETCT_607c1b38e3_04-14-2007-NA-PET-CTGanzkoerperprimaermitKM-59817,others,1,True,
+left_artery,autoPET,PETCT_71ac560ffe_03-19-2007-NA-PET-CTGanzkoerperprimaermitKM-20185,others,1,True,
+left_artery,autoPET,PETCT_71ae114917_04-13-2003-NA-PET-CTGanzkoerperprimaermitKM-89747,others,1,True,
+left_artery,autoPET,PETCT_7948aa0e26_08-10-2001-NA-PET-CTGanzkoerperprimaermitKM-23662,others,1,True,
+left_artery,autoPET,PETCT_7a3a27371a_04-13-2006-NA-PET-CTGanzkoerperprimaermitKM-47449,others,1,True,
+left_artery,autoPET,PETCT_83e4c5b578_03-11-2006-NA-PET-CTGanzkoerperprimaermitKM-45776,others,1,True,
+left_artery,autoPET,PETCT_8838c53a63_05-22-2005-NA-PET-CTGanzkoerperprimaermitKM-35455,others,1,True,
+left_artery,autoPET,PETCT_ad7cd4a9d2_10-02-2003-NA-UnspecifiedCTABDOMEN-67897,others,1,True,
+left_artery,autoPET,PETCT_af73b85f2c_06-19-2003-NA-PET-CTGanzkoerperprimaermitKM-19562,others,1,True,
+left_artery,autoPET,PETCT_b899150306_08-11-2002-NA-PET-CTGanzkoerperprimaermitKM-26543,others,1,True,
+left_artery,autoPET,PETCT_be3e55a32f_04-05-2001-NA-PET-CTGanzkoerperprimaermitKM-98009,others,1,True,
+left_artery,autoPET,PETCT_c32e1daf9b_02-02-2003-NA-PET-CTGanzkoerperprimaermitKM-73090,others,1,True,
+left_artery,autoPET,PETCT_cbbc9e2879_06-28-2007-NA-PET-CTGanzkoerperprimaermitKM-35581,others,1,True,
+left_artery,autoPET,PETCT_d3208ff062_03-14-2003-NA-PET-CTGanzkoerperprimaermitKM-85521,others,1,True,
+left_artery,autoPET,PETCT_d539f5a88b_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88842,others,1,True,
+left_artery,autoPET,PETCT_dc15c1d9bb_06-03-2005-NA-PET-CTGanzkoerperprimaermitKM-22192,others,1,True,
+left_artery,autoPET,PETCT_e4712dc58c_02-12-1999-NA-PET-CTGanzkoerperprimaermitKM-56899,others,1,True,
+left_artery,autoPET,PETCT_ede28cc3c2_01-04-2001-NA-PET-CTGanzkoerperprimaermitKM-27819,others,1,True,
+left_artery,autoPET,PETCT_f4813007a0_11-25-2000-NA-PET-CTGanzkoerperprimaermitKM-79113,others,1,True,
+left_artery,autoPET,PETCT_f603eeceba_03-17-2003-NA-PET-CTGanzkoerperprimaermitKM-29929,others,1,True,
+left_artery,autoPET,PETCT_fde79b6aa9_02-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88403,others,1,True,
+left_artery,AMOS,amos_0025,others,2,True,
+left_artery,AMOS,amos_0038,others,2,True,
+left_artery,AMOS,amos_0062,others,2,True,
+left_artery,AMOS,amos_0097,others,2,True,
+left_artery,AMOS,amos_0221,others,2,True,
+left_artery,AMOS,amos_0247,others,2,True,
+left_artery,AMOS,amos_0249,others,2,True,
+left_artery,AMOS,amos_0335,others,2,True,
+left_artery,AMOS,amos_0416,others,2,True,
+left_artery,AMOS,amos_0425,others,2,True,
+left_artery,AMOS,amos_0432,others,2,True,
+left_artery,AMOS,amos_0436,others,2,True,
+left_artery,AMOS,amos_0460,others,2,True,
+left_artery,SAROS,case_026,others,2,True,
+left_artery,SAROS,case_060,others,2,True,
+left_artery,SAROS,case_061,others,2,True,
+left_artery,SAROS,case_065,others,2,True,
+left_artery,SAROS,case_081,others,2,True,
+left_artery,SAROS,case_084,others,2,True,
+left_artery,SAROS,case_102,others,2,True,
+left_artery,SAROS,case_115,others,2,True,
+left_artery,SAROS,case_137,others,2,True,
+left_artery,SAROS,case_145,others,2,True,
+left_artery,SAROS,case_696,others,2,True,
+left_artery,SAROS,case_710,others,2,True,
+left_artery,autoPET,PETCT_04606080a0_02-20-2003-NA-PET-CTGanzkoerperprimaermitKM-22538,others,2,True,
+left_artery,autoPET,PETCT_048981112f_07-31-2005-NA-UnspecifiedCTABDOMEN-50330,others,2,True,
+left_artery,autoPET,PETCT_06a46414eb_03-12-2006-NA-PET-CTGanzkoerperprimaermitKM-38502,others,2,True,
+left_artery,autoPET,PETCT_0fa313309d_10-03-2005-NA-PET-CTGanzkoerperprimaermitKM-74496,others,2,True,
+left_artery,autoPET,PETCT_1291700093_07-13-2003-NA-PET-CTGanzkoerperprimaermitKM-76048,others,2,True,
+left_artery,autoPET,PETCT_13f476b02b_11-19-2001-NA-PET-CTGanzkoerperprimaermitKM-03903,others,2,True,
+left_artery,autoPET,PETCT_1472967bef_12-21-2002-NA-PET-CTGanzkoerperprimaermitKM-48645,others,2,True,
+left_artery,autoPET,PETCT_1e43e3d692_09-19-2002-NA-PET-CTGanzkoerperprimaermitKM-73301,others,2,True,
+left_artery,autoPET,PETCT_2122b88719_09-09-2006-NA-UnspecifiedCT-98490,others,2,True,
+left_artery,autoPET,PETCT_234f8427c0_12-03-2005-NA-PET-CTGanzkoerperprimaermitKM-49172,others,2,True,
+left_artery,autoPET,PETCT_2791a0b3c2_08-29-2005-NA-PET-CTGanzkoerperprimaermitKM-72347,others,2,True,
+left_artery,autoPET,PETCT_2b29531d8c_10-16-2005-NA-PET-CTGanzkoerperprimaermitKM-56534,others,2,True,
+left_artery,autoPET,PETCT_2e97a9e5c2_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-00442,others,2,True,
+left_artery,autoPET,PETCT_3c71e8f518_12-11-2000-NA-PET-CTGanzkoerperprimaermitKM-59350,others,2,True,
+left_artery,autoPET,PETCT_465176d213_05-16-2002-NA-PET-CTGanzkoerperprimaermitKM-77090,others,2,True,
+left_artery,autoPET,PETCT_4cc808d16f_06-11-2006-NA-PET-CTGanzkoerperprimaermitKM-36881,others,2,True,
+left_artery,autoPET,PETCT_515c40c4a6_07-24-2006-NA-PET-CTGanzkoerperprimaermitKM-06231,others,2,True,
+left_artery,autoPET,PETCT_53ccb9efbb_12-15-2005-NA-PET-CTGanzkoerperprimaermitKM-33641,others,2,True,
+left_artery,autoPET,PETCT_59e6d1de22_08-06-2005-NA-PET-CTGanzkoerperprimaermitKM-59516,others,2,True,
+left_artery,autoPET,PETCT_5f569fb737_09-12-2002-NA-PET-CTGanzkoerperprimaermitKM-70669,others,2,True,
+left_artery,autoPET,PETCT_607c1b38e3_04-14-2007-NA-PET-CTGanzkoerperprimaermitKM-59817,others,2,True,
+left_artery,autoPET,PETCT_71ac560ffe_03-19-2007-NA-PET-CTGanzkoerperprimaermitKM-20185,others,2,True,
+left_artery,autoPET,PETCT_71ae114917_04-13-2003-NA-PET-CTGanzkoerperprimaermitKM-89747,others,2,True,
+left_artery,autoPET,PETCT_7948aa0e26_08-10-2001-NA-PET-CTGanzkoerperprimaermitKM-23662,others,2,True,
+left_artery,autoPET,PETCT_7a3a27371a_04-13-2006-NA-PET-CTGanzkoerperprimaermitKM-47449,others,2,True,
+left_artery,autoPET,PETCT_83e4c5b578_03-11-2006-NA-PET-CTGanzkoerperprimaermitKM-45776,others,2,True,
+left_artery,autoPET,PETCT_8838c53a63_05-22-2005-NA-PET-CTGanzkoerperprimaermitKM-35455,others,2,True,
+left_artery,autoPET,PETCT_ad7cd4a9d2_10-02-2003-NA-UnspecifiedCTABDOMEN-67897,others,2,True,
+left_artery,autoPET,PETCT_af73b85f2c_06-19-2003-NA-PET-CTGanzkoerperprimaermitKM-19562,others,2,True,
+left_artery,autoPET,PETCT_b899150306_08-11-2002-NA-PET-CTGanzkoerperprimaermitKM-26543,others,2,True,
+left_artery,autoPET,PETCT_be3e55a32f_04-05-2001-NA-PET-CTGanzkoerperprimaermitKM-98009,others,2,True,
+left_artery,autoPET,PETCT_c32e1daf9b_02-02-2003-NA-PET-CTGanzkoerperprimaermitKM-73090,others,2,True,
+left_artery,autoPET,PETCT_cbbc9e2879_06-28-2007-NA-PET-CTGanzkoerperprimaermitKM-35581,others,2,True,
+left_artery,autoPET,PETCT_d3208ff062_03-14-2003-NA-PET-CTGanzkoerperprimaermitKM-85521,others,2,True,
+left_artery,autoPET,PETCT_d539f5a88b_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88842,others,2,True,
+left_artery,autoPET,PETCT_dc15c1d9bb_06-03-2005-NA-PET-CTGanzkoerperprimaermitKM-22192,others,2,True,
+left_artery,autoPET,PETCT_e4712dc58c_02-12-1999-NA-PET-CTGanzkoerperprimaermitKM-56899,others,2,True,
+left_artery,autoPET,PETCT_ede28cc3c2_01-04-2001-NA-PET-CTGanzkoerperprimaermitKM-27819,others,2,True,
+left_artery,autoPET,PETCT_f4813007a0_11-25-2000-NA-PET-CTGanzkoerperprimaermitKM-79113,others,2,True,
+left_artery,autoPET,PETCT_f603eeceba_03-17-2003-NA-PET-CTGanzkoerperprimaermitKM-29929,others,2,True,
+left_artery,autoPET,PETCT_fde79b6aa9_02-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88403,others,2,True,
+left_artery,AMOS,amos_0025,half,1,True,
+left_artery,AMOS,amos_0038,half,1,True,
+left_artery,AMOS,amos_0062,half,1,False,0
+left_artery,AMOS,amos_0097,half,1,False,48.64864865
+left_artery,AMOS,amos_0221,half,1,False,93.33333333
+left_artery,AMOS,amos_0247,half,1,False,70.27027027
+left_artery,AMOS,amos_0249,half,1,False,76.74418605
+left_artery,AMOS,amos_0335,half,1,False,70.27027027
+left_artery,AMOS,amos_0416,half,1,False,44.44444444
+left_artery,AMOS,amos_0425,half,1,False,64.86486486
+left_artery,AMOS,amos_0432,half,1,False,79.06976744
+left_artery,AMOS,amos_0436,half,1,False,44.18604651
+left_artery,AMOS,amos_0460,half,1,True,
+left_artery,SAROS,case_026,half,1,False,61.53846154
+left_artery,SAROS,case_060,half,1,False,92.68292683
+left_artery,SAROS,case_061,half,1,True,
+left_artery,SAROS,case_065,half,1,True,
+left_artery,SAROS,case_081,half,1,False,64.28571429
+left_artery,SAROS,case_084,half,1,False,59.45945946
+left_artery,SAROS,case_102,half,1,False,93.02325581
+left_artery,SAROS,case_115,half,1,True,
+left_artery,SAROS,case_137,half,1,False,86.48648649
+left_artery,SAROS,case_145,half,1,True,
+left_artery,SAROS,case_696,half,1,True,
+left_artery,SAROS,case_710,half,1,True,
+left_artery,autoPET,PETCT_04606080a0_02-20-2003-NA-PET-CTGanzkoerperprimaermitKM-22538,half,1,False,92.68292683
+left_artery,autoPET,PETCT_048981112f_07-31-2005-NA-UnspecifiedCTABDOMEN-50330,half,1,False,92.59259259
+left_artery,autoPET,PETCT_06a46414eb_03-12-2006-NA-PET-CTGanzkoerperprimaermitKM-38502,half,1,True,
+left_artery,autoPET,PETCT_0fa313309d_10-03-2005-NA-PET-CTGanzkoerperprimaermitKM-74496,half,1,True,
+left_artery,autoPET,PETCT_1291700093_07-13-2003-NA-PET-CTGanzkoerperprimaermitKM-76048,half,1,False,60.46511628
+left_artery,autoPET,PETCT_13f476b02b_11-19-2001-NA-PET-CTGanzkoerperprimaermitKM-03903,half,1,False,92.5
+left_artery,autoPET,PETCT_1472967bef_12-21-2002-NA-PET-CTGanzkoerperprimaermitKM-48645,half,1,False,89.8989899
+left_artery,autoPET,PETCT_1e43e3d692_09-19-2002-NA-PET-CTGanzkoerperprimaermitKM-73301,half,1,True,
+left_artery,autoPET,PETCT_2122b88719_09-09-2006-NA-UnspecifiedCT-98490,half,1,False,59.45945946
+left_artery,autoPET,PETCT_234f8427c0_12-03-2005-NA-PET-CTGanzkoerperprimaermitKM-49172,half,1,False,92.77108434
+left_artery,autoPET,PETCT_2791a0b3c2_08-29-2005-NA-PET-CTGanzkoerperprimaermitKM-72347,half,1,True,
+left_artery,autoPET,PETCT_2b29531d8c_10-16-2005-NA-PET-CTGanzkoerperprimaermitKM-56534,half,1,False,93.02325581
+left_artery,autoPET,PETCT_2e97a9e5c2_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-00442,half,1,False,83.87096774
+left_artery,autoPET,PETCT_3c71e8f518_12-11-2000-NA-PET-CTGanzkoerperprimaermitKM-59350,half,1,False,61.46788991
+left_artery,autoPET,PETCT_465176d213_05-16-2002-NA-PET-CTGanzkoerperprimaermitKM-77090,half,1,False,78.04878049
+left_artery,autoPET,PETCT_4cc808d16f_06-11-2006-NA-PET-CTGanzkoerperprimaermitKM-36881,half,1,False,88.88888889
+left_artery,autoPET,PETCT_515c40c4a6_07-24-2006-NA-PET-CTGanzkoerperprimaermitKM-06231,half,1,False,78.78787879
+left_artery,autoPET,PETCT_53ccb9efbb_12-15-2005-NA-PET-CTGanzkoerperprimaermitKM-33641,half,1,False,66.66666667
+left_artery,autoPET,PETCT_59e6d1de22_08-06-2005-NA-PET-CTGanzkoerperprimaermitKM-59516,half,1,False,93.02325581
+left_artery,autoPET,PETCT_5f569fb737_09-12-2002-NA-PET-CTGanzkoerperprimaermitKM-70669,half,1,False,46.51162791
+left_artery,autoPET,PETCT_607c1b38e3_04-14-2007-NA-PET-CTGanzkoerperprimaermitKM-59817,half,1,False,51.28205128
+left_artery,autoPET,PETCT_71ac560ffe_03-19-2007-NA-PET-CTGanzkoerperprimaermitKM-20185,half,1,False,92.94117647
+left_artery,autoPET,PETCT_71ae114917_04-13-2003-NA-PET-CTGanzkoerperprimaermitKM-89747,half,1,False,92.30769231
+left_artery,autoPET,PETCT_7948aa0e26_08-10-2001-NA-PET-CTGanzkoerperprimaermitKM-23662,half,1,True,
+left_artery,autoPET,PETCT_7a3a27371a_04-13-2006-NA-PET-CTGanzkoerperprimaermitKM-47449,half,1,False,81.08108108
+left_artery,autoPET,PETCT_83e4c5b578_03-11-2006-NA-PET-CTGanzkoerperprimaermitKM-45776,half,1,False,89.36170213
+left_artery,autoPET,PETCT_8838c53a63_05-22-2005-NA-PET-CTGanzkoerperprimaermitKM-35455,half,1,True,
+left_artery,autoPET,PETCT_ad7cd4a9d2_10-02-2003-NA-UnspecifiedCTABDOMEN-67897,half,1,False,55.81395349
+left_artery,autoPET,PETCT_af73b85f2c_06-19-2003-NA-PET-CTGanzkoerperprimaermitKM-19562,half,1,False,81.63265306
+left_artery,autoPET,PETCT_b899150306_08-11-2002-NA-PET-CTGanzkoerperprimaermitKM-26543,half,1,False,81.08108108
+left_artery,autoPET,PETCT_be3e55a32f_04-05-2001-NA-PET-CTGanzkoerperprimaermitKM-98009,half,1,False,48.97959184
+left_artery,autoPET,PETCT_c32e1daf9b_02-02-2003-NA-PET-CTGanzkoerperprimaermitKM-73090,half,1,False,91.42857143
+left_artery,autoPET,PETCT_cbbc9e2879_06-28-2007-NA-PET-CTGanzkoerperprimaermitKM-35581,half,1,False,59.45945946
+left_artery,autoPET,PETCT_d3208ff062_03-14-2003-NA-PET-CTGanzkoerperprimaermitKM-85521,half,1,True,
+left_artery,autoPET,PETCT_d539f5a88b_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88842,half,1,False,83.72093023
+left_artery,autoPET,PETCT_dc15c1d9bb_06-03-2005-NA-PET-CTGanzkoerperprimaermitKM-22192,half,1,False,65.11627907
+left_artery,autoPET,PETCT_e4712dc58c_02-12-1999-NA-PET-CTGanzkoerperprimaermitKM-56899,half,1,True,
+left_artery,autoPET,PETCT_ede28cc3c2_01-04-2001-NA-PET-CTGanzkoerperprimaermitKM-27819,half,1,False,77.77777778
+left_artery,autoPET,PETCT_f4813007a0_11-25-2000-NA-PET-CTGanzkoerperprimaermitKM-79113,half,1,False,76.92307692
+left_artery,autoPET,PETCT_f603eeceba_03-17-2003-NA-PET-CTGanzkoerperprimaermitKM-29929,half,1,False,92.68292683
+left_artery,autoPET,PETCT_fde79b6aa9_02-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88403,half,1,True,
+left_artery,AMOS,amos_0025,half,2,True,
+left_artery,AMOS,amos_0038,half,2,True,
+left_artery,AMOS,amos_0062,half,2,False,38.70967742
+left_artery,AMOS,amos_0097,half,2,False,80.82191781
+left_artery,AMOS,amos_0221,half,2,False,84.44444444
+left_artery,AMOS,amos_0247,half,2,True,
+left_artery,AMOS,amos_0249,half,2,False,93.18181818
+left_artery,AMOS,amos_0335,half,2,False,70.27027027
+left_artery,AMOS,amos_0416,half,2,False,81.48148148
+left_artery,AMOS,amos_0425,half,2,True,
+left_artery,AMOS,amos_0432,half,2,False,74.41860465
+left_artery,AMOS,amos_0436,half,2,False,93.02325581
+left_artery,AMOS,amos_0460,half,2,True,
+left_artery,SAROS,case_026,half,2,False,77.5
+left_artery,SAROS,case_060,half,2,False,87.17948718
+left_artery,SAROS,case_061,half,2,False,63.33333333
+left_artery,SAROS,case_065,half,2,True,
+left_artery,SAROS,case_081,half,2,False,69.04761905
+left_artery,SAROS,case_084,half,2,False,48.64864865
+left_artery,SAROS,case_102,half,2,True,
+left_artery,SAROS,case_115,half,2,False,86.48648649
+left_artery,SAROS,case_137,half,2,False,16.21621622
+left_artery,SAROS,case_145,half,2,True,
+left_artery,SAROS,case_696,half,2,True,
+left_artery,SAROS,case_710,half,2,False,86.48648649
+left_artery,autoPET,PETCT_04606080a0_02-20-2003-NA-PET-CTGanzkoerperprimaermitKM-22538,half,2,False,43.90243902
+left_artery,autoPET,PETCT_048981112f_07-31-2005-NA-UnspecifiedCTABDOMEN-50330,half,2,True,
+left_artery,autoPET,PETCT_06a46414eb_03-12-2006-NA-PET-CTGanzkoerperprimaermitKM-38502,half,2,True,
+left_artery,autoPET,PETCT_0fa313309d_10-03-2005-NA-PET-CTGanzkoerperprimaermitKM-74496,half,2,True,
+left_artery,autoPET,PETCT_1291700093_07-13-2003-NA-PET-CTGanzkoerperprimaermitKM-76048,half,2,False,48.7804878
+left_artery,autoPET,PETCT_13f476b02b_11-19-2001-NA-PET-CTGanzkoerperprimaermitKM-03903,half,2,False,92.30769231
+left_artery,autoPET,PETCT_1472967bef_12-21-2002-NA-PET-CTGanzkoerperprimaermitKM-48645,half,2,False,93.87755102
+left_artery,autoPET,PETCT_1e43e3d692_09-19-2002-NA-PET-CTGanzkoerperprimaermitKM-73301,half,2,False,75.67567568
+left_artery,autoPET,PETCT_2122b88719_09-09-2006-NA-UnspecifiedCT-98490,half,2,True,
+left_artery,autoPET,PETCT_234f8427c0_12-03-2005-NA-PET-CTGanzkoerperprimaermitKM-49172,half,2,False,87.95180723
+left_artery,autoPET,PETCT_2791a0b3c2_08-29-2005-NA-PET-CTGanzkoerperprimaermitKM-72347,half,2,True,
+left_artery,autoPET,PETCT_2b29531d8c_10-16-2005-NA-PET-CTGanzkoerperprimaermitKM-56534,half,2,False,65.11627907
+left_artery,autoPET,PETCT_2e97a9e5c2_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-00442,half,2,False,65.625
+left_artery,autoPET,PETCT_3c71e8f518_12-11-2000-NA-PET-CTGanzkoerperprimaermitKM-59350,half,2,False,94.11764706
+left_artery,autoPET,PETCT_465176d213_05-16-2002-NA-PET-CTGanzkoerperprimaermitKM-77090,half,2,False,82.92682927
+left_artery,autoPET,PETCT_4cc808d16f_06-11-2006-NA-PET-CTGanzkoerperprimaermitKM-36881,half,2,False,88.88888889
+left_artery,autoPET,PETCT_515c40c4a6_07-24-2006-NA-PET-CTGanzkoerperprimaermitKM-06231,half,2,False,72.72727273
+left_artery,autoPET,PETCT_53ccb9efbb_12-15-2005-NA-PET-CTGanzkoerperprimaermitKM-33641,half,2,False,42.42424242
+left_artery,autoPET,PETCT_59e6d1de22_08-06-2005-NA-PET-CTGanzkoerperprimaermitKM-59516,half,2,False,93.02325581
+left_artery,autoPET,PETCT_5f569fb737_09-12-2002-NA-PET-CTGanzkoerperprimaermitKM-70669,half,2,False,51.1627907
+left_artery,autoPET,PETCT_607c1b38e3_04-14-2007-NA-PET-CTGanzkoerperprimaermitKM-59817,half,2,False,78.04878049
+left_artery,autoPET,PETCT_71ac560ffe_03-19-2007-NA-PET-CTGanzkoerperprimaermitKM-20185,half,2,True,
+left_artery,autoPET,PETCT_71ae114917_04-13-2003-NA-PET-CTGanzkoerperprimaermitKM-89747,half,2,False,92.10526316
+left_artery,autoPET,PETCT_7948aa0e26_08-10-2001-NA-PET-CTGanzkoerperprimaermitKM-23662,half,2,True,
+left_artery,autoPET,PETCT_7a3a27371a_04-13-2006-NA-PET-CTGanzkoerperprimaermitKM-47449,half,2,False,70.27027027
+left_artery,autoPET,PETCT_83e4c5b578_03-11-2006-NA-PET-CTGanzkoerperprimaermitKM-45776,half,2,True,
+left_artery,autoPET,PETCT_8838c53a63_05-22-2005-NA-PET-CTGanzkoerperprimaermitKM-35455,half,2,True,
+left_artery,autoPET,PETCT_ad7cd4a9d2_10-02-2003-NA-UnspecifiedCTABDOMEN-67897,half,2,False,55.81395349
+left_artery,autoPET,PETCT_af73b85f2c_06-19-2003-NA-PET-CTGanzkoerperprimaermitKM-19562,half,2,False,93.87755102
+left_artery,autoPET,PETCT_b899150306_08-11-2002-NA-PET-CTGanzkoerperprimaermitKM-26543,half,2,False,81.08108108
+left_artery,autoPET,PETCT_be3e55a32f_04-05-2001-NA-PET-CTGanzkoerperprimaermitKM-98009,half,2,False,85.71428571
+left_artery,autoPET,PETCT_c32e1daf9b_02-02-2003-NA-PET-CTGanzkoerperprimaermitKM-73090,half,2,False,81.08108108
+left_artery,autoPET,PETCT_cbbc9e2879_06-28-2007-NA-PET-CTGanzkoerperprimaermitKM-35581,half,2,False,91.89189189
+left_artery,autoPET,PETCT_d3208ff062_03-14-2003-NA-PET-CTGanzkoerperprimaermitKM-85521,half,2,True,
+left_artery,autoPET,PETCT_d539f5a88b_06-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88842,half,2,False,47.72727273
+left_artery,autoPET,PETCT_dc15c1d9bb_06-03-2005-NA-PET-CTGanzkoerperprimaermitKM-22192,half,2,False,88.37209302
+left_artery,autoPET,PETCT_e4712dc58c_02-12-1999-NA-PET-CTGanzkoerperprimaermitKM-56899,half,2,True,
+left_artery,autoPET,PETCT_ede28cc3c2_01-04-2001-NA-PET-CTGanzkoerperprimaermitKM-27819,half,2,False,92.68292683
+left_artery,autoPET,PETCT_f4813007a0_11-25-2000-NA-PET-CTGanzkoerperprimaermitKM-79113,half,2,False,82.92682927
+left_artery,autoPET,PETCT_f603eeceba_03-17-2003-NA-PET-CTGanzkoerperprimaermitKM-29929,half,2,False,92.68292683
+left_artery,autoPET,PETCT_fde79b6aa9_02-23-2003-NA-PET-CTGanzkoerperprimaermitKM-88403,half,2,True,
